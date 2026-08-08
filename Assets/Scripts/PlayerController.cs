@@ -4,18 +4,21 @@ using UnityEngine;
 
 public class PlayerController : MonoBehaviour
 {
-    private CharacterController characterController;
+    public CharacterController characterController;
 
     [SerializeField] public float ForwardSpeed = 5f;
 
     private float gravity = -9.81f;
-    private float verticalVelocity = 0f;
+    public float verticalVelocity = 0f;
     private float jumpHeight = 1.5f;
-    private bool isJumping = false;
+    public bool isJumping = false;
+    public bool isSliding = false;
+
 
     void Start()
     {
         characterController = GetComponent<CharacterController>();
+     
     }
 
 
@@ -51,7 +54,7 @@ public class PlayerController : MonoBehaviour
             verticalVelocity = 0f;
         }
         // If the player is not grounded and is not jumping, we will apply the jump force to the vertical velocity and set isJumping to true
-        else if (characterController.isGrounded == false && !isJumping)
+        else if (characterController.isGrounded == false && !isJumping && !isSliding)
         {
             verticalVelocity = Mathf.Sqrt(jumpHeight * -2f * gravity);
 

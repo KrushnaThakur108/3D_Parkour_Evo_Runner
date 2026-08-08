@@ -1,4 +1,4 @@
-using Unity.VisualScripting;
+
 using UnityEngine;
 
 public class PlayerAnimator : MonoBehaviour
@@ -8,6 +8,9 @@ public class PlayerAnimator : MonoBehaviour
 
     private bool wasGrounded;
     public bool isVaulting;
+    public bool isClimbing;
+    public bool isEdgeClimbing;
+    public bool isWallRunning;
 
     PlayerController playerController;
 
@@ -22,6 +25,7 @@ public class PlayerAnimator : MonoBehaviour
         animator.applyRootMotion = false;
 
     }
+
 
     void Update()
     {
@@ -39,8 +43,18 @@ public class PlayerAnimator : MonoBehaviour
             animator.SetBool("isVaulting", false);
         }
 
+        //Climbing the Wall
         WallClimbAnimation();
+
+
+        // Running over the wall
+        WallRunAnimation(); 
+
+        // Sliding
+        SlideAnimation();
+
     }
+
 
     // This method checks if the player was grounded in the previous frame and is not grounded in the current frame. If this condition is true, it means the player has jumped, and we trigger the "Jump" animation.
     void JumpAnimation()
@@ -58,7 +72,7 @@ public class PlayerAnimator : MonoBehaviour
     // Vault animation will be triggered when the player is in front of an obstacle and the raycast hits the vault obstacle layer. We will set a trigger parameter in the animator to play the vault animation.
     void VaultAnimation()
     {
-        if (parkourDectector.CanVault()&&!isVaulting)
+        if (parkourDectector.CanVault() && !isVaulting && !playerController.isJumping)
         {
             playerController.ForwardSpeed = 5.0f;
             Debug.Log("VaultAnimation called");
@@ -69,7 +83,9 @@ public class PlayerAnimator : MonoBehaviour
             Invoke("stopRootMotion", 0.5f);
 
         }
+
     }
+
 
     void stopRootMotion()
     {   
@@ -77,6 +93,8 @@ public class PlayerAnimator : MonoBehaviour
         animator.applyRootMotion = false;
         playerController.ForwardSpeed = 15.0f;
         isVaulting = false;
+        playerController.characterController.height = 1.65f;
+
     }
 
     //private void OnAnimatorMove()
@@ -89,12 +107,98 @@ public class PlayerAnimator : MonoBehaviour
     //    transform.rotation *= animator.deltaRotation;
     //}
 
+
+    // Wall animation wiill be triggered when the player is in front of a wall and the raycast hits the wall climbable layer. We will set a bool parameter in the animator to play the wall climb animation.
     void WallClimbAnimation()
     {
-        if(parkourDectector.CanClimb())
+        if (parkourDectector.CanClimb())
         {
+            playerController.verticalVelocity = 2.0f;
             Debug.Log("WallClimbAnimation called");
-            animator.SetTrigger("WallClimb");
+            animator.SetBool("isClimbing", true);
+            isClimbing = true;
+        }
+        else
+        {
+            //playerController.verticalVelocity = 2.0f;
+            if (isClimbing)
+            {
+                Debug.Log("edgeclimbing called");
+
+                animator.applyRootMotion = true;
+
+                animator.SetBool("isClimbing", false);
+                isClimbing = false;
+                playerController.characterController.height = 0.5f;
+                Invoke("stopRootMotion", 0.2f);
+
+            }
+
+        }
+
+
+    }
+
+
+    //void EdgeClimbAnimation()   // used for animation climbing the edge of wall at the end of wall climbing. This will be triggered when the player is in front of a wall and the raycast hits the wall climbable layer and the player is at the edge of the wall. We will set a trigger parameter in the animator to play the edge climb animation.
+    //{
+    //    if (parkourDectector.CanEdgeClimb())
+    //    {
+    //        Debug.Log("EdgeClimbAnimation called");
+    //        animator.SetBool("isEdgeClimbing", true);
+    //    }
+    //}
+
+
+
+    // Wall Run Anumation Description:
+    // Wall Run Animation -> Side walls Left and Right 
+    void WallRunAnimation()
+    {
+        if(parkourDectector.CanWallRun() && !isClimbing)
+        {
+            Debug.Log("Wall Run Animation Called");
+            //animator.applyRootMotion = true;
+
+
+            isWallRunning = true;
+            animator.SetBool("isWallRunning", isWallRunning);
+        }
+        else
+        {
+            isWallRunning = false;
+            animator.SetBool("isWallRunning", isWallRunning);
+            
         }
     }
+
+
+    //Slide Animation Description:
+    // Slide Animation -> When the player is in front of an obstacle and the raycast hits the slide obstacle layer. We will set a trigger parameter in the animator to play the slide animation.
+
+    void SlideAnimation()
+    {
+        if(parkourDectector.CanSlide()&& !playerController.isSliding)
+        {
+            Debug.Log("Slide Animation Called");
+            //animator.applyRootMotion = true;
+            playerController.characterController.height = 0.5f;
+            playerController.characterController.center = new Vector3(0, 0.25f, 0);
+            animator.SetTrigger("Slide");
+            playerController.isSliding = true;
+            Invoke("ResetCharacterHeight", 0.3f);
+
+        }
+
+        void ResetCharacterHeight() 
+        {
+            playerController.characterController.height = 1.65f;
+            //animator.applyRootMotion = false;
+            playerController.isSliding = false;
+            playerController.characterController.center = new Vector3(0, 0.82f, 0);
+
+        }
+    }
+
+
 }
