@@ -1,0 +1,10 @@
+# ninja log v5
+56	1960	8079901640846467	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	d776f97392cbae92
+33	2000	8079901641305545	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	183495d44e5a2303
+12	2029	8079901641776747	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	601b589a1c89f668
+68	2099	8079901642531556	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	d8aaf22fd48b904e
+1	2134	8079901642896834	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	5a2a267cf10abeb7
+78	2446	8079901646046010	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	af484141c13fb5c1
+45	2465	8079901646187320	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	356a71bff5ad780a
+23	2599	8079901647595615	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	f3003c02a48d6019
+2601	2839	8079901650013345	H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/2n1j1yz1/obj/arm64-v8a/libgame.so	a397c8996324ccd2

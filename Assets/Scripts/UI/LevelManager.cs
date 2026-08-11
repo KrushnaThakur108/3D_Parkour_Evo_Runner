@@ -1,0 +1,67 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class LevelManager : MonoBehaviour
+{
+
+    [Header("Level Scenes")]
+    [SerializeField] private string[] levelScenes;
+
+    [Header("UI")]
+    [SerializeField] private MainMenuUI mainMenuUI;
+
+    // Loading the Level , where the player currently is present
+    public void LoadCurrentLevel()
+    {
+        int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 1);
+
+        // Convert the level number to the array Index
+        int levelIndex = currentLevel - 1;
+
+        if(levelIndex < 0 || levelIndex >= levelScenes.Length)
+        {
+            Debug.LogWarning("Current level is outside the available level list.");
+            return;
+        }
+
+        string sceneName = levelScenes[levelIndex];
+
+        SceneManager.LoadSceneAsync(sceneName, LoadSceneMode.Additive).completed += OnLevelLoaded;
+    }
+    public void UnloadGamePlayScene()
+    {
+        int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 1);
+
+        // Convert the level number to the array Index
+        int levelIndex = currentLevel - 1;
+
+        if (levelIndex < 0 || levelIndex >= levelScenes.Length)
+        {
+            Debug.LogWarning("Current level is outside the available level list.");
+            return;
+        }
+
+        string sceneName = levelScenes[levelIndex];
+        SceneManager.UnloadSceneAsync(sceneName);
+
+    }
+    // It is Called when the Level has Fineshed loading
+    private void OnLevelLoaded(AsyncOperation operation)
+    {
+        int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 1);
+
+        int levelIndex = currentLevel - 1;
+
+        if(levelIndex >= 0 && levelIndex < levelScenes.Length)
+        {
+            Scene loadedScene = SceneManager.GetSceneByName(levelScenes[levelIndex]);
+
+            if(loadedScene.IsValid())
+            {
+                SceneManager.SetActiveScene(loadedScene);
+            }
+        }
+
+        mainMenuUI.ShowGameplay();
+    }
+}

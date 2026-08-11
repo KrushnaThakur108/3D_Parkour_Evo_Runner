@@ -1,0 +1,2 @@
+H:\Unity Projects\Mobile IGDC 2026\3D_Parkour_Evo_Runner\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\CMakeLists.txt
+H:\Unity Projects\Mobile IGDC 2026\3D_Parkour_Evo_Runner\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\src\main\cpp\GameActivity\CMakeLists.txt

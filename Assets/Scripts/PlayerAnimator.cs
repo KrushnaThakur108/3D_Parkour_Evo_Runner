@@ -3,6 +3,7 @@ using UnityEngine;
 
 public class PlayerAnimator : MonoBehaviour
 {
+
     private Animator animator;
     private ParkourDectector parkourDectector;
 
@@ -29,6 +30,9 @@ public class PlayerAnimator : MonoBehaviour
 
     void Update()
     {
+        if (!GameplayStartUI.Instance.gameplayStarted)
+            return;
+
         JumpAnimation();
         wasGrounded = parkourDectector.IsGrounded;
 
@@ -155,10 +159,11 @@ public class PlayerAnimator : MonoBehaviour
     // Wall Run Animation -> Side walls Left and Right 
     void WallRunAnimation()
     {
-        if(parkourDectector.CanWallRun() && !isClimbing)
+
+        if (parkourDectector.CanWallRun() && !isClimbing)
         {
             Debug.Log("Wall Run Animation Called");
-            //animator.applyRootMotion = true;
+            animator.applyRootMotion = true;
 
 
             isWallRunning = true;
@@ -168,9 +173,10 @@ public class PlayerAnimator : MonoBehaviour
         {
             isWallRunning = false;
             animator.SetBool("isWallRunning", isWallRunning);
-            
         }
+
     }
+
 
 
     //Slide Animation Description:
