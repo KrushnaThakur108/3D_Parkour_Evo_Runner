@@ -186,7 +186,7 @@ public class ParkourDectector : MonoBehaviour
     public bool Slide()
     {
         //  We will cast a ray from the chest in the forward direction and check if it hits an obstacle within a certain distance. If it does, we will trigger the slide animation and set the player's collider to a smaller size to allow them to slide under the obstacle.
-        Ray rayForward = new Ray(transform.position + new Vector3(0, 1.0f, 0), transform.forward);
+        Ray rayForward = new Ray(transform.position + new Vector3(0, 1.2f, 0), transform.forward);
 
         if (Physics.Raycast(rayForward, out RaycastHit hit, slideObstacleDistance, slideObstacleLayer))
         {

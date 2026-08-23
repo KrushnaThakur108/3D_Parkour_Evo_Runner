@@ -45,6 +45,30 @@ public class LevelManager : MonoBehaviour
         SceneManager.UnloadSceneAsync(sceneName);
 
     }
+
+    // Restart the levelthat the player is currently playing
+    public void RestartCurrentLevel()
+    {
+        int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 1);
+        int levelIndex = currentLevel - 1;
+
+        if(levelIndex < 0 || levelIndex >= levelScenes.Length)
+        {
+            Debug.LogWarning("Current level is outside the available level list.");
+            return;
+        }
+
+        string sceneName = levelScenes[levelIndex];
+
+        // Unload the current gameplay scene first
+        SceneManager.UnloadSceneAsync(sceneName).completed += (operation) =>
+        {
+            // Load the same level again
+            SceneManager.LoadSceneAsync(sceneName, LoadSceneMode.Additive).completed += OnLevelLoaded;
+
+        };
+
+    }
     // It is Called when the Level has Fineshed loading
     private void OnLevelLoaded(AsyncOperation operation)
     {

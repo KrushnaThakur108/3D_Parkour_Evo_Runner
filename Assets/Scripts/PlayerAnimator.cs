@@ -13,8 +13,10 @@ public class PlayerAnimator : MonoBehaviour
     public bool isEdgeClimbing;
     public bool isWallRunning;
 
-    PlayerController playerController;
+    public bool isGameStarted;
 
+    PlayerController playerController;
+    public float centerY = 0.45f;   //n storing y position of character controller
 
     void Start()
     {
@@ -31,7 +33,15 @@ public class PlayerAnimator : MonoBehaviour
     void Update()
     {
         if (!GameplayStartUI.Instance.gameplayStarted)
+        {
             return;
+        }
+
+        if(playerController.ForwardSpeed > 0)
+        {
+            animator.SetBool("StartGame", true);
+        }
+
 
         JumpAnimation();
         wasGrounded = parkourDectector.IsGrounded;
@@ -63,7 +73,7 @@ public class PlayerAnimator : MonoBehaviour
     // This method checks if the player was grounded in the previous frame and is not grounded in the current frame. If this condition is true, it means the player has jumped, and we trigger the "Jump" animation.
     void JumpAnimation()
     {
-        //if(wasGrounded && !parkourDectector.IsGrounded)
+        if (wasGrounded)
         {
             animator.SetBool("isGrounded", wasGrounded);
 
@@ -84,7 +94,7 @@ public class PlayerAnimator : MonoBehaviour
             isVaulting = true;
 
             animator.SetTrigger("Vault");
-            Invoke("stopRootMotion", 0.5f);
+            Invoke("stopRootMotion", 0.55f);
 
         }
 
@@ -97,7 +107,7 @@ public class PlayerAnimator : MonoBehaviour
         animator.applyRootMotion = false;
         playerController.ForwardSpeed = 15.0f;
         isVaulting = false;
-        playerController.characterController.height = 1.65f;
+        playerController.characterController.height = 0.9f;
 
     }
 
@@ -134,7 +144,7 @@ public class PlayerAnimator : MonoBehaviour
                 animator.SetBool("isClimbing", false);
                 isClimbing = false;
                 playerController.characterController.height = 0.5f;
-                Invoke("stopRootMotion", 0.2f);
+                Invoke("stopRootMotion", 0.3f);
 
             }
 
@@ -186,24 +196,24 @@ public class PlayerAnimator : MonoBehaviour
     {
         if(parkourDectector.CanSlide()&& !playerController.isSliding)
         {
+            //Debug.Break();
             Debug.Log("Slide Animation Called");
             //animator.applyRootMotion = true;
-            playerController.characterController.height = 0.5f;
+            playerController.characterController.height = 0.4f;
             playerController.characterController.center = new Vector3(0, 0.25f, 0);
             animator.SetTrigger("Slide");
             playerController.isSliding = true;
-            Invoke("ResetCharacterHeight", 0.3f);
+            Invoke("ResetCharacterHeight", 0.5f);
 
         }
+    }
+    void ResetCharacterHeight()
+    {
+        playerController.characterController.height = 0.9f;
+        //animator.applyRootMotion = false;
+        playerController.isSliding = false;
+        playerController.characterController.center = new Vector3(0,centerY, 0);    
 
-        void ResetCharacterHeight() 
-        {
-            playerController.characterController.height = 1.65f;
-            //animator.applyRootMotion = false;
-            playerController.isSliding = false;
-            playerController.characterController.center = new Vector3(0, 0.82f, 0);
-
-        }
     }
 
 

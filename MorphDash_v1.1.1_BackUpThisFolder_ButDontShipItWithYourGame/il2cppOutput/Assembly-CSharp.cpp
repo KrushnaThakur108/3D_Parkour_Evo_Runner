@@ -1,0 +1,7201 @@
+﻿#include "pch-cpp.hpp"
+
+
+
+
+
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename T1, typename T2, typename T3, typename T4>
+struct VirtualActionInvoker4
+{
+	typedef void (*Action)(void*, T1, T2, T3, T4, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2, T3 p3, T4 p4)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, p2, p3, p4, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+
+struct Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB;
+struct Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404;
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
+struct Action_2_tD7438462601D3939500ED67463331FE00CFFBDB8;
+struct Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3;
+struct Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28;
+struct List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B;
+struct List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19;
+struct TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+struct SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192;
+struct SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct UIVertexU5BU5D_tBC532486B45D071A520751A90E819C77BA4E3D2F;
+struct Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA;
+struct Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C;
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883;
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C;
+struct BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832;
+struct Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B;
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184;
+struct CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B;
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26;
+struct CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860;
+struct CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A;
+struct Checkpoint_t73DBB588194FE620149319CC45C4187E6A9EB068;
+struct CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA;
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76;
+struct CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57;
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0;
+struct CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC;
+struct DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A;
+struct DeathZone_tFD5E700453C7679C9800977F8652CB51CA3882B2;
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+struct DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10;
+struct EventSystem_t61C51380B105BE9D2C39C4F15B7E655659957707;
+struct FixedJoystick_t7AA7F128A16A375A847AD0C7067993A6CC95DD7F;
+struct FloatingJoystick_t78A6A544FB6B2F38883EEC66D9FABF6E481E1A81;
+struct FontData_tB8E562846C6CB59C43260F69AE346B9BF3157224;
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F;
+struct GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8;
+struct GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6;
+struct GameplayUI_t9366A0B797C977A8B0DBA9FA78DBD17035C5A230;
+struct IFormatProvider_tC202922D43BFF3525109ABF3FB79625F5646AB52;
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E;
+struct Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A;
+struct JoystickPlayerExample_tD6DD431AB5B17F44428C240223A7B161AECC474B;
+struct JoystickSetterExample_t496DF774BC6E49244893C8EBE104A7972836817E;
+struct LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530;
+struct MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279;
+struct Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3;
+struct Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4;
+struct MethodInfo_t;
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71;
+struct NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472;
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C;
+struct ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231;
+struct PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76;
+struct PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95;
+struct PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB;
+struct RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670;
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5;
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C;
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99;
+struct String_t;
+struct Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62;
+struct TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC;
+struct TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4;
+struct Texture2D_tE6505BC111DD8A424A9DBE8E05D7D09E11FFFCF4;
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1;
+struct UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77;
+struct UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7;
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E;
+struct VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6;
+struct VertexHelper_tB905FCB02AE67CBEE5F265FE37A5938FC5D136FE;
+struct VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115;
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+struct CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD;
+struct WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC;
+struct CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8;
+struct ReapplyDrivenProperties_t3482EA130A01FF7EE2EEFE37F66A5215D08CFE24;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AA8FC0F14A0CC2F0BF75EEE4E23EEE6B0C0A0C37100DF55190C1E37A3ED7E07A_FieldInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CFF0EF2583659D98D66FBF98B12D757F2C75C72CACF9309439BACD7B577D6C09_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral0CE5C638AF24201A75D60BA1F4197C954A74D068;
+IL2CPP_EXTERN_C String_t* _stringLiteral1068E31ADF7AFED56E8FA8563F635165DA14E848;
+IL2CPP_EXTERN_C String_t* _stringLiteral1AEEE5B714D02F0678F783B2F2D25B49DC2C905B;
+IL2CPP_EXTERN_C String_t* _stringLiteral2409165FB90CD4A8B916FCA75790766B82C91748;
+IL2CPP_EXTERN_C String_t* _stringLiteral251C4D2B0649A18B891EF0AB81A65AB10DAEF1C7;
+IL2CPP_EXTERN_C String_t* _stringLiteral29DB20783641E976142B19F0A70514EA5E44AA45;
+IL2CPP_EXTERN_C String_t* _stringLiteral35D761F287940522415A48A5917C33A8EFF66750;
+IL2CPP_EXTERN_C String_t* _stringLiteral3C95DC36BC35028D124872E120F7701E290A66F6;
+IL2CPP_EXTERN_C String_t* _stringLiteral3E9BE989EC23055DF8CDD0BC9D9FC51965D2547B;
+IL2CPP_EXTERN_C String_t* _stringLiteral456DF37884C01DE6C53C0C01F6C1BC1E4013A6F2;
+IL2CPP_EXTERN_C String_t* _stringLiteral48CAF938B4E9425E7C636CE160D67551C511F454;
+IL2CPP_EXTERN_C String_t* _stringLiteral4C23A1F16F0F3E2B4A094902C41B0B271AD5FB51;
+IL2CPP_EXTERN_C String_t* _stringLiteral4FAD70ED3347504D8FC0F3DCB2CC3C657ECF3B7B;
+IL2CPP_EXTERN_C String_t* _stringLiteral52B810B012F4C40AE9935BD76EB1A37795894D44;
+IL2CPP_EXTERN_C String_t* _stringLiteral60D04435B29B2200B5DDE52C0679BF442EAA9101;
+IL2CPP_EXTERN_C String_t* _stringLiteral63E0B64CEFD27A3BEB5DB4E8B89C6B363D233819;
+IL2CPP_EXTERN_C String_t* _stringLiteral6BB5CFE068F57A71899FD40AE38F869DEC72AAD8;
+IL2CPP_EXTERN_C String_t* _stringLiteral6D8092D3872D0DDFFC6FE692EBAF239DE3CBF265;
+IL2CPP_EXTERN_C String_t* _stringLiteral6E1CB7C6103F25079BE1A6F61D75875BD47F5068;
+IL2CPP_EXTERN_C String_t* _stringLiteral70BE8061CE5B93A6FA0F846BF9AF61B048073D05;
+IL2CPP_EXTERN_C String_t* _stringLiteral77D08AA1BF2E5ACD3A0AD3CF5D9BEE22E035C484;
+IL2CPP_EXTERN_C String_t* _stringLiteral7DEA053660945A654BC24E37B67A2003A8FCBBB1;
+IL2CPP_EXTERN_C String_t* _stringLiteral93AA1208AFF98A9C66A00A335C416C056DC916AF;
+IL2CPP_EXTERN_C String_t* _stringLiteral93FB6FD752E724C537E1643024F1EFFA21094D6A;
+IL2CPP_EXTERN_C String_t* _stringLiteral98C4BBD4C25FB22951678DBFC2C1F54B8BE00292;
+IL2CPP_EXTERN_C String_t* _stringLiteral9C58EF6E08DA417B2FE8C844D197A53D16AE7B42;
+IL2CPP_EXTERN_C String_t* _stringLiteral9CADF05E1679B3182803A8EDB860A2CC2F7DDF4D;
+IL2CPP_EXTERN_C String_t* _stringLiteralA242E0EF74FB38B86DC60AEF5C5EF280284E5543;
+IL2CPP_EXTERN_C String_t* _stringLiteralA44FC5D70AF550D3061D5449526FDB949B8ED54E;
+IL2CPP_EXTERN_C String_t* _stringLiteralAB9E07EB089F90535EC3920B7B7010A8A7EEA55E;
+IL2CPP_EXTERN_C String_t* _stringLiteralB1A045E44E1F755C6564D6851F5F54352289542B;
+IL2CPP_EXTERN_C String_t* _stringLiteralB864B6FA573D97B96F35BAD648095E729E537C87;
+IL2CPP_EXTERN_C String_t* _stringLiteralC6297001719C93A8A7D0AA6D11E10A7A5C19CBA8;
+IL2CPP_EXTERN_C String_t* _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70;
+IL2CPP_EXTERN_C String_t* _stringLiteralCF1CD87FDFAC87AC835B1D3D847F56D3E6E59F66;
+IL2CPP_EXTERN_C String_t* _stringLiteralDBD8760F0E4E49A1C274D51CE66C3AF4D4F6DD1D;
+IL2CPP_EXTERN_C String_t* _stringLiteralDF953B1BAAE56A3E1998B6A1DC98AC472A4DAF75;
+IL2CPP_EXTERN_C String_t* _stringLiteralE9101F013BEAFAA59C19F93268A8F3236E9A52D8;
+IL2CPP_EXTERN_C String_t* _stringLiteralE9D8ED9C84425C467F5ECEE0DE067FC9433CFA5D;
+IL2CPP_EXTERN_C String_t* _stringLiteralEF0E6FAFEC9A9A688404E5EE387625F304D9942F;
+IL2CPP_EXTERN_C String_t* _stringLiteralF94AA61A44496A172D6895E76B62F1924A968126;
+IL2CPP_EXTERN_C String_t* _stringLiteralFDA32DC2E96C00474CE484C62A98501A5FB8786E;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisLevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530_m6D21947E18E4598B73B5245273C39BEB9C36E19E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231_mBCF7AC50A95F5CABB924CB7A30022AE6CA4F6730_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisPlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76_m07AD998722E692341B0ED72E27AF8E97EBDF81A6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_mE0F30FCA06CA7FB143ED3372C3A4070FB8708130_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* LevelManager_OnLevelLoaded_m2C16757B3EFDFFB48C684CB29E55A762660757E1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_FindFirstObjectByType_TisCheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA_m107BCFD23EA2A30446887D72289218742F2B5FE5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_FindFirstObjectByType_TisGameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8_mF9D25BDAF881C113B20C916E353611CC28C0554D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Object_FindFirstObjectByType_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_m7F3B86D5316975BED8C266D2757AF25F898576F4_RuntimeMethod_var;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+struct U3CModuleU3E_tBB65183F1134474D09FF49B95625D25472B9BA8B 
+{
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA  : public RuntimeObject
+{
+};
+struct AbstractEventData_tAE1A127ED657117548181D29FFE4B1B14D8E67F7  : public RuntimeObject
+{
+	bool ___m_Used;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0  : public RuntimeObject
+{
+	bool ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	bool ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	String_t* ___m_name;
+	String_t* ___englishname;
+	String_t* ___nativename;
+	String_t* ___iso3lang;
+	String_t* ___iso2lang;
+	String_t* ___win3lang;
+	String_t* ___territory;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___parent_culture;
+	bool ___constructed;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D* ___m_cultureData;
+	bool ___m_isInherited;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke
+{
+	int32_t ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	int32_t ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	char* ___m_name;
+	char* ___englishname;
+	char* ___nativename;
+	char* ___iso3lang;
+	char* ___iso2lang;
+	char* ___win3lang;
+	char* ___territory;
+	char** ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke* ___parent_culture;
+	int32_t ___constructed;
+	Il2CppSafeArray* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke* ___m_cultureData;
+	int32_t ___m_isInherited;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com
+{
+	int32_t ___m_isReadOnly;
+	int32_t ___cultureID;
+	int32_t ___parent_lcid;
+	int32_t ___datetime_index;
+	int32_t ___number_index;
+	int32_t ___default_calendar_type;
+	int32_t ___m_useUserOverride;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo;
+	Il2CppChar* ___m_name;
+	Il2CppChar* ___englishname;
+	Il2CppChar* ___nativename;
+	Il2CppChar* ___iso3lang;
+	Il2CppChar* ___iso2lang;
+	Il2CppChar* ___win3lang;
+	Il2CppChar* ___territory;
+	Il2CppChar** ___native_calendar_names;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo;
+	void* ___textinfo_data;
+	int32_t ___m_dataItem;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com* ___parent_culture;
+	int32_t ___constructed;
+	Il2CppSafeArray* ___cached_serialized_form;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com* ___m_cultureData;
+	int32_t ___m_isInherited;
+};
+struct NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472  : public RuntimeObject
+{
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___numberGroupSizes;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___currencyGroupSizes;
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___percentGroupSizes;
+	String_t* ___positiveSign;
+	String_t* ___negativeSign;
+	String_t* ___numberDecimalSeparator;
+	String_t* ___numberGroupSeparator;
+	String_t* ___currencyGroupSeparator;
+	String_t* ___currencyDecimalSeparator;
+	String_t* ___currencySymbol;
+	String_t* ___ansiCurrencySymbol;
+	String_t* ___nanSymbol;
+	String_t* ___positiveInfinitySymbol;
+	String_t* ___negativeInfinitySymbol;
+	String_t* ___percentDecimalSeparator;
+	String_t* ___percentGroupSeparator;
+	String_t* ___percentSymbol;
+	String_t* ___perMilleSymbol;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___nativeDigits;
+	int32_t ___m_dataItem;
+	int32_t ___numberDecimalDigits;
+	int32_t ___currencyDecimalDigits;
+	int32_t ___currencyPositivePattern;
+	int32_t ___currencyNegativePattern;
+	int32_t ___numberNegativePattern;
+	int32_t ___percentPositivePattern;
+	int32_t ___percentNegativePattern;
+	int32_t ___percentDecimalDigits;
+	int32_t ___digitSubstitution;
+	bool ___isReadOnly;
+	bool ___m_useUserOverride;
+	bool ___m_isInvariant;
+	bool ___validForParseAsNumber;
+	bool ___validForParseAsCurrency;
+};
+struct String_t  : public RuntimeObject
+{
+	int32_t ____stringLength;
+	Il2CppChar ____firstChar;
+};
+struct UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D  : public RuntimeObject
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+};
+struct YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+};
+struct BaseEventData_tE03A848325C0AE8E76C6CA15FD86395EBF83364F  : public AbstractEventData_tAE1A127ED657117548181D29FFE4B1B14D8E67F7
+{
+	EventSystem_t61C51380B105BE9D2C39C4F15B7E655659957707* ___m_EventSystem;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	bool ___m_value;
+};
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	uint8_t ___m_value;
+};
+struct Color_tD001788D726C3A7F1379BEED0260B9591F440C1F 
+{
+	float ___r;
+	float ___g;
+	float ___b;
+	float ___a;
+};
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	double ___m_value;
+};
+struct EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 
+{
+	union
+	{
+		struct
+		{
+			int32_t ___m_Data;
+		};
+		uint8_t EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8__padding[4];
+	};
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	int32_t ___m_value;
+};
+struct IntPtr_t 
+{
+	void* ___m_value;
+};
+struct LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB 
+{
+	int32_t ___m_Mask;
+};
+struct Single_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C 
+{
+	float ___m_value;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 
+{
+	float ___x;
+	float ___y;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+};
+struct Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 
+{
+	float ___x;
+	float ___y;
+	float ___z;
+	float ___w;
+};
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D383_tC6E0BF5F98BF353DC8841BAB44D88680361D0CAA 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D383_tC6E0BF5F98BF353DC8841BAB44D88680361D0CAA__padding[383];
+	};
+};
+#pragma pack(pop, tp)
+#pragma pack(push, tp, 1)
+struct __StaticArrayInitTypeSizeU3D938_tE4969C316384328F9F27D39F88AC400D47428D59 
+{
+	union
+	{
+		struct
+		{
+			union
+			{
+			};
+		};
+		uint8_t __StaticArrayInitTypeSizeU3D938_tE4969C316384328F9F27D39F88AC400D47428D59__padding[938];
+	};
+};
+#pragma pack(pop, tp)
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___FilePathsData;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	bool ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com
+{
+	Il2CppSafeArray* ___FilePathsData;
+	Il2CppSafeArray* ___TypesData;
+	int32_t ___TotalTypes;
+	int32_t ___TotalFiles;
+	int32_t ___IsEditorOnly;
+};
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C  : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D
+{
+	intptr_t ___m_Ptr;
+	Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* ___m_completeCallback;
+};
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C_marshaled_pinvoke : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_pinvoke
+{
+	intptr_t ___m_Ptr;
+	Il2CppMethodPointer ___m_completeCallback;
+};
+struct AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C_marshaled_com : public YieldInstruction_tFCE35FD0907950EFEE9BC2890AC664E41C53728D_marshaled_com
+{
+	intptr_t ___m_Ptr;
+	Il2CppMethodPointer ___m_completeCallback;
+};
+struct AxisOptions_tDAB77ABEDBF47EDDEF92087D95B653387EA039C7 
+{
+	int32_t ___value__;
+};
+struct CollisionFlags_t3132E5D974C485D3F3C97B7AF475965AB0C3F9C1 
+{
+	int32_t ___value__;
+};
+struct Delegate_t  : public RuntimeObject
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	RuntimeObject* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	bool ___method_is_virtual;
+};
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr;
+	intptr_t ___invoke_impl;
+	Il2CppIUnknown* ___m_target;
+	intptr_t ___method;
+	intptr_t ___delegate_trampoline;
+	intptr_t ___extra_arg;
+	intptr_t ___method_code;
+	intptr_t ___interp_method;
+	intptr_t ___interp_invoke_impl;
+	MethodInfo_t* ___method_info;
+	MethodInfo_t* ___original_method_info;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data;
+	int32_t ___method_is_virtual;
+};
+struct ForceMode_t603F3ECB085E4FDD30C91273A469047EA64F4459 
+{
+	int32_t ___value__;
+};
+struct JoystickType_t2D6C34908649D257D2ACAB701C26FC8F8531DB3F 
+{
+	int32_t ___value__;
+};
+struct KeyCode_t75B9ECCC26D858F55040DDFF9523681E996D17E9 
+{
+	int32_t ___value__;
+};
+struct LoadSceneMode_t3E17ADA25A3C4F14ECF6026741219437DA054963 
+{
+	int32_t ___value__;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C  : public RuntimeObject
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_pinvoke
+{
+	intptr_t ___m_CachedPtr;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_marshaled_com
+{
+	intptr_t ___m_CachedPtr;
+};
+struct PenStatus_tCAD6543115EF443E17410B52D37EC67BCC88ABB8 
+{
+	int32_t ___value__;
+};
+struct Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Direction;
+};
+struct RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Point;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___m_Normal;
+	uint32_t ___m_FaceID;
+	float ___m_Distance;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_UV;
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_Collider;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023_marshaled_pinvoke
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023_marshaled_com
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_GameObject;
+	BaseRaycaster_t7DC8158FD3CA0193455344379DD5FF7CD5F1F832* ___module;
+	float ___distance;
+	float ___index;
+	int32_t ___depth;
+	int32_t ___sortingGroupID;
+	int32_t ___sortingGroupOrder;
+	int32_t ___sortingLayer;
+	int32_t ___sortingOrder;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___origin;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldPosition;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___worldNormal;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___screenPosition;
+	int32_t ___displayIndex;
+	UIDocument_t4186BEBCC01278F63B895274AA08AD9ADFBF4C77* ___document;
+	VisualElement_t2667F9D19E62C7A315927506C06F223AB9234115* ___element;
+};
+struct RenderMode_tB63553E26C26A0B62C47B995F86AC41768494633 
+{
+	int32_t ___value__;
+};
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	intptr_t ___value;
+};
+struct SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 
+{
+	EntityId_t982FBD037EAC5CA077B1602A7EA40E3523AA0FC8 ___m_Value;
+};
+struct TouchPhase_t54E0A1AF80465997849420A72317B733E1D49A9E 
+{
+	int32_t ___value__;
+};
+struct TouchType_t84F82C73BC1A6012141735AD84DA67AA7F7AB43F 
+{
+	int32_t ___value__;
+};
+struct FillMethod_t36837ED12068DF1582CC20489D571B0BCAA7AD19 
+{
+	int32_t ___value__;
+};
+struct Type_t81D6F138C2FC745112D5247CD91BD483EDFFC041 
+{
+	int32_t ___value__;
+};
+struct InputButton_t7F40241CC7C406EBD574D426F736CB744DE86CDA 
+{
+	int32_t ___value__;
+};
+struct Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct GameObject_t76FEDD663AB33C991A9C9A23129337651094216F  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct MulticastDelegate_t  : public Delegate_t
+{
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates;
+};
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates;
+};
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates;
+};
+struct PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB  : public BaseEventData_tE03A848325C0AE8E76C6CA15FD86395EBF83364F
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerEnterU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___m_PointerPress;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3ClastPressU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CrawPointerPressU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerDragU3Ek__BackingField;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___U3CpointerClickU3Ek__BackingField;
+	RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 ___U3CpointerCurrentRaycastU3Ek__BackingField;
+	RaycastResult_tEC6A7B7CABA99C386F054F01E498AEC426CF8023 ___U3CpointerPressRaycastU3Ek__BackingField;
+	List_1_tB951CE80B58D1BF9650862451D8DAD8C231F207B* ___hovered;
+	bool ___U3CeligibleForClickU3Ek__BackingField;
+	int32_t ___U3CdisplayIndexU3Ek__BackingField;
+	int32_t ___U3CpointerIdU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CpositionU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CdeltaU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CpressPositionU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CworldPositionU3Ek__BackingField;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___U3CworldNormalU3Ek__BackingField;
+	float ___U3CclickTimeU3Ek__BackingField;
+	int32_t ___U3CclickCountU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CscrollDeltaU3Ek__BackingField;
+	bool ___U3CuseDragThresholdU3Ek__BackingField;
+	bool ___U3CdraggingU3Ek__BackingField;
+	int32_t ___U3CbuttonU3Ek__BackingField;
+	float ___U3CpressureU3Ek__BackingField;
+	float ___U3CtangentialPressureU3Ek__BackingField;
+	float ___U3CaltitudeAngleU3Ek__BackingField;
+	float ___U3CazimuthAngleU3Ek__BackingField;
+	float ___U3CtwistU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CtiltU3Ek__BackingField;
+	int32_t ___U3CpenStatusU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CradiusU3Ek__BackingField;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___U3CradiusVarianceU3Ek__BackingField;
+	bool ___U3CfullyExitedU3Ek__BackingField;
+	bool ___U3CreenteredU3Ek__BackingField;
+};
+struct Scene_tA1DC762B79745EB5140F054C884855B922318356 
+{
+	SceneHandle_t4C3B517546B91EF78A6ED15DDC6C54AB5E03D8A3 ___m_Handle;
+};
+struct Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99  : public Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C
+{
+};
+struct Touch_t03E51455ED508492B3F278903A0114FA0E87B417 
+{
+	int32_t ___m_FingerId;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_Position;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_RawPosition;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___m_PositionDelta;
+	float ___m_TimeDelta;
+	int32_t ___m_TapCount;
+	int32_t ___m_Phase;
+	int32_t ___m_Type;
+	float ___m_Pressure;
+	float ___m_maximumPossiblePressure;
+	float ___m_Radius;
+	float ___m_RadiusVariance;
+	float ___m_AltitudeAngle;
+	float ___m_AzimuthAngle;
+};
+struct Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB  : public MulticastDelegate_t
+{
+};
+struct Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Rigidbody_t268697F5A994213ED97393309870968BC1C7393C  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1  : public Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3
+{
+};
+struct Animator_t8A52E42AE54F76681838FE9E632683EF3952E883  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	uint32_t ___m_NonSerializedVersion;
+};
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+};
+struct CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A  : public Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76
+{
+};
+struct MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71  : public Behaviour_t01970CFBBA658497AE30F311C447DB0440BAB7FA
+{
+	CancellationTokenSource_tAAE1E0033BCFC233801F8CB4CED5C852B350CB7B* ___m_CancellationTokenSource;
+};
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5  : public Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1
+{
+};
+struct Checkpoint_t73DBB588194FE620149319CC45C4187E6A9EB068  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___levelStartPoint;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___currentCheckpoint;
+};
+struct CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	int32_t ___gems;
+};
+struct DeathZone_tFD5E700453C7679C9800977F8652CB51CA3882B2  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___gameOverPanel;
+};
+struct GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___skinButton;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___storeButton;
+	bool ___gameplayStarted;
+};
+struct GameplayUI_t9366A0B797C977A8B0DBA9FA78DBD17035C5A230  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	String_t* ___skinSceneName;
+	String_t* ___storeSceneName;
+};
+struct Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ___handleRange;
+	float ___deadZone;
+	int32_t ___axisOptions;
+	bool ___snapX;
+	bool ___snapY;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___background;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___handle;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___baseRect;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___canvas;
+	Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___cam;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___input;
+};
+struct JoystickPlayerExample_tD6DD431AB5B17F44428C240223A7B161AECC474B  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ___speed;
+	VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* ___variableJoystick;
+	Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* ___rb;
+};
+struct JoystickSetterExample_t496DF774BC6E49244893C8EBE104A7972836817E  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* ___variableJoystick;
+	Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* ___valueText;
+	Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* ___background;
+	SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* ___axisSprites;
+};
+struct LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___levelScenes;
+	MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* ___mainMenuUI;
+};
+struct MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___mainMenuPanel;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___settingsPanel;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___gameplayPanel;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___pausePanel;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___quitConfirmationPanel;
+	bool ___settingsOpenedFromPause;
+	bool ___quitOpenedFromPause;
+	LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* ___levelManager;
+};
+struct ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	float ___groundDistance;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___groundLayer;
+	float ___wallRunDistance;
+	float ___vaultDistance;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___vaultObstacleLayer;
+	float ___wallClimbDistance;
+	float ___slideObstacleDistance;
+	LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___slideObstacleLayer;
+	PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* ___playerAnimator;
+	bool ___U3CIsGroundedU3Ek__BackingField;
+};
+struct PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* ___animator;
+	ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* ___parkourDectector;
+	bool ___wasGrounded;
+	bool ___isVaulting;
+	bool ___isClimbing;
+	bool ___isEdgeClimbing;
+	bool ___isWallRunning;
+	bool ___isGameStarted;
+	PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* ___playerController;
+};
+struct PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+	CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* ___characterController;
+	float ___ForwardSpeed;
+	float ___horizontalSensitivity;
+	float ___horizontalInput;
+	float ___gravity;
+	float ___verticalVelocity;
+	float ___jumpHeight;
+	bool ___isJumping;
+	bool ___isSliding;
+	bool ___isDead;
+	ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* ___parkourDectector;
+};
+struct UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
+{
+};
+struct DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10  : public Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A
+{
+	float ___moveThreshold;
+};
+struct FixedJoystick_t7AA7F128A16A375A847AD0C7067993A6CC95DD7F  : public Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A
+{
+};
+struct FloatingJoystick_t78A6A544FB6B2F38883EEC66D9FABF6E481E1A81  : public Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A
+{
+};
+struct Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931  : public UIBehaviour_tB9D4295827BD2EEDEF0749200C6CA7090C742A9D
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_Material;
+	Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___m_Color;
+	bool ___m_SkipLayoutUpdate;
+	bool ___m_SkipMaterialUpdate;
+	bool ___m_RaycastTarget;
+	bool ___m_RaycastTargetCache;
+	Vector4_t58B63D32F48C0DBF50DE2C60794C4676C80EDBE3 ___m_RaycastPadding;
+	RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___m_RectTransform;
+	CanvasRenderer_tAB9A55A976C4E3B2B37D0CE5616E5685A8B43860* ___m_CanvasRenderer;
+	Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* ___m_Canvas;
+	bool ___m_VertsDirty;
+	bool ___m_MaterialDirty;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyLayoutCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyVertsCallback;
+	UnityAction_t11A1F3B953B365C072A5DCC32677EE1796A962A7* ___m_OnDirtyMaterialCallback;
+	Mesh_t6D9C539763A09BC2B12AEAEF36F6DFFC98AE63D4* ___m_CachedMesh;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___m_CachedUvs;
+	TweenRunner_1_t5BB0582F926E75E2FE795492679A6CF55A4B4BC4* ___m_ColorTweenRunner;
+	bool ___U3CuseLegacyMeshGenerationU3Ek__BackingField;
+};
+struct VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6  : public Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A
+{
+	float ___moveThreshold;
+	int32_t ___joystickType;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___fixedPosition;
+};
+struct MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E  : public Graphic_tCBFCA4585A19E2B75465AECFEAC43F4016BF7931
+{
+	bool ___m_ShouldRecalculateStencil;
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___m_MaskMaterial;
+	RectMask2D_tACF92BE999C791A665BD1ADEABF5BCEB82846670* ___m_ParentMask;
+	bool ___m_Maskable;
+	bool ___m_IsMaskingGraphic;
+	bool ___m_IncludeForMasking;
+	CullStateChangedEvent_t6073CD0D951EC1256BF74B8F9107D68FC89B99B8* ___m_OnCullStateChanged;
+	bool ___m_ShouldRecalculate;
+	int32_t ___m_StencilValue;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___m_Corners;
+};
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_Sprite;
+	Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___m_OverrideSprite;
+	int32_t ___m_Type;
+	bool ___m_PreserveAspect;
+	bool ___m_FillCenter;
+	int32_t ___m_FillMethod;
+	float ___m_FillAmount;
+	bool ___m_FillClockwise;
+	int32_t ___m_FillOrigin;
+	float ___m_AlphaHitTestMinimumThreshold;
+	bool ___m_Tracked;
+	bool ___m_UseSpriteMesh;
+	float ___m_PixelsPerUnitMultiplier;
+	float ___m_CachedReferencePixelsPerUnit;
+	SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192* ___m_SecondaryTextures;
+};
+struct Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62  : public MaskableGraphic_tFC5B6BE351C90DE53744DF2A70940242774B361E
+{
+	FontData_tB8E562846C6CB59C43260F69AE346B9BF3157224* ___m_FontData;
+	String_t* ___m_Text;
+	TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC* ___m_TextCache;
+	TextGenerator_t85D00417640A53953556C01F9D4E7DDE1ABD8FEC* ___m_TextCacheForLayout;
+	bool ___m_DisableFontTextureRebuiltCallback;
+	UIVertexU5BU5D_tBC532486B45D071A520751A90E819C77BA4E3D2F* ___m_TempVerts;
+};
+struct U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA_StaticFields
+{
+	__StaticArrayInitTypeSizeU3D383_tC6E0BF5F98BF353DC8841BAB44D88680361D0CAA ___AA8FC0F14A0CC2F0BF75EEE4E23EEE6B0C0A0C37100DF55190C1E37A3ED7E07A;
+	__StaticArrayInitTypeSizeU3D938_tE4969C316384328F9F27D39F88AC400D47428D59 ___CFF0EF2583659D98D66FBF98B12D757F2C75C72CACF9309439BACD7B577D6C09;
+};
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticFields
+{
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___invariant_culture_info;
+	RuntimeObject* ___shared_table_lock;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___default_current_culture;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentUICulture;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentCulture;
+	Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3* ___shared_by_number;
+	Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28* ___shared_by_name;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_UserPreferredCultureInfoInAppX;
+	bool ___IsTaiwanSku;
+};
+struct NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472_StaticFields
+{
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___invariantInfo;
+};
+struct String_t_StaticFields
+{
+	String_t* ___Empty;
+};
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	String_t* ___TrueString;
+	String_t* ___FalseString;
+};
+struct IntPtr_t_StaticFields
+{
+	intptr_t ___Zero;
+};
+struct Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___zeroVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___oneVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___upVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___downVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___leftVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___rightVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___positiveInfinityVector;
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___negativeInfinityVector;
+};
+struct Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___zeroVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___oneVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___upVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___downVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___leftVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___rightVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___forwardVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___backVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___positiveInfinityVector;
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___negativeInfinityVector;
+};
+struct Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_StaticFields
+{
+	int32_t ___OffsetOfInstanceIDInCPlusPlusObject;
+};
+struct Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184_StaticFields
+{
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreCull;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPreRender;
+	CameraCallback_t844E527BFE37BC0495E7F67993E43C07642DA9DD* ___onPostRender;
+};
+struct Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_StaticFields
+{
+	WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC* ___preWillRenderCanvases;
+	WillRenderCanvases_tA4A6E66DBA797DCB45B995DBA449A9D1D80D0FBC* ___willRenderCanvases;
+	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___U3CexternBeginRenderOverlaysU3Ek__BackingField;
+	Action_2_tD7438462601D3939500ED67463331FE00CFFBDB8* ___U3CexternRenderOverlaysBeforeU3Ek__BackingField;
+	Action_1_tD69A6DC9FBE94131E52F5A73B2A9D4AB51EEC404* ___U3CexternEndRenderOverlaysU3Ek__BackingField;
+};
+struct RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_StaticFields
+{
+	ReapplyDrivenProperties_t3482EA130A01FF7EE2EEFE37F66A5215D08CFE24* ___reapplyDrivenProperties;
+};
+struct CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_StaticFields
+{
+	CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* ___Instance;
+};
+struct GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_StaticFields
+{
+	GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* ___Instance;
+};
+struct Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_ETC1DefaultUI;
+	SecondarySpriteTextureU5BU5D_tC322D73EA4B9A8B747013A3584DEFEAFC0D87192* ___s_TempNewSecondaryTextures;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___s_VertScratch;
+	Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* ___s_UVScratch;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___s_Xy;
+	Vector3U5BU5D_tFF1859CCE176131B909E2044F76443064254679C* ___s_Uv;
+	List_1_tE6BB71ABF15905EFA2BE92C38A2716547AEADB19* ___m_TrackedTexturelessImages;
+	bool ___s_Initialized;
+};
+struct Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62_StaticFields
+{
+	Material_t18053F08F347D0DCA5E1140EC7EC4533DD8A14E3* ___s_DefaultText;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+struct SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* m_Items[1];
+
+	inline Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248  : public RuntimeArray
+{
+	ALIGN_FIELD (8) String_t* m_Items[1];
+
+	inline String_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, String_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline String_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, String_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+
+
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Component_GetComponentInParent_TisRuntimeObject_m6746D6BB99912B1B509746C993906492F86CD119_gshared (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Object_FindFirstObjectByType_TisRuntimeObject_mC5927319EB5B80095EFBA653D414D6F8AA87DC0A_gshared (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method) ;
+
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Joystick_get_Vertical_mA2B0917896CF9CE47A6D342D1734E43441C3D4BE (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Joystick_get_Horizontal_m78CF4472B86063E54254AC8AE0A52126E4008AFA (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Rigidbody_AddForce_mBDBC288D0E266BC1B62E3649B4FCE46E7EA9CCBC (Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_force, int32_t ___1_mode, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VariableJoystick_SetMode_mB9D0B9B6E2E4F431E36AED6F5AC989305ADDB1EE (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, int32_t ___0_joystickType, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Joystick_set_AxisOptions_m541692280806ECF76F7C2C710973AF9D8AB334C6_inline (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, int32_t ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE (Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* __this, Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Joystick_set_SnapX_mB2090989F6AC933B30823751D74E799FC8D9B87A_inline (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Joystick_set_SnapY_m7419D5EB972285A9E5E446CD668BEC266D11CD86_inline (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Joystick_get_Direction_m52502695D42BDAB6075089BDE442ABE72EAC81EC (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Vector2_ToString_mB47B29ECB21FA3A4ACEABEFA18077A5A6BBCCB27_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___0_str0, String_t* ___1_str1, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Joystick_SnapFloat_mADE5AF21C67A2298A08CD12F9A8ED73AFA866987 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, float ___0_value, int32_t ___1_snapAxis, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Joystick_get_AxisOptions_mA74F5FEE31C158E5179F0B108272ED28A661E388 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_set_HandleRange_m686B579A1F02EFCD4878BEA27EA606FC23CD2505 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_set_DeadZone_mD5699A14E5284026F303C8AF8D3457DFA9920F19 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, float ___0_value, const RuntimeMethod* method) ;
+inline RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+inline Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponentInParent_TisRuntimeObject_m6746D6BB99912B1B509746C993906492F86CD119_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_OnDrag_m39E69636AEDC0E471EAD1371A99F4694ECDBA1E9 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Canvas_get_renderMode_m1BEF259548C6CAD27E4466F31D20752D246688CC (Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* Canvas_get_worldCamera_mD2FDE13B61A5213F4E64B40008EB0A8D2D07B853 (Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransformUtility_WorldToScreenPoint_mC8701032E223BA296C43799F4AEE98626686238F (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___0_cam, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_worldPoint, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_sizeDelta_m822A8493F2035677384F1540A2E9E5ACE63010BB (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Division_m57A2DCD71E0CE7420851D705D1951F9238902AAB_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline (PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Canvas_get_scaleFactor_m6B8D694A68376EE5E13D9B0B0F037E2E90C99921 (Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Division_m707994C12D356E65E453CEE8F767E652B60911BF_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_FormatInput_mDDF7AF40138CF227F0106811C8749180FBF45342 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_Angle_mD94AAEA690169FE5882D60F8489C8BF63300C221_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_from, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_to, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* ___0_rect, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_screenPoint, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___2_cam, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___3_localPoint, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_pivot_mA8334AF05AA7FF09A173A2430F2BB9E85E5CBFFF (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_anchorMax_mEF870BE2A134CEB9C2326930A71D3961271297DB (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DynamicJoystick_set_MoveThreshold_m000C1AE325C0B9C33172E4202F2AFB59820517F9 (DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_Start_m5E46F090910AB69BE9838BFDB91A4F6E6934480C (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92 (GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Joystick_ScreenPointToAnchoredPosition_mC1EB7560E844BF682674E4E7BD640604BC12B024 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPosition, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_OnPointerDown_mF176903D532D9129C90BBBD00FD7714BA3A0D8E6 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_OnPointerUp_mEDED4DA77D954CBAC11CF82B57AB7A4DBFCDE22C (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680 (RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_HandleInput_m15A4E86369A1AF0A4A5727DEC0FD93212A99901C (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, float ___0_magnitude, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_normalised, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_radius, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___3_cam, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick__ctor_m9BBE494CA4714F24227F33CB54C10B4DA78BF06B (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, String_t* ___0_tag, const RuntimeMethod* method) ;
+inline CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* Object_FindFirstObjectByType_TisCheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA_m107BCFD23EA2A30446887D72289218742F2B5FE5 (const RuntimeMethod* method)
+{
+	return ((  CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* (*) (const RuntimeMethod*))Object_FindFirstObjectByType_TisRuntimeObject_mC5927319EB5B80095EFBA653D414D6F8AA87DC0A_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_x, Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___1_y, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CheckpointManager_SetCheckpoint_m7AC3E6E758E01F81B1BFD8EF1E15BF2480B0C7D0 (CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_checkpoint, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetKeyDown_mB237DEA6244132670D38990BAB77D813FBB028D2 (int32_t ___0_key, const RuntimeMethod* method) ;
+inline GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* Object_FindFirstObjectByType_TisGameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8_mF9D25BDAF881C113B20C916E353611CC28C0554D (const RuntimeMethod* method)
+{
+	return ((  GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* (*) (const RuntimeMethod*))Object_FindFirstObjectByType_TisRuntimeObject_mC5927319EB5B80095EFBA653D414D6F8AA87DC0A_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameOverManager_RevivePlayer_m93BAA72D4FC5DF4272E2701EDA767836B9878B74 (GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9 (RuntimeObject* ___0_message, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_obj, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7 (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C* ___0_target, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m093934F71A9B351911EE46311674ED463B180006 (String_t* ___0_str0, String_t* ___1_str1, String_t* ___2_str2, String_t* ___3_str3, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurrencyManager_AddGems_m3C18C32C14D4D1962F67F1F70960B8B153F07490 (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, int32_t ___0_amount, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CurrencyManager_SpendGems_m91E9BAEE4314E4A4BE9247D0485694EDE5FDA1C8 (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, int32_t ___0_amount, const RuntimeMethod* method) ;
+inline PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* Component_GetComponent_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_mE0F30FCA06CA7FB143ED3372C3A4070FB8708130 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_Die_m05D5887BD76E979C3DA3DB2D5E9032D30763BB2D (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameOverManager_ShowGameOver_mCEC26C953558E2E22804C5E43271EE0BF27BD0C8 (GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* __this, const RuntimeMethod* method) ;
+inline PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* Object_FindFirstObjectByType_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_m7F3B86D5316975BED8C266D2757AF25F898576F4 (const RuntimeMethod* method)
+{
+	return ((  PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* (*) (const RuntimeMethod*))Object_FindFirstObjectByType_TisRuntimeObject_mC5927319EB5B80095EFBA653D414D6F8AA87DC0A_gshared)(method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_RespawnAtCheckpoint_m4D91937A5F0F906E0C2B8129D519DE2F0B78FB7F (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameOverManager_HideGameOver_mFD9CBACB097AA77FE3D5B87EDEAECE83302FCE66 (GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* __this, const RuntimeMethod* method) ;
+inline PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* Component_GetComponent_TisPlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76_m07AD998722E692341B0ED72E27AF8E97EBDF81A6 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParkourDectector_DetectGround_mCB019419A99AC17C7F6D9A9A9889B4095249FEA6 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_VaultObstacle_m838015036E7DF88A825C0F603C4021514B5E847E (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_WallClimb_mA816C7A1FE519E28B037E4B6750AEA8C1DE0368B (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_WallRun_mC5DEB883E4F600F67A24B61243959A56A3A8C4C2 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_origin, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_direction, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline (LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___0_mask, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Physics_Raycast_m34AC1210E893A9EF969BD2C7104B10BE5B580025 (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 ___0_ray, RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5* ___1_hitInfo, float ___2_maxDistance, int32_t ___3_layerMask, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53 (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_start, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_dir, Color_tD001788D726C3A7F1379BEED0260B9591F440C1F ___2_color, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ParkourDectector_set_IsGrounded_m6309E6EBDAD445282D6C014D4269ECDD70C14E45_inline (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_red_mA2E53E7173FDC97E68E335049AB0FAAEE43A844D_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_blue_mF04A26CE61D6DA3C0D8B1C4720901B1028C7AB87_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_magenta_mE31C432891E0B3D23C8FB03CB3A38A60E7F52A9A_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_EdgeClimb_mA6EFCDCA00CAE5FEEC6ADF4F7A4006E6D5C278E4 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_purple_mE935F373F9C23292AA374A314762BC1A60542AD1_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_orange_mFD73F2E8D2263B31342BE7C6D6855A2D869CF112_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_Slide_m504858026C02799F732E6BEC86EA706972EA44AA (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_crimson_mDB8FC63AFE0542D0CD7C7D752713456A31F6FDF6_inline (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_olive_m26F32ACB80E404CBC1FC11C430C5A35E8013EE56_inline (const RuntimeMethod* method) ;
+inline Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+inline ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* Component_GetComponent_TisParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231_mBCF7AC50A95F5CABB924CB7A30022AE6CA4F6730 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ParkourDectector_get_IsGrounded_m92DA0BA618FCF402DABDD6735106262EE62C9C69_inline (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Animator_set_applyRootMotion_mA0953B6AEE43D4AF0837365E7BFF60FCC74B0F98 (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* __this, String_t* ___0_name, bool ___1_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_JumpAnimation_m37869C8AD60D47B7CCFF7A2967186927897DC0E1 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_VaultAnimation_m1438D56DCEBC4F33580AF53FB26251A8C04A3042 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_WallClimbAnimation_mCC59A8FE43B3743E9E422E6E14560C1FC3B32B8C (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_WallRunAnimation_m97FB8EAA80060390E7D2C10F226BBC1EB29BF262 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_SlideAnimation_mA60DCB43D4B35C2A6C465357D0F8B73B3CA6B39B (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanVault_mA7F7831E1A950D9D1C642ABCC7EEE917D32EFC8C (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Animator_SetTrigger_mC9CD54D627C8843EF6E159E167449D216EF6EB30 (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* __this, String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB (MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71* __this, String_t* ___0_methodName, float ___1_time, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterController_set_height_m7F8FCAFE75439842BAC1FFA1E302EFD812D170FB (CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanClimb_m72D73A4DA10C399E84AE34ED0F64E8576AC13119 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanWallRun_mED6064A1C7C6489FFFE7A714EA51DA60B4AA86E9 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanSlide_mADB8586ECF01422F6019641A065078865799914E (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CharacterController_set_center_mF22160684B1FB453417D5457B14FEF437B5646EB (CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+inline CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040 (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_HandleHorizontalInput_m5EC08D4487AFBE77A676FDE0253BC4360E92C753 (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CharacterController_Move_mE3F7AC1B4A2D6955980811C088B68ED3A31D2DA4 (CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_motion, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_JumpMovement_m6FBCD9A8AFE90159B5DFD93D78D8FFD74B222CE0 (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Input_get_touchCount_m057388BFC67A0F4CA53764B1022867ED81D01E39 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Touch_t03E51455ED508492B3F278903A0114FA0E87B417 Input_GetTouch_m75D99FE801A94279874FA8DC6B6ADAD35F5123B1 (int32_t ___0_index, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameplayStartUI_StartGameplay_m578F86BA3E2EC23A894F1285E50A6AED568359C0 (GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Input_GetMouseButtonDown_m8DFC792D15FFF15D311614D5CC6C5D055E5A1DE3 (int32_t ___0_button, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Screen_get_width_mF608FF3252213E7EFA1F0D2F744C28110E9E5AC9 (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Touch_get_position_m41B9EB0F3F3E1BE98CEB388253A9E31979CB964A_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Input_get_mousePosition_mFF21FBD2647DAE2A23BD4C45571CA95D05A0A42C (const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70 (Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* __this, bool ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Animator_set_speed_m933F4D6770122BC9D8A7FF82DE1CD33D514379FC (Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* __this, float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* CheckpointManager_GetRespawnPoint_m66FD1041078AF4627FFC758D7078CF2EBF1C84DF (CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156 (Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E (String_t* ___0_sceneName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D (String_t* ___0_key, int32_t ___1_defaultValue, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* SceneManager_LoadSceneAsync_m29D55D2C6CB7A019B26DA3F44C0881FF6AC491EC (String_t* ___0_sceneName, int32_t ___1_mode, const RuntimeMethod* method) ;
+inline void Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* __this, RuntimeObject* ___0_object, intptr_t ___1_method, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___0_object, ___1_method, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793 (AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* __this, Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* SceneManager_UnloadSceneAsync_mF6F4161EF48C6622AA1B5BC66B4A2CA736C4D2B2 (String_t* ___0_sceneName, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Scene_tA1DC762B79745EB5140F054C884855B922318356 SceneManager_GetSceneByName_m2A70CB2D1C586ED6747E82693785CA86F99FA9B9 (String_t* ___0_name, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Scene_IsValid_m0D5200731D3E26ECBBB55803F9242965A14A4599 (Scene_tA1DC762B79745EB5140F054C884855B922318356* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SceneManager_SetActiveScene_mA1DDACFD5A52B38B4B386EB51D467D0BC4E92A30 (Scene_tA1DC762B79745EB5140F054C884855B922318356 ___0_scene, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_ShowGameplay_m814BA2469047EB6C50757CC95E0F03637573FA40 (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) ;
+inline LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* Component_GetComponent_TisLevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530_m6D21947E18E4598B73B5245273C39BEB9C36E19E (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3* __this, const RuntimeMethod* method)
+{
+	return ((  LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* (*) (Component_t39FBE53E5EFCF4409111FB22C15FF73717632EC3*, const RuntimeMethod*))Component_GetComponent_TisRuntimeObject_m7181F81CAEC2CF53F5D2BC79B7425C16E1F80D33_gshared)(__this, method);
+}
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelManager_UnloadGamePlayScene_m77A70BD5D305D096F93CDA6DF8C5F66E003166D1 (LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* __this, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331 (float ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Application_Quit_mE304382DB9A6455C2A474C8F364C7387F37E9281 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___0_array, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___1_fldHandle, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Vector2_ToString_mC10F098442E56919947154402A77EDE28DC9B7BE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_Normalize_m52526AC1D25ED668DF8A5DE540769FA7D5671FC7 (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_Dot_mD510FC4765B9CF4F06E6AC6FEC0215F401EFD4FB_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___1_rhs, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___0_value, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6 (const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Single_ToString_mF468A56B3A746EFD805E0604EE7A2873DA157ADE (float* __this, String_t* ___0_format, RuntimeObject* ___1_provider, const RuntimeMethod* method) ;
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___0_format, RuntimeObject* ___1_arg0, RuntimeObject* ___2_arg1, const RuntimeMethod* method) ;
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75088
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPlayerExample_FixedUpdate_m9AEDBA111F95D67A006A5D3821956048224541B7 (JoystickPlayerExample_tD6DD431AB5B17F44428C240223A7B161AECC474B* __this, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickPlayerExample.cs:13>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0;
+		L_0 = Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline(NULL);
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_1 = __this->___variableJoystick;
+		NullCheck(L_1);
+		float L_2;
+		L_2 = Joystick_get_Vertical_mA2B0917896CF9CE47A6D342D1734E43441C3D4BE(L_1, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_0, L_2, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline(NULL);
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_5 = __this->___variableJoystick;
+		NullCheck(L_5);
+		float L_6;
+		L_6 = Joystick_get_Horizontal_m78CF4472B86063E54254AC8AE0A52126E4008AFA(L_5, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_4, L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_3, L_7, NULL);
+		V_0 = L_8;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickPlayerExample.cs:14>
+		Rigidbody_t268697F5A994213ED97393309870968BC1C7393C* L_9 = __this->___rb;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = V_0;
+		float L_11 = __this->___speed;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_10, L_11, NULL);
+		float L_13;
+		L_13 = Time_get_fixedDeltaTime_m43136893D00AF5D5FE80AD05609558F6E2381381(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_13, NULL);
+		NullCheck(L_9);
+		Rigidbody_AddForce_mBDBC288D0E266BC1B62E3649B4FCE46E7EA9CCBC(L_9, L_14, 2, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickPlayerExample.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 75089
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickPlayerExample__ctor_m702422E0AE29402330CF41FDDBEE76F0506342E2 (JoystickPlayerExample_tD6DD431AB5B17F44428C240223A7B161AECC474B* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75090
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickSetterExample_ModeChanged_m35AF30EE3E6C8CEBF064A7AB80F5795E9AF06D23 (JoystickSetterExample_t496DF774BC6E49244893C8EBE104A7972836817E* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___0_index;
+		switch (L_0)
+		{
+			case 0:
+			{
+				goto IL_0013;
+			}
+			case 1:
+			{
+				goto IL_0020;
+			}
+			case 2:
+			{
+				goto IL_002d;
+			}
+		}
+	}
+	{
+		return;
+	}
+
+IL_0013:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:18>
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_1 = __this->___variableJoystick;
+		NullCheck(L_1);
+		VariableJoystick_SetMode_mB9D0B9B6E2E4F431E36AED6F5AC989305ADDB1EE(L_1, 0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:19>
+		return;
+	}
+
+IL_0020:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:21>
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_2 = __this->___variableJoystick;
+		NullCheck(L_2);
+		VariableJoystick_SetMode_mB9D0B9B6E2E4F431E36AED6F5AC989305ADDB1EE(L_2, 1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:22>
+		return;
+	}
+
+IL_002d:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:24>
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_3 = __this->___variableJoystick;
+		NullCheck(L_3);
+		VariableJoystick_SetMode_mB9D0B9B6E2E4F431E36AED6F5AC989305ADDB1EE(L_3, 2, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 75091
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickSetterExample_AxisChanged_m5CA220FEA14E06BD8A445E31C5B66E4601C5E404 (JoystickSetterExample_t496DF774BC6E49244893C8EBE104A7972836817E* __this, int32_t ___0_index, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___0_index;
+		switch (L_0)
+		{
+			case 0:
+			{
+				goto IL_0013;
+			}
+			case 1:
+			{
+				goto IL_0033;
+			}
+			case 2:
+			{
+				goto IL_0053;
+			}
+		}
+	}
+	{
+		return;
+	}
+
+IL_0013:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:36>
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_1 = __this->___variableJoystick;
+		NullCheck(L_1);
+		Joystick_set_AxisOptions_m541692280806ECF76F7C2C710973AF9D8AB334C6_inline(L_1, 0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:37>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_2 = __this->___background;
+		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_3 = __this->___axisSprites;
+		int32_t L_4 = ___0_index;
+		NullCheck(L_3);
+		int32_t L_5 = L_4;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_6 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_5));
+		NullCheck(L_2);
+		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_2, L_6, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:38>
+		return;
+	}
+
+IL_0033:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:40>
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_7 = __this->___variableJoystick;
+		NullCheck(L_7);
+		Joystick_set_AxisOptions_m541692280806ECF76F7C2C710973AF9D8AB334C6_inline(L_7, 1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:41>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_8 = __this->___background;
+		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_9 = __this->___axisSprites;
+		int32_t L_10 = ___0_index;
+		NullCheck(L_9);
+		int32_t L_11 = L_10;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_12 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_11));
+		NullCheck(L_8);
+		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_8, L_12, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:42>
+		return;
+	}
+
+IL_0053:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:44>
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_13 = __this->___variableJoystick;
+		NullCheck(L_13);
+		Joystick_set_AxisOptions_m541692280806ECF76F7C2C710973AF9D8AB334C6_inline(L_13, 2, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:45>
+		Image_tBC1D03F63BF71132E9A5E472B8742F172A011E7E* L_14 = __this->___background;
+		SpriteU5BU5D_tCEE379E10CAD9DBFA770B331480592548ED0EA1B* L_15 = __this->___axisSprites;
+		int32_t L_16 = ___0_index;
+		NullCheck(L_15);
+		int32_t L_17 = L_16;
+		Sprite_tAFF74BC83CD68037494CB0B4F28CBDF8971CAB99* L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
+		NullCheck(L_14);
+		Image_set_sprite_mC0C248340BA27AAEE56855A3FAFA0D8CA12956DE(L_14, L_18, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:50>
+		return;
+	}
+}
+// Method Definition Index: 75092
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickSetterExample_SnapX_m25A77C3DE4C6DBBE3B4A58E2DE8CD44B1773D6A1 (JoystickSetterExample_t496DF774BC6E49244893C8EBE104A7972836817E* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:54>
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_0 = __this->___variableJoystick;
+		bool L_1 = ___0_value;
+		NullCheck(L_0);
+		Joystick_set_SnapX_mB2090989F6AC933B30823751D74E799FC8D9B87A_inline(L_0, L_1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:55>
+		return;
+	}
+}
+// Method Definition Index: 75093
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickSetterExample_SnapY_m54FE8DCB2CE8D2BF5D2CDF84C68DE263F0E25B1B (JoystickSetterExample_t496DF774BC6E49244893C8EBE104A7972836817E* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:59>
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_0 = __this->___variableJoystick;
+		bool L_1 = ___0_value;
+		NullCheck(L_0);
+		Joystick_set_SnapY_m7419D5EB972285A9E5E446CD668BEC266D11CD86_inline(L_0, L_1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:60>
+		return;
+	}
+}
+// Method Definition Index: 75094
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickSetterExample_Update_m99B2432D22FE669B4DC3209696AD4A62096C7D41 (JoystickSetterExample_t496DF774BC6E49244893C8EBE104A7972836817E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralFDA32DC2E96C00474CE484C62A98501A5FB8786E);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:64>
+		Text_tD60B2346DAA6666BF0D822FF607F0B220C2B9E62* L_0 = __this->___valueText;
+		VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* L_1 = __this->___variableJoystick;
+		NullCheck(L_1);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
+		L_2 = Joystick_get_Direction_m52502695D42BDAB6075089BDE442ABE72EAC81EC(L_1, NULL);
+		V_0 = L_2;
+		String_t* L_3;
+		L_3 = Vector2_ToString_mB47B29ECB21FA3A4ACEABEFA18077A5A6BBCCB27_inline((&V_0), NULL);
+		String_t* L_4;
+		L_4 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteralFDA32DC2E96C00474CE484C62A98501A5FB8786E, L_3, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(75, L_0, L_4);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Examples/JoystickSetterExample.cs:65>
+		return;
+	}
+}
+// Method Definition Index: 75095
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void JoystickSetterExample__ctor_m2A3D66E05BCDF78D0F116348094717BEBA73EC91 (JoystickSetterExample_t496DF774BC6E49244893C8EBE104A7972836817E* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75096
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Joystick_get_Horizontal_m78CF4472B86063E54254AC8AE0A52126E4008AFA (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:8>
+		bool L_0 = __this->___snapX;
+		if (L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___input);
+		float L_2 = L_1->___x;
+		return L_2;
+	}
+
+IL_0014:
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_3 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___input);
+		float L_4 = L_3->___x;
+		float L_5;
+		L_5 = Joystick_SnapFloat_mADE5AF21C67A2298A08CD12F9A8ED73AFA866987(__this, L_4, 1, NULL);
+		return L_5;
+	}
+}
+// Method Definition Index: 75097
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Joystick_get_Vertical_mA2B0917896CF9CE47A6D342D1734E43441C3D4BE (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:9>
+		bool L_0 = __this->___snapY;
+		if (L_0)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___input);
+		float L_2 = L_1->___y;
+		return L_2;
+	}
+
+IL_0014:
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_3 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___input);
+		float L_4 = L_3->___y;
+		float L_5;
+		L_5 = Joystick_SnapFloat_mADE5AF21C67A2298A08CD12F9A8ED73AFA866987(__this, L_4, 2, NULL);
+		return L_5;
+	}
+}
+// Method Definition Index: 75098
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Joystick_get_Direction_m52502695D42BDAB6075089BDE442ABE72EAC81EC (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:10>
+		float L_0;
+		L_0 = Joystick_get_Horizontal_m78CF4472B86063E54254AC8AE0A52126E4008AFA(__this, NULL);
+		float L_1;
+		L_1 = Joystick_get_Vertical_mA2B0917896CF9CE47A6D342D1734E43441C3D4BE(__this, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_2), L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// Method Definition Index: 75099
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Joystick_get_HandleRange_mB38F0D3B6ADE2D1557D7A3D6759C469F17509D77 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:14>
+		float L_0 = __this->___handleRange;
+		return L_0;
+	}
+}
+// Method Definition Index: 75100
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_set_HandleRange_m686B579A1F02EFCD4878BEA27EA606FC23CD2505 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:15>
+		float L_0 = ___0_value;
+		float L_1;
+		L_1 = fabsf(L_0);
+		__this->___handleRange = L_1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 75101
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Joystick_get_DeadZone_mCE52B635A8CF24F6DD867C14E34094515DE6AEFC (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:20>
+		float L_0 = __this->___deadZone;
+		return L_0;
+	}
+}
+// Method Definition Index: 75102
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_set_DeadZone_mD5699A14E5284026F303C8AF8D3457DFA9920F19 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:21>
+		float L_0 = ___0_value;
+		float L_1;
+		L_1 = fabsf(L_0);
+		__this->___deadZone = L_1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:21>
+		return;
+	}
+}
+// Method Definition Index: 75103
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Joystick_get_AxisOptions_mA74F5FEE31C158E5179F0B108272ED28A661E388 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:24>
+		int32_t L_0;
+		L_0 = Joystick_get_AxisOptions_mA74F5FEE31C158E5179F0B108272ED28A661E388(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75104
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_set_AxisOptions_m541692280806ECF76F7C2C710973AF9D8AB334C6 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:24>
+		int32_t L_0 = ___0_value;
+		__this->___axisOptions = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 75105
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Joystick_get_SnapX_m51CAFDCC399606BA82986908700AAA45668A0F40 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:25>
+		bool L_0 = __this->___snapX;
+		return L_0;
+	}
+}
+// Method Definition Index: 75106
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_set_SnapX_mB2090989F6AC933B30823751D74E799FC8D9B87A (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:25>
+		bool L_0 = ___0_value;
+		__this->___snapX = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:25>
+		return;
+	}
+}
+// Method Definition Index: 75107
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Joystick_get_SnapY_m35AFC1AD1DF5EDE5FCE8BAFEBE91AD51D7451613 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:26>
+		bool L_0 = __this->___snapY;
+		return L_0;
+	}
+}
+// Method Definition Index: 75108
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_set_SnapY_m7419D5EB972285A9E5E446CD668BEC266D11CD86 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:26>
+		bool L_0 = ___0_value;
+		__this->___snapY = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:26>
+		return;
+	}
+}
+// Method Definition Index: 75109
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_Start_m5E46F090910AB69BE9838BFDB91A4F6E6934480C (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3C95DC36BC35028D124872E120F7701E290A66F6);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:45>
+		float L_0 = __this->___handleRange;
+		Joystick_set_HandleRange_m686B579A1F02EFCD4878BEA27EA606FC23CD2505(__this, L_0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:46>
+		float L_1 = __this->___deadZone;
+		Joystick_set_DeadZone_mD5699A14E5284026F303C8AF8D3457DFA9920F19(__this, L_1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:47>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2;
+		L_2 = Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4(__this, Component_GetComponent_TisRectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5_m0640480E7E38BB88B0D1F6AD59E697C8EE6AAFA4_RuntimeMethod_var);
+		__this->___baseRect = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___baseRect), (void*)L_2);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:48>
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_3;
+		L_3 = Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3(__this, Component_GetComponentInParent_TisCanvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26_m5FB554DD7C0F662DAB84C0F292B221CAE3F0A5B3_RuntimeMethod_var);
+		__this->___canvas = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___canvas), (void*)L_3);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:49>
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_4 = __this->___canvas;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_0048;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:50>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogError_mB00B2B4468EF3CAF041B038D840820FB84C924B2(_stringLiteral3C95DC36BC35028D124872E120F7701E290A66F6, NULL);
+	}
+
+IL_0048:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:52>
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&V_0), (0.5f), (0.5f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:53>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = __this->___background;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = V_0;
+		NullCheck(L_6);
+		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_6, L_7, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:54>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = __this->___handle;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9 = V_0;
+		NullCheck(L_8);
+		RectTransform_set_anchorMin_m931442ABE3368D6D4309F43DF1D64AB64B0F52E3(L_8, L_9, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:55>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_10 = __this->___handle;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11 = V_0;
+		NullCheck(L_10);
+		RectTransform_set_anchorMax_m52829ABEDD229ABD3DA20BCA676FA1DCA4A39B7D(L_10, L_11, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:56>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_12 = __this->___handle;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = V_0;
+		NullCheck(L_12);
+		RectTransform_set_pivot_m79D0177D383D432A93C2615F1932B739B1C6E146(L_12, L_13, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:57>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_14 = __this->___handle;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15;
+		L_15 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		NullCheck(L_14);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_14, L_15, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:58>
+		return;
+	}
+}
+// Method Definition Index: 75110
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_OnPointerDown_mF176903D532D9129C90BBBD00FD7714BA3A0D8E6 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:62>
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_0 = ___0_eventData;
+		Joystick_OnDrag_m39E69636AEDC0E471EAD1371A99F4694ECDBA1E9(__this, L_0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:63>
+		return;
+	}
+}
+// Method Definition Index: 75111
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_OnDrag_m39E69636AEDC0E471EAD1371A99F4694ECDBA1E9 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:67>
+		__this->___cam = (Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cam), (void*)(Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184*)NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:68>
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_0 = __this->___canvas;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = Canvas_get_renderMode_m1BEF259548C6CAD27E4466F31D20752D246688CC(L_0, NULL);
+		if ((!(((uint32_t)L_1) == ((uint32_t)1))))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:69>
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_2 = __this->___canvas;
+		NullCheck(L_2);
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3;
+		L_3 = Canvas_get_worldCamera_mD2FDE13B61A5213F4E64B40008EB0A8D2D07B853(L_2, NULL);
+		__this->___cam = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cam), (void*)L_3);
+	}
+
+IL_0026:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:71>
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_4 = __this->___cam;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = __this->___background;
+		NullCheck(L_5);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_5, NULL);
+		il2cpp_codegen_runtime_class_init_inline(RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7;
+		L_7 = RectTransformUtility_WorldToScreenPoint_mC8701032E223BA296C43799F4AEE98626686238F(L_4, L_6, NULL);
+		V_0 = L_7;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:72>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = __this->___background;
+		NullCheck(L_8);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
+		L_9 = RectTransform_get_sizeDelta_m822A8493F2035677384F1540A2E9E5ACE63010BB(L_8, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10;
+		L_10 = Vector2_op_Division_m57A2DCD71E0CE7420851D705D1951F9238902AAB_inline(L_9, (2.0f), NULL);
+		V_1 = L_10;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:73>
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_11 = ___0_eventData;
+		NullCheck(L_11);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12;
+		L_12 = PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline(L_11, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13 = V_0;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
+		L_14 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_12, L_13, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15 = V_1;
+		Canvas_t2DB4CEFDFF732884866C83F11ABF75F5AE8FFB26* L_16 = __this->___canvas;
+		NullCheck(L_16);
+		float L_17;
+		L_17 = Canvas_get_scaleFactor_m6B8D694A68376EE5E13D9B0B0F037E2E90C99921(L_16, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18;
+		L_18 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_15, L_17, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19;
+		L_19 = Vector2_op_Division_m707994C12D356E65E453CEE8F767E652B60911BF_inline(L_14, L_18, NULL);
+		__this->___input = L_19;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:74>
+		Joystick_FormatInput_mDDF7AF40138CF227F0106811C8749180FBF45342(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:75>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_20 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___input);
+		float L_21;
+		L_21 = Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline(L_20, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_22 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___input);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_23;
+		L_23 = Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_inline(L_22, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_24 = V_1;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_25 = __this->___cam;
+		VirtualActionInvoker4< float, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* >::Invoke(9, __this, L_21, L_23, L_24, L_25);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:76>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_26 = __this->___handle;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_27 = __this->___input;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_28 = V_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_29;
+		L_29 = Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442_inline(L_27, L_28, NULL);
+		float L_30 = __this->___handleRange;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_31;
+		L_31 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_29, L_30, NULL);
+		NullCheck(L_26);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_26, L_31, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:77>
+		return;
+	}
+}
+// Method Definition Index: 75112
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_HandleInput_m15A4E86369A1AF0A4A5727DEC0FD93212A99901C (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, float ___0_magnitude, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_normalised, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_radius, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___3_cam, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:81>
+		float L_0 = ___0_magnitude;
+		float L_1 = __this->___deadZone;
+		if ((!(((float)L_0) > ((float)L_1))))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:83>
+		float L_2 = ___0_magnitude;
+		if ((!(((float)L_2) > ((float)(1.0f)))))
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:84>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___1_normalised;
+		__this->___input = L_3;
+		return;
+	}
+
+IL_0019:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:87>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4;
+		L_4 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		__this->___input = L_4;
+	}
+
+IL_0024:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:88>
+		return;
+	}
+}
+// Method Definition Index: 75113
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_FormatInput_mDDF7AF40138CF227F0106811C8749180FBF45342 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:92>
+		int32_t L_0 = __this->___axisOptions;
+		if ((!(((uint32_t)L_0) == ((uint32_t)1))))
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:93>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_1 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___input);
+		float L_2 = L_1->___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
+		memset((&L_3), 0, sizeof(L_3));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_3), L_2, (0.0f), NULL);
+		__this->___input = L_3;
+		return;
+	}
+
+IL_0025:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:94>
+		int32_t L_4 = __this->___axisOptions;
+		if ((!(((uint32_t)L_4) == ((uint32_t)2))))
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:95>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_5 = (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7*)(&__this->___input);
+		float L_6 = L_5->___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7;
+		memset((&L_7), 0, sizeof(L_7));
+		Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline((&L_7), (0.0f), L_6, NULL);
+		__this->___input = L_7;
+	}
+
+IL_0049:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:96>
+		return;
+	}
+}
+// Method Definition Index: 75114
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float Joystick_SnapFloat_mADE5AF21C67A2298A08CD12F9A8ED73AFA866987 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, float ___0_value, int32_t ___1_snapAxis, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	int32_t G_B10_0 = 0;
+	int32_t G_B18_0 = 0;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:100>
+		float L_0 = ___0_value;
+		if ((!(((float)L_0) == ((float)(0.0f)))))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:101>
+		float L_1 = ___0_value;
+		return L_1;
+	}
+
+IL_000a:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:103>
+		int32_t L_2 = __this->___axisOptions;
+		if (L_2)
+		{
+			goto IL_0075;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:105>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = __this->___input;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4;
+		L_4 = Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline(NULL);
+		float L_5;
+		L_5 = Vector2_Angle_mD94AAEA690169FE5882D60F8489C8BF63300C221_inline(L_3, L_4, NULL);
+		V_0 = L_5;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:106>
+		int32_t L_6 = ___1_snapAxis;
+		if ((!(((uint32_t)L_6) == ((uint32_t)1))))
+		{
+			goto IL_004b;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:108>
+		float L_7 = V_0;
+		if ((((float)L_7) < ((float)(22.5f))))
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		float L_8 = V_0;
+		if ((!(((float)L_8) > ((float)(157.5f)))))
+		{
+			goto IL_003d;
+		}
+	}
+
+IL_0037:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:109>
+		return (0.0f);
+	}
+
+IL_003d:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:111>
+		float L_9 = ___0_value;
+		if ((((float)L_9) > ((float)(0.0f))))
+		{
+			goto IL_0048;
+		}
+	}
+	{
+		G_B10_0 = (-1);
+		goto IL_0049;
+	}
+
+IL_0048:
+	{
+		G_B10_0 = 1;
+	}
+
+IL_0049:
+	{
+		return ((float)G_B10_0);
+	}
+
+IL_004b:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:113>
+		int32_t L_10 = ___1_snapAxis;
+		if ((!(((uint32_t)L_10) == ((uint32_t)2))))
+		{
+			goto IL_0073;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:115>
+		float L_11 = V_0;
+		if ((!(((float)L_11) > ((float)(67.5f)))))
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		float L_12 = V_0;
+		if ((!(((float)L_12) < ((float)(112.5f)))))
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:116>
+		return (0.0f);
+	}
+
+IL_0065:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:118>
+		float L_13 = ___0_value;
+		if ((((float)L_13) > ((float)(0.0f))))
+		{
+			goto IL_0070;
+		}
+	}
+	{
+		G_B18_0 = (-1);
+		goto IL_0071;
+	}
+
+IL_0070:
+	{
+		G_B18_0 = 1;
+	}
+
+IL_0071:
+	{
+		return ((float)G_B18_0);
+	}
+
+IL_0073:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:120>
+		float L_14 = ___0_value;
+		return L_14;
+	}
+
+IL_0075:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:124>
+		float L_15 = ___0_value;
+		if ((!(((float)L_15) > ((float)(0.0f)))))
+		{
+			goto IL_0083;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:125>
+		return (1.0f);
+	}
+
+IL_0083:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:126>
+		float L_16 = ___0_value;
+		if ((!(((float)L_16) < ((float)(0.0f)))))
+		{
+			goto IL_0091;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:127>
+		return (-1.0f);
+	}
+
+IL_0091:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:129>
+		return (0.0f);
+	}
+}
+// Method Definition Index: 75115
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick_OnPointerUp_mEDED4DA77D954CBAC11CF82B57AB7A4DBFCDE22C (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:134>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
+		L_0 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		__this->___input = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:135>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1 = __this->___handle;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
+		L_2 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		NullCheck(L_1);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_1, L_2, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:136>
+		return;
+	}
+}
+// Method Definition Index: 75116
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Joystick_ScreenPointToAnchoredPosition_mC1EB7560E844BF682674E4E7BD640604BC12B024 (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_screenPosition, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:140>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
+		L_0 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		V_0 = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:141>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1 = __this->___baseRect;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___0_screenPosition;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_3 = __this->___cam;
+		il2cpp_codegen_runtime_class_init_inline(RectTransformUtility_t65C00A84A72F17D78B81F2E7D88C2AA98AB61244_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = RectTransformUtility_ScreenPointToLocalPointInRectangle_m01A75CAFB6D1019F1C65BA606635EAB10AF31195(L_1, L_2, L_3, (&V_0), NULL);
+		if (!L_4)
+		{
+			goto IL_0060;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:143>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = __this->___baseRect;
+		NullCheck(L_5);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
+		L_6 = RectTransform_get_pivot_mA8334AF05AA7FF09A173A2430F2BB9E85E5CBFFF(L_5, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_7 = __this->___baseRect;
+		NullCheck(L_7);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
+		L_8 = RectTransform_get_sizeDelta_m822A8493F2035677384F1540A2E9E5ACE63010BB(L_7, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
+		L_9 = Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442_inline(L_6, L_8, NULL);
+		V_1 = L_9;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:144>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10 = V_0;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_11 = __this->___background;
+		NullCheck(L_11);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12;
+		L_12 = RectTransform_get_anchorMax_mEF870BE2A134CEB9C2326930A71D3961271297DB(L_11, NULL);
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_13 = __this->___baseRect;
+		NullCheck(L_13);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14;
+		L_14 = RectTransform_get_sizeDelta_m822A8493F2035677384F1540A2E9E5ACE63010BB(L_13, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15;
+		L_15 = Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442_inline(L_12, L_14, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16;
+		L_16 = Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline(L_10, L_15, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_17 = V_1;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_18;
+		L_18 = Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline(L_16, L_17, NULL);
+		return L_18;
+	}
+
+IL_0060:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:146>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19;
+		L_19 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		return L_19;
+	}
+}
+// Method Definition Index: 75117
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Joystick__ctor_m9BBE494CA4714F24227F33CB54C10B4DA78BF06B (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:28>
+		__this->___handleRange = (1.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:41>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
+		L_0 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		__this->___input = L_0;
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75118
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float DynamicJoystick_get_MoveThreshold_m16C670C1DA0A45E83F6F87C4304F459EDDEEDD5A (DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:8>
+		float L_0 = __this->___moveThreshold;
+		return L_0;
+	}
+}
+// Method Definition Index: 75119
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DynamicJoystick_set_MoveThreshold_m000C1AE325C0B9C33172E4202F2AFB59820517F9 (DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:8>
+		float L_0 = ___0_value;
+		float L_1;
+		L_1 = fabsf(L_0);
+		__this->___moveThreshold = L_1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:8>
+		return;
+	}
+}
+// Method Definition Index: 75120
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DynamicJoystick_Start_mFE16C6CE0B753F08E79A2AEC75782DEEF3B96F72 (DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:14>
+		float L_0 = __this->___moveThreshold;
+		DynamicJoystick_set_MoveThreshold_m000C1AE325C0B9C33172E4202F2AFB59820517F9(__this, L_0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:15>
+		Joystick_Start_m5E46F090910AB69BE9838BFDB91A4F6E6934480C(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:16>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_1);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
+		L_2 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_1, NULL);
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:17>
+		return;
+	}
+}
+// Method Definition Index: 75121
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DynamicJoystick_OnPointerDown_mBFA3026A0DA4A6B53C0E747A1E892CBC7F43E136 (DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:21>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_1 = ___0_eventData;
+		NullCheck(L_1);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
+		L_2 = PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline(L_1, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
+		L_3 = Joystick_ScreenPointToAnchoredPosition_mC1EB7560E844BF682674E4E7BD640604BC12B024(__this, L_2, NULL);
+		NullCheck(L_0);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_0, L_3, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:22>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_4);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
+		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_4, NULL);
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:23>
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_6 = ___0_eventData;
+		Joystick_OnPointerDown_mF176903D532D9129C90BBBD00FD7714BA3A0D8E6(__this, L_6, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 75122
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DynamicJoystick_OnPointerUp_m10389907A9D3362F6B75FDC5F35AF37A5DD5AE7C (DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:28>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_0);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
+		L_1 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_0, NULL);
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:29>
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_2 = ___0_eventData;
+		Joystick_OnPointerUp_mEDED4DA77D954CBAC11CF82B57AB7A4DBFCDE22C(__this, L_2, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 75123
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DynamicJoystick_HandleInput_m3F157F4825BE6682228C8E135581C6404D268506 (DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10* __this, float ___0_magnitude, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_normalised, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_radius, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___3_cam, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:34>
+		float L_0 = ___0_magnitude;
+		float L_1 = __this->___moveThreshold;
+		if ((!(((float)L_0) > ((float)L_1))))
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:36>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_normalised;
+		float L_3 = ___0_magnitude;
+		float L_4 = __this->___moveThreshold;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_5;
+		L_5 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_2, ((float)il2cpp_codegen_subtract(L_3, L_4)), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___2_radius;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7;
+		L_7 = Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442_inline(L_5, L_6, NULL);
+		V_0 = L_7;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:37>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_8 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = L_8;
+		NullCheck(L_9);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_10;
+		L_10 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_9, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11 = V_0;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12;
+		L_12 = Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline(L_10, L_11, NULL);
+		NullCheck(L_9);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_9, L_12, NULL);
+	}
+
+IL_0035:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:39>
+		float L_13 = ___0_magnitude;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_14 = ___1_normalised;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15 = ___2_radius;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_16 = ___3_cam;
+		Joystick_HandleInput_m15A4E86369A1AF0A4A5727DEC0FD93212A99901C(__this, L_13, L_14, L_15, L_16, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:40>
+		return;
+	}
+}
+// Method Definition Index: 75124
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DynamicJoystick__ctor_m9DDA6263314BD7B97679DF14A4664358BD3E58CB (DynamicJoystick_t98EE04BCEB0A14E5B15863006BAA5361C2D59E10* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/DynamicJoystick.cs:10>
+		__this->___moveThreshold = (1.0f);
+		Joystick__ctor_m9BBE494CA4714F24227F33CB54C10B4DA78BF06B(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75125
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FixedJoystick__ctor_m8C8BB74E5EA8CA2C3DD2AE084301EC91F519AD24 (FixedJoystick_t7AA7F128A16A375A847AD0C7067993A6CC95DD7F* __this, const RuntimeMethod* method) 
+{
+	{
+		Joystick__ctor_m9BBE494CA4714F24227F33CB54C10B4DA78BF06B(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75126
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FloatingJoystick_Start_mB22059CD82AF77A8F94AC72E81A8BAE969399E81 (FloatingJoystick_t78A6A544FB6B2F38883EEC66D9FABF6E481E1A81* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:10>
+		Joystick_Start_m5E46F090910AB69BE9838BFDB91A4F6E6934480C(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:11>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_0);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
+		L_1 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_0, NULL);
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:12>
+		return;
+	}
+}
+// Method Definition Index: 75127
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FloatingJoystick_OnPointerDown_mFE5B4F54D5BBCA72F9729AB64765F558FA5C7A54 (FloatingJoystick_t78A6A544FB6B2F38883EEC66D9FABF6E481E1A81* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:16>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_1 = ___0_eventData;
+		NullCheck(L_1);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2;
+		L_2 = PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline(L_1, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
+		L_3 = Joystick_ScreenPointToAnchoredPosition_mC1EB7560E844BF682674E4E7BD640604BC12B024(__this, L_2, NULL);
+		NullCheck(L_0);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_0, L_3, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:17>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_4);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
+		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_4, NULL);
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:18>
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_6 = ___0_eventData;
+		Joystick_OnPointerDown_mF176903D532D9129C90BBBD00FD7714BA3A0D8E6(__this, L_6, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 75128
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FloatingJoystick_OnPointerUp_m80ABA9C914E1953F91DBF74853CE84879352280D (FloatingJoystick_t78A6A544FB6B2F38883EEC66D9FABF6E481E1A81* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:23>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_0);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1;
+		L_1 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_0, NULL);
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:24>
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_2 = ___0_eventData;
+		Joystick_OnPointerUp_mEDED4DA77D954CBAC11CF82B57AB7A4DBFCDE22C(__this, L_2, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/FloatingJoystick.cs:25>
+		return;
+	}
+}
+// Method Definition Index: 75129
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FloatingJoystick__ctor_m6B72425996D46B025F9E9D22121E9D01BEC6BD3C (FloatingJoystick_t78A6A544FB6B2F38883EEC66D9FABF6E481E1A81* __this, const RuntimeMethod* method) 
+{
+	{
+		Joystick__ctor_m9BBE494CA4714F24227F33CB54C10B4DA78BF06B(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75130
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR float VariableJoystick_get_MoveThreshold_m8C9D3A63DB3B6CF1F0139C3504EC2E7AC4E7CF99 (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:7>
+		float L_0 = __this->___moveThreshold;
+		return L_0;
+	}
+}
+// Method Definition Index: 75131
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VariableJoystick_set_MoveThreshold_m23DC4187B405EB690D297379E2113568B40C705A (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, float ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:7>
+		float L_0 = ___0_value;
+		float L_1;
+		L_1 = fabsf(L_0);
+		__this->___moveThreshold = L_1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:7>
+		return;
+	}
+}
+// Method Definition Index: 75132
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VariableJoystick_SetMode_mB9D0B9B6E2E4F431E36AED6F5AC989305ADDB1EE (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, int32_t ___0_joystickType, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:16>
+		int32_t L_0 = ___0_joystickType;
+		__this->___joystickType = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:17>
+		int32_t L_1 = ___0_joystickType;
+		if (L_1)
+		{
+			goto IL_002d;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:19>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_2 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = __this->___fixedPosition;
+		NullCheck(L_2);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_2, L_3, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:20>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_4 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_4);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
+		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_4, NULL);
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)1, NULL);
+		return;
+	}
+
+IL_002d:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:23>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_6 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_6);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_7;
+		L_7 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_6, NULL);
+		NullCheck(L_7);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_7, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 75133
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VariableJoystick_Start_m21743760641EA0317ACCD95949B99825446FE74D (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:28>
+		Joystick_Start_m5E46F090910AB69BE9838BFDB91A4F6E6934480C(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:29>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_0 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_0);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_1;
+		L_1 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_0, NULL);
+		__this->___fixedPosition = L_1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:30>
+		int32_t L_2 = __this->___joystickType;
+		VariableJoystick_SetMode_mB9D0B9B6E2E4F431E36AED6F5AC989305ADDB1EE(__this, L_2, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:31>
+		return;
+	}
+}
+// Method Definition Index: 75134
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VariableJoystick_OnPointerDown_m8ABE5C8EFBC8DB3A2EE135FFF3C0F67C533AF4B5 (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:35>
+		int32_t L_0 = __this->___joystickType;
+		if (!L_0)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:37>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_2 = ___0_eventData;
+		NullCheck(L_2);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3;
+		L_3 = PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline(L_2, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4;
+		L_4 = Joystick_ScreenPointToAnchoredPosition_mC1EB7560E844BF682674E4E7BD640604BC12B024(__this, L_3, NULL);
+		NullCheck(L_1);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_1, L_4, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:38>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_5 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_5);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_6;
+		L_6 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_5, NULL);
+		NullCheck(L_6);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_6, (bool)1, NULL);
+	}
+
+IL_0030:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:40>
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_7 = ___0_eventData;
+		Joystick_OnPointerDown_mF176903D532D9129C90BBBD00FD7714BA3A0D8E6(__this, L_7, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:41>
+		return;
+	}
+}
+// Method Definition Index: 75135
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VariableJoystick_OnPointerUp_m65296D82A6C2E1BDC2D622B9C922FAE8E4544526 (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* ___0_eventData, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:45>
+		int32_t L_0 = __this->___joystickType;
+		if (!L_0)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:46>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_1 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		NullCheck(L_1);
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2;
+		L_2 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(L_1, NULL);
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+	}
+
+IL_0019:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:48>
+		PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* L_3 = ___0_eventData;
+		Joystick_OnPointerUp_mEDED4DA77D954CBAC11CF82B57AB7A4DBFCDE22C(__this, L_3, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:49>
+		return;
+	}
+}
+// Method Definition Index: 75136
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VariableJoystick_HandleInput_mD1BCF9A068737A9C057EE8CEB7E6DEB682CC03AB (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, float ___0_magnitude, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_normalised, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___2_radius, Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* ___3_cam, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:53>
+		int32_t L_0 = __this->___joystickType;
+		if ((!(((uint32_t)L_0) == ((uint32_t)2))))
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		float L_1 = ___0_magnitude;
+		float L_2 = __this->___moveThreshold;
+		if ((!(((float)L_1) > ((float)L_2))))
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:55>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___1_normalised;
+		float L_4 = ___0_magnitude;
+		float L_5 = __this->___moveThreshold;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6;
+		L_6 = Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline(L_3, ((float)il2cpp_codegen_subtract(L_4, L_5)), NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_7 = ___2_radius;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8;
+		L_8 = Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442_inline(L_6, L_7, NULL);
+		V_0 = L_8;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:56>
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_9 = ((Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A*)__this)->___background;
+		RectTransform_t6C5DA5E41A89E0F488B001E45E58963480E543A5* L_10 = L_9;
+		NullCheck(L_10);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_11;
+		L_11 = RectTransform_get_anchoredPosition_m38F25A4253B0905BB058BE73DBF43C7172CE0680(L_10, NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_12 = V_0;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_13;
+		L_13 = Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline(L_11, L_12, NULL);
+		NullCheck(L_10);
+		RectTransform_set_anchoredPosition_mF903ACE04F6959B1CD67E2B94FABC0263068F965(L_10, L_13, NULL);
+	}
+
+IL_003e:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:58>
+		float L_14 = ___0_magnitude;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15 = ___1_normalised;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_16 = ___2_radius;
+		Camera_tA92CC927D7439999BC82DBEDC0AA45B470F9E184* L_17 = ___3_cam;
+		Joystick_HandleInput_m15A4E86369A1AF0A4A5727DEC0FD93212A99901C(__this, L_14, L_15, L_16, L_17, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:59>
+		return;
+	}
+}
+// Method Definition Index: 75137
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VariableJoystick__ctor_m6C7B41973BE20A94F16DB5DCC9AA805C5D8DF852 (VariableJoystick_t95B6EAEAADB3D548017BF6A0EB1C6456C9FD30A6* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:9>
+		__this->___moveThreshold = (1.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Joysticks/VariableJoystick.cs:12>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
+		L_0 = Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline(NULL);
+		__this->___fixedPosition = L_0;
+		Joystick__ctor_m9BBE494CA4714F24227F33CB54C10B4DA78BF06B(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75138
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Checkpoint_OnTriggerEnter_m0160EFDDE2E3BC6E6FE177D79B328A84734C34D7 (Checkpoint_t73DBB588194FE620149319CC45C4187E6A9EB068* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindFirstObjectByType_TisCheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA_m107BCFD23EA2A30446887D72289218742F2B5FE5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70);
+		s_Il2CppMethodInitialized = true;
+	}
+	CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* V_0 = NULL;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/Checkpoint.cs:7>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_other;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5(L_0, _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70, NULL);
+		if (L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/Checkpoint.cs:8>
+		return;
+	}
+
+IL_000e:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/Checkpoint.cs:10>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* L_2;
+		L_2 = Object_FindFirstObjectByType_TisCheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA_m107BCFD23EA2A30446887D72289218742F2B5FE5(Object_FindFirstObjectByType_TisCheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA_m107BCFD23EA2A30446887D72289218742F2B5FE5_RuntimeMethod_var);
+		V_0 = L_2;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/Checkpoint.cs:12>
+		CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* L_3 = V_0;
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/Checkpoint.cs:14>
+		CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* L_5 = V_0;
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_5);
+		CheckpointManager_SetCheckpoint_m7AC3E6E758E01F81B1BFD8EF1E15BF2480B0C7D0(L_5, L_6, NULL);
+	}
+
+IL_0029:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/Checkpoint.cs:17>
+		return;
+	}
+}
+// Method Definition Index: 75139
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Checkpoint__ctor_mB5C31C13421C1D53CACD4B476F9EDD90E2680975 (Checkpoint_t73DBB588194FE620149319CC45C4187E6A9EB068* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75140
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* CheckpointManager_get_CurrentCheckpoint_m639FAD0B8E2B56B1C9C81F8ECAC7AF766C10DA2F (CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:15>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___currentCheckpoint;
+		return L_0;
+	}
+}
+// Method Definition Index: 75141
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CheckpointManager_SetCheckpoint_m7AC3E6E758E01F81B1BFD8EF1E15BF2480B0C7D0 (CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* __this, Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___0_checkpoint, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7DEA053660945A654BC24E37B67A2003A8FCBBB1);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:21>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = ___0_checkpoint;
+		__this->___currentCheckpoint = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___currentCheckpoint), (void*)L_0);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:23>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_1 = ___0_checkpoint;
+		NullCheck(L_1);
+		String_t* L_2;
+		L_2 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_1, NULL);
+		String_t* L_3;
+		L_3 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral7DEA053660945A654BC24E37B67A2003A8FCBBB1, L_2, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_3, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 75142
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* CheckpointManager_GetRespawnPoint_m66FD1041078AF4627FFC758D7078CF2EBF1C84DF (CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:28>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0 = __this->___currentCheckpoint;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:30>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2 = __this->___currentCheckpoint;
+		return L_2;
+	}
+
+IL_0015:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:33>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3 = __this->___levelStartPoint;
+		return L_3;
+	}
+}
+// Method Definition Index: 75143
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CheckpointManager_Update_m6C16D2C140E21B0A49AFD73F72B0A59C03C6EF21 (CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindFirstObjectByType_TisGameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8_mF9D25BDAF881C113B20C916E353611CC28C0554D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6D8092D3872D0DDFFC6FE692EBAF239DE3CBF265);
+		s_Il2CppMethodInitialized = true;
+	}
+	GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* V_0 = NULL;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:39>
+		bool L_0;
+		L_0 = Input_GetKeyDown_mB237DEA6244132670D38990BAB77D813FBB028D2(((int32_t)114), NULL);
+		if (!L_0)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:41>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* L_1;
+		L_1 = Object_FindFirstObjectByType_TisGameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8_mF9D25BDAF881C113B20C916E353611CC28C0554D(Object_FindFirstObjectByType_TisGameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8_mF9D25BDAF881C113B20C916E353611CC28C0554D_RuntimeMethod_var);
+		V_0 = L_1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:43>
+		GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* L_2 = V_0;
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_3)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:45>
+		GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* L_4 = V_0;
+		NullCheck(L_4);
+		GameOverManager_RevivePlayer_m93BAA72D4FC5DF4272E2701EDA767836B9878B74(L_4, NULL);
+		return;
+	}
+
+IL_001f:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:49>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral6D8092D3872D0DDFFC6FE692EBAF239DE3CBF265, NULL);
+	}
+
+IL_0029:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CheckpointManager.cs:52>
+		return;
+	}
+}
+// Method Definition Index: 75144
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CheckpointManager__ctor_m4EA35190535027311EEE3293B6449CFC8C5EEB5C (CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75145
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t CurrencyManager_get_Gems_m9C2B2F1B4763EE4B3071B21A1982AF47D54A433D (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:14>
+		int32_t L_0 = __this->___gems;
+		return L_0;
+	}
+}
+// Method Definition Index: 75146
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurrencyManager_Awake_m28A9DE923071B95D4A0390A21A63E19F01EF0FB9 (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:20>
+		CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* L_0 = ((CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_StaticFields*)il2cpp_codegen_static_fields_for(CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_il2cpp_TypeInfo_var))->___Instance;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* L_2 = ((CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_StaticFields*)il2cpp_codegen_static_fields_for(CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_il2cpp_TypeInfo_var))->___Instance;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_3;
+		L_3 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_2, __this, NULL);
+		if (!L_3)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:22>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4;
+		L_4 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_Destroy_mE97D0A766419A81296E8D4E5C23D01D3FE91ACBB(L_4, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:23>
+		return;
+	}
+
+IL_0026:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:26>
+		((CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_StaticFields*)il2cpp_codegen_static_fields_for(CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_il2cpp_TypeInfo_var))->___Instance = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&((CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_StaticFields*)il2cpp_codegen_static_fields_for(CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC_il2cpp_TypeInfo_var))->___Instance), (void*)__this);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:28>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5;
+		L_5 = Component_get_gameObject_m57AEFBB14DB39EC476F740BA000E170355DE691B(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		Object_DontDestroyOnLoad_m4B70C3AEF886C176543D1295507B6455C9DCAEA7(L_5, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 75147
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurrencyManager_AddGems_m3C18C32C14D4D1962F67F1F70960B8B153F07490 (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, int32_t ___0_amount, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4C23A1F16F0F3E2B4A094902C41B0B271AD5FB51);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE9101F013BEAFAA59C19F93268A8F3236E9A52D8);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:33>
+		int32_t L_0 = ___0_amount;
+		if ((((int32_t)L_0) > ((int32_t)0)))
+		{
+			goto IL_0005;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:34>
+		return;
+	}
+
+IL_0005:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:36>
+		int32_t L_1 = __this->___gems;
+		int32_t L_2 = ___0_amount;
+		__this->___gems = ((int32_t)il2cpp_codegen_add(L_1, L_2));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:38>
+		String_t* L_3;
+		L_3 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___0_amount), NULL);
+		int32_t* L_4 = (int32_t*)(&__this->___gems);
+		String_t* L_5;
+		L_5 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_4, NULL);
+		String_t* L_6;
+		L_6 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(_stringLiteral4C23A1F16F0F3E2B4A094902C41B0B271AD5FB51, L_3, _stringLiteralE9101F013BEAFAA59C19F93268A8F3236E9A52D8, L_5, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_6, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:39>
+		return;
+	}
+}
+// Method Definition Index: 75148
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CurrencyManager_SpendGems_m91E9BAEE4314E4A4BE9247D0485694EDE5FDA1C8 (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, int32_t ___0_amount, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral251C4D2B0649A18B891EF0AB81A65AB10DAEF1C7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral48CAF938B4E9425E7C636CE160D67551C511F454);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral93FB6FD752E724C537E1643024F1EFFA21094D6A);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:43>
+		int32_t L_0 = ___0_amount;
+		if ((((int32_t)L_0) > ((int32_t)0)))
+		{
+			goto IL_0006;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:44>
+		return (bool)0;
+	}
+
+IL_0006:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:46>
+		int32_t L_1 = __this->___gems;
+		int32_t L_2 = ___0_amount;
+		if ((((int32_t)L_1) >= ((int32_t)L_2)))
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:48>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral48CAF938B4E9425E7C636CE160D67551C511F454, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:50>
+		return (bool)0;
+	}
+
+IL_001b:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:53>
+		int32_t L_3 = __this->___gems;
+		int32_t L_4 = ___0_amount;
+		__this->___gems = ((int32_t)il2cpp_codegen_subtract(L_3, L_4));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:55>
+		String_t* L_5;
+		L_5 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___0_amount), NULL);
+		int32_t* L_6 = (int32_t*)(&__this->___gems);
+		String_t* L_7;
+		L_7 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_6, NULL);
+		String_t* L_8;
+		L_8 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(_stringLiteral93FB6FD752E724C537E1643024F1EFFA21094D6A, L_5, _stringLiteral251C4D2B0649A18B891EF0AB81A65AB10DAEF1C7, L_7, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_8, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:57>
+		return (bool)1;
+	}
+}
+// Method Definition Index: 75149
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool CurrencyManager_HasEnoughGems_mEA2091B016FD1BE331D5D3FAE9FDCFBDF68946B9 (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, int32_t ___0_amount, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:62>
+		int32_t L_0 = __this->___gems;
+		int32_t L_1 = ___0_amount;
+		return (bool)((((int32_t)((((int32_t)L_0) < ((int32_t)L_1))? 1 : 0)) == ((int32_t)0))? 1 : 0);
+	}
+}
+// Method Definition Index: 75150
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurrencyManager_Update_mB549E4BDAEE9252398E7E7A93EA80F525D6D5CE3 (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:67>
+		bool L_0;
+		L_0 = Input_GetKeyDown_mB237DEA6244132670D38990BAB77D813FBB028D2(((int32_t)103), NULL);
+		if (!L_0)
+		{
+			goto IL_0011;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:69>
+		CurrencyManager_AddGems_m3C18C32C14D4D1962F67F1F70960B8B153F07490(__this, ((int32_t)10), NULL);
+	}
+
+IL_0011:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:72>
+		bool L_1;
+		L_1 = Input_GetKeyDown_mB237DEA6244132670D38990BAB77D813FBB028D2(((int32_t)112), NULL);
+		if (!L_1)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:74>
+		bool L_2;
+		L_2 = CurrencyManager_SpendGems_m91E9BAEE4314E4A4BE9247D0485694EDE5FDA1C8(__this, 5, NULL);
+	}
+
+IL_0022:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/CurrencyManager.cs:76>
+		return;
+	}
+}
+// Method Definition Index: 75151
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CurrencyManager__ctor_m45759E61CCF16B2128541735C7C0C01FE6BF692C (CurrencyManager_t14875D478AF127172FDC67119B1DD2C2A00FAFDC* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75152
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeathZone_OnTriggerEnter_mA0A3373EEE7B67258F371839A25AB7433A1EDB9C (DeathZone_tFD5E700453C7679C9800977F8652CB51CA3882B2* __this, Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* ___0_other, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_mE0F30FCA06CA7FB143ED3372C3A4070FB8708130_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindFirstObjectByType_TisGameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8_mF9D25BDAF881C113B20C916E353611CC28C0554D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral98C4BBD4C25FB22951678DBFC2C1F54B8BE00292);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralEF0E6FAFEC9A9A688404E5EE387625F304D9942F);
+		s_Il2CppMethodInitialized = true;
+	}
+	PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* V_0 = NULL;
+	GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* V_1 = NULL;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:7>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_0 = ___0_other;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = Component_CompareTag_mE6F8897E84F12DF12D302FFC4D58204D51096FC5(L_0, _stringLiteralCAF8804297181FF007CA835529DD4477CFD94A70, NULL);
+		if (L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:8>
+		return;
+	}
+
+IL_000e:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:10>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral98C4BBD4C25FB22951678DBFC2C1F54B8BE00292, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:12>
+		Collider_t1CC3163924FCD6C4CC2E816373A929C1E3D55E76* L_2 = ___0_other;
+		NullCheck(L_2);
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_3;
+		L_3 = Component_GetComponent_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_mE0F30FCA06CA7FB143ED3372C3A4070FB8708130(L_2, Component_GetComponent_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_mE0F30FCA06CA7FB143ED3372C3A4070FB8708130_RuntimeMethod_var);
+		V_0 = L_3;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:14>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_4 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_5;
+		L_5 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_4, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_5)
+		{
+			goto IL_002e;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:16>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_6 = V_0;
+		NullCheck(L_6);
+		PlayerController_Die_m05D5887BD76E979C3DA3DB2D5E9032D30763BB2D(L_6, NULL);
+	}
+
+IL_002e:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:19>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* L_7;
+		L_7 = Object_FindFirstObjectByType_TisGameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8_mF9D25BDAF881C113B20C916E353611CC28C0554D(Object_FindFirstObjectByType_TisGameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8_mF9D25BDAF881C113B20C916E353611CC28C0554D_RuntimeMethod_var);
+		V_1 = L_7;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:21>
+		GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* L_8 = V_1;
+		bool L_9;
+		L_9 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_8, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_9)
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:23>
+		GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* L_10 = V_1;
+		NullCheck(L_10);
+		GameOverManager_ShowGameOver_mCEC26C953558E2E22804C5E43271EE0BF27BD0C8(L_10, NULL);
+		return;
+	}
+
+IL_0044:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:27>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralEF0E6FAFEC9A9A688404E5EE387625F304D9942F, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/DeathZone.cs:29>
+		return;
+	}
+}
+// Method Definition Index: 75153
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DeathZone__ctor_m02AF87AFE53866B30DF8FFFC77C9244EDAF938CF (DeathZone_tFD5E700453C7679C9800977F8652CB51CA3882B2* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75154
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameOverManager_ShowGameOver_mCEC26C953558E2E22804C5E43271EE0BF27BD0C8 (GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6BB5CFE068F57A71899FD40AE38F869DEC72AAD8);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral93AA1208AFF98A9C66A00A335C416C056DC916AF);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:10>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___gameOverPanel;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:12>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral6BB5CFE068F57A71899FD40AE38F869DEC72AAD8, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:13>
+		return;
+	}
+
+IL_0019:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:16>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___gameOverPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:18>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral93AA1208AFF98A9C66A00A335C416C056DC916AF, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 75155
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameOverManager_HideGameOver_mFD9CBACB097AA77FE3D5B87EDEAECE83302FCE66 (GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1AEEE5B714D02F0678F783B2F2D25B49DC2C905B);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:23>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___gameOverPanel;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_1;
+		L_1 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_0, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:24>
+		return;
+	}
+
+IL_000f:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:26>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___gameOverPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:28>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral1AEEE5B714D02F0678F783B2F2D25B49DC2C905B, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 75156
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameOverManager_RevivePlayer_m93BAA72D4FC5DF4272E2701EDA767836B9878B74 (GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindFirstObjectByType_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_m7F3B86D5316975BED8C266D2757AF25F898576F4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral63E0B64CEFD27A3BEB5DB4E8B89C6B363D233819);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6D8092D3872D0DDFFC6FE692EBAF239DE3CBF265);
+		s_Il2CppMethodInitialized = true;
+	}
+	PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* V_0 = NULL;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:35>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_0;
+		L_0 = Object_FindFirstObjectByType_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_m7F3B86D5316975BED8C266D2757AF25F898576F4(Object_FindFirstObjectByType_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_m7F3B86D5316975BED8C266D2757AF25F898576F4_RuntimeMethod_var);
+		V_0 = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:37>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_1 = V_0;
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:39>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral6D8092D3872D0DDFFC6FE692EBAF239DE3CBF265, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:40>
+		return;
+	}
+
+IL_001a:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:44>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_3 = V_0;
+		NullCheck(L_3);
+		PlayerController_RespawnAtCheckpoint_m4D91937A5F0F906E0C2B8129D519DE2F0B78FB7F(L_3, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:47>
+		GameOverManager_HideGameOver_mFD9CBACB097AA77FE3D5B87EDEAECE83302FCE66(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:49>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral63E0B64CEFD27A3BEB5DB4E8B89C6B363D233819, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/GameOverManager.cs:50>
+		return;
+	}
+}
+// Method Definition Index: 75157
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameOverManager__ctor_m52DF3E6063ED43A41871F8B549E8F2F8727B241A (GameOverManager_t9CE15CF06900552817539FFD96D3D9FAAEFBA4D8* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75158
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_get_IsGrounded_m92DA0BA618FCF402DABDD6735106262EE62C9C69 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:27>
+		bool L_0 = __this->___U3CIsGroundedU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 75159
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParkourDectector_set_IsGrounded_m6309E6EBDAD445282D6C014D4269ECDD70C14E45 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:28>
+		bool L_0 = ___0_value;
+		__this->___U3CIsGroundedU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 75160
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParkourDectector_Start_m58B4459C070A50E4B6C62DFDDD2DE391BA3E2EC4 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisPlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76_m07AD998722E692341B0ED72E27AF8E97EBDF81A6_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:35>
+		PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* L_0;
+		L_0 = Component_GetComponent_TisPlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76_m07AD998722E692341B0ED72E27AF8E97EBDF81A6(__this, Component_GetComponent_TisPlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76_m07AD998722E692341B0ED72E27AF8E97EBDF81A6_RuntimeMethod_var);
+		__this->___playerAnimator = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___playerAnimator), (void*)L_0);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:36>
+		return;
+	}
+}
+// Method Definition Index: 75161
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParkourDectector_Update_mBD2554764363199433E8726B2E94112607B65C41 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:40>
+		ParkourDectector_DetectGround_mCB019419A99AC17C7F6D9A9A9889B4095249FEA6(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:41>
+		bool L_0;
+		L_0 = ParkourDectector_VaultObstacle_m838015036E7DF88A825C0F603C4021514B5E847E(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:42>
+		bool L_1;
+		L_1 = ParkourDectector_WallClimb_mA816C7A1FE519E28B037E4B6750AEA8C1DE0368B(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:43>
+		bool L_2;
+		L_2 = ParkourDectector_WallRun_mC5DEB883E4F600F67A24B61243959A56A3A8C4C2(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:44>
+		return;
+	}
+}
+// Method Definition Index: 75162
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParkourDectector_DetectGround_mCB019419A99AC17C7F6D9A9A9889B4095249FEA6 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:50>
+		PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* L_0 = __this->___playerAnimator;
+		NullCheck(L_0);
+		bool L_1 = L_0->___isVaulting;
+		if (!L_1)
+		{
+			goto IL_000e;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:52>
+		return;
+	}
+
+IL_000e:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:55>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_2;
+		L_2 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_2);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_2, NULL);
+		V_0 = L_3;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:56>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = V_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_inline(NULL);
+		Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline((&V_1), L_4, L_5, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:58>
+		Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 L_6 = V_1;
+		float L_7 = __this->___groundDistance;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_8 = __this->___groundLayer;
+		int32_t L_9;
+		L_9 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline(L_8, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Physics_Raycast_m34AC1210E893A9EF969BD2C7104B10BE5B580025(L_6, (&V_2), L_7, L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_006d;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:60>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_1), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_1), NULL);
+		float L_13 = __this->___groundDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_13, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_15;
+		L_15 = Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_11, L_14, L_15, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:62>
+		ParkourDectector_set_IsGrounded_m6309E6EBDAD445282D6C014D4269ECDD70C14E45_inline(__this, (bool)1, NULL);
+		return;
+	}
+
+IL_006d:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:66>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_1), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_1), NULL);
+		float L_18 = __this->___groundDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_17, L_18, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20;
+		L_20 = Color_get_red_mA2E53E7173FDC97E68E335049AB0FAAEE43A844D_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_16, L_19, L_20, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:68>
+		ParkourDectector_set_IsGrounded_m6309E6EBDAD445282D6C014D4269ECDD70C14E45_inline(__this, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:70>
+		return;
+	}
+}
+// Method Definition Index: 75163
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanVault_mA7F7831E1A950D9D1C642ABCC7EEE917D32EFC8C (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:79>
+		bool L_0;
+		L_0 = ParkourDectector_VaultObstacle_m838015036E7DF88A825C0F603C4021514B5E847E(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75164
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_VaultObstacle_m838015036E7DF88A825C0F603C4021514B5E847E (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:87>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_2), (0.0f), (0.5f), (0.0f), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_1, L_2, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_4, NULL);
+		Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline((&V_0), L_3, L_5, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:89>
+		Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 L_6 = V_0;
+		float L_7 = __this->___vaultDistance;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_8 = __this->___vaultObstacleLayer;
+		int32_t L_9;
+		L_9 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline(L_8, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Physics_Raycast_m34AC1210E893A9EF969BD2C7104B10BE5B580025(L_6, (&V_1), L_7, L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:91>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_13 = __this->___vaultDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_13, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_15;
+		L_15 = Color_get_blue_mF04A26CE61D6DA3C0D8B1C4720901B1028C7AB87_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_11, L_14, L_15, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:93>
+		return (bool)1;
+	}
+
+IL_0076:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:97>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_18 = __this->___vaultDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_17, L_18, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20;
+		L_20 = Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_16, L_19, L_20, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:99>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 75165
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanClimb_m72D73A4DA10C399E84AE34ED0F64E8576AC13119 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:107>
+		bool L_0;
+		L_0 = ParkourDectector_WallClimb_mA816C7A1FE519E28B037E4B6750AEA8C1DE0368B(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75166
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_WallClimb_mA816C7A1FE519E28B037E4B6750AEA8C1DE0368B (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:113>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_2), (0.0f), (0.899999976f), (0.0f), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_1, L_2, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_4, NULL);
+		Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline((&V_0), L_3, L_5, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:115>
+		Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 L_6 = V_0;
+		float L_7 = __this->___wallClimbDistance;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_8 = __this->___groundLayer;
+		int32_t L_9;
+		L_9 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline(L_8, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Physics_Raycast_m34AC1210E893A9EF969BD2C7104B10BE5B580025(L_6, (&V_1), L_7, L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:117>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_13 = __this->___wallClimbDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_13, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_15;
+		L_15 = Color_get_magenta_mE31C432891E0B3D23C8FB03CB3A38A60E7F52A9A_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_11, L_14, L_15, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:119>
+		return (bool)1;
+	}
+
+IL_0076:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:123>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_18 = __this->___wallClimbDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_17, L_18, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20;
+		L_20 = Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_16, L_19, L_20, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:125>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 75167
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanEdgeClimb_m25A23147646F8CFD4E2C93D1B6131580D05A75F8 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:132>
+		bool L_0;
+		L_0 = ParkourDectector_EdgeClimb_mA6EFCDCA00CAE5FEEC6ADF4F7A4006E6D5C278E4(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75168
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_EdgeClimb_mA6EFCDCA00CAE5FEEC6ADF4F7A4006E6D5C278E4 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:138>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_2), (0.0f), (1.5f), (0.0f), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_1, L_2, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_4, NULL);
+		Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline((&V_0), L_3, L_5, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:139>
+		Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 L_6 = V_0;
+		float L_7 = __this->___wallClimbDistance;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_8 = __this->___groundLayer;
+		int32_t L_9;
+		L_9 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline(L_8, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Physics_Raycast_m34AC1210E893A9EF969BD2C7104B10BE5B580025(L_6, (&V_1), L_7, L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:141>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_13 = __this->___wallClimbDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_13, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_15;
+		L_15 = Color_get_magenta_mE31C432891E0B3D23C8FB03CB3A38A60E7F52A9A_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_11, L_14, L_15, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:142>
+		return (bool)1;
+	}
+
+IL_0076:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:146>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_18 = __this->___wallClimbDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_17, L_18, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20;
+		L_20 = Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_16, L_19, L_20, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:147>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 75169
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanWallRun_mED6064A1C7C6489FFFE7A714EA51DA60B4AA86E9 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:155>
+		bool L_0;
+		L_0 = ParkourDectector_WallRun_mC5DEB883E4F600F67A24B61243959A56A3A8C4C2(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75170
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_WallRun_mC5DEB883E4F600F67A24B61243959A56A3A8C4C2 (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:161>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_2), (0.0f), (1.5f), (0.0f), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_1, L_2, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_4, NULL);
+		Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline((&V_0), L_3, L_5, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:162>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_6;
+		L_6 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_6);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_7;
+		L_7 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_6, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_8), (0.0f), (1.5f), (0.0f), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9;
+		L_9 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_7, L_8, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_10;
+		L_10 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_10);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_10, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline(L_11, NULL);
+		Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline((&V_1), L_9, L_12, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:164>
+		Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 L_13 = V_0;
+		float L_14 = __this->___wallRunDistance;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_15 = __this->___groundLayer;
+		int32_t L_16;
+		L_16 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline(L_15, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		bool L_17;
+		L_17 = Physics_Raycast_m34AC1210E893A9EF969BD2C7104B10BE5B580025(L_13, (&V_2), L_14, L_16, NULL);
+		if (L_17)
+		{
+			goto IL_00a7;
+		}
+	}
+	{
+		Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 L_18 = V_1;
+		float L_19 = __this->___wallRunDistance;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_20 = __this->___groundLayer;
+		int32_t L_21;
+		L_21 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline(L_20, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		bool L_22;
+		L_22 = Physics_Raycast_m34AC1210E893A9EF969BD2C7104B10BE5B580025(L_18, (&V_2), L_19, L_21, NULL);
+		if (!L_22)
+		{
+			goto IL_00ef;
+		}
+	}
+
+IL_00a7:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:166>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_23;
+		L_23 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_25 = __this->___wallRunDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_26;
+		L_26 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_24, L_25, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_27;
+		L_27 = Color_get_purple_mE935F373F9C23292AA374A314762BC1A60542AD1_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_23, L_26, L_27, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:167>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_28;
+		L_28 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_1), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_29;
+		L_29 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_1), NULL);
+		float L_30 = __this->___wallRunDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_31;
+		L_31 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_29, L_30, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_32;
+		L_32 = Color_get_purple_mE935F373F9C23292AA374A314762BC1A60542AD1_inline(NULL);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_28, L_31, L_32, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:168>
+		return (bool)1;
+	}
+
+IL_00ef:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:172>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_33;
+		L_33 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_34;
+		L_34 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_35 = __this->___wallRunDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_36;
+		L_36 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_34, L_35, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_37;
+		L_37 = Color_get_orange_mFD73F2E8D2263B31342BE7C6D6855A2D869CF112_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_33, L_36, L_37, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:173>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_38;
+		L_38 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_1), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_39;
+		L_39 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_1), NULL);
+		float L_40 = __this->___wallRunDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_41;
+		L_41 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_39, L_40, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_42;
+		L_42 = Color_get_orange_mFD73F2E8D2263B31342BE7C6D6855A2D869CF112_inline(NULL);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_38, L_41, L_42, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:174>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 75171
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_CanSlide_mADB8586ECF01422F6019641A065078865799914E (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:183>
+		bool L_0;
+		L_0 = ParkourDectector_Slide_m504858026C02799F732E6BEC86EA706972EA44AA(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75172
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ParkourDectector_Slide_m504858026C02799F732E6BEC86EA706972EA44AA (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	RaycastHit_t6F30BD0B38B56401CA833A1B87BD74F2ACD2F2B5 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:189>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_0;
+		L_0 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_0);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1;
+		L_1 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_0, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_2), (0.0f), (1.0f), (0.0f), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3;
+		L_3 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_1, L_2, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_4);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		L_5 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_4, NULL);
+		Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline((&V_0), L_3, L_5, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:191>
+		Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00 L_6 = V_0;
+		float L_7 = __this->___slideObstacleDistance;
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_8 = __this->___slideObstacleLayer;
+		int32_t L_9;
+		L_9 = LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline(L_8, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Physics_t1244C2983AEAFA149425AFFC3DF53BC91C18ED56_il2cpp_TypeInfo_var);
+		bool L_10;
+		L_10 = Physics_Raycast_m34AC1210E893A9EF969BD2C7104B10BE5B580025(L_6, (&V_1), L_7, L_9, NULL);
+		if (!L_10)
+		{
+			goto IL_0076;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:193>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_11;
+		L_11 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_13 = __this->___slideObstacleDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_14;
+		L_14 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_12, L_13, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_15;
+		L_15 = Color_get_crimson_mDB8FC63AFE0542D0CD7C7D752713456A31F6FDF6_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_11, L_14, L_15, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:194>
+		return (bool)1;
+	}
+
+IL_0076:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:198>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_16;
+		L_16 = Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline((&V_0), NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline((&V_0), NULL);
+		float L_18 = __this->___slideObstacleDistance;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_19;
+		L_19 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_17, L_18, NULL);
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_20;
+		L_20 = Color_get_olive_m26F32ACB80E404CBC1FC11C430C5A35E8013EE56_inline(NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_DrawRay_mB172868181856F153732BB56C0BE1C58EE598F53(L_16, L_19, L_20, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:199>
+		return (bool)0;
+	}
+}
+// Method Definition Index: 75173
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ParkourDectector__ctor_m190016B040067556A8194C1932BE870C7520B55E (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:6>
+		__this->___groundDistance = (1.20000005f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:8>
+		__this->___wallRunDistance = (1.20000005f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:11>
+		__this->___vaultDistance = (1.5f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:15>
+		__this->___wallClimbDistance = (1.5f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:19>
+		__this->___slideObstacleDistance = (1.5f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75174
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_Start_mE60EB192A44B74120B4496A0109C3439EED67670 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231_mBCF7AC50A95F5CABB924CB7A30022AE6CA4F6730_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_mE0F30FCA06CA7FB143ED3372C3A4070FB8708130_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:23>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_0;
+		L_0 = Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE(__this, Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		__this->___animator = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___animator), (void*)L_0);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:24>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_1;
+		L_1 = Component_GetComponent_TisParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231_mBCF7AC50A95F5CABB924CB7A30022AE6CA4F6730(__this, Component_GetComponent_TisParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231_mBCF7AC50A95F5CABB924CB7A30022AE6CA4F6730_RuntimeMethod_var);
+		__this->___parkourDectector = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___parkourDectector), (void*)L_1);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:25>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_2;
+		L_2 = Component_GetComponent_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_mE0F30FCA06CA7FB143ED3372C3A4070FB8708130(__this, Component_GetComponent_TisPlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95_mE0F30FCA06CA7FB143ED3372C3A4070FB8708130_RuntimeMethod_var);
+		__this->___playerController = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___playerController), (void*)L_2);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:27>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_3 = __this->___parkourDectector;
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = ParkourDectector_get_IsGrounded_m92DA0BA618FCF402DABDD6735106262EE62C9C69_inline(L_3, NULL);
+		__this->___wasGrounded = L_4;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:28>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_5 = __this->___animator;
+		NullCheck(L_5);
+		Animator_set_applyRootMotion_mA0953B6AEE43D4AF0837365E7BFF60FCC74B0F98(L_5, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 75175
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_Update_mBA96A8ABE0EB085DB2423C9FB5824F29B2D2B4A7 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral60D04435B29B2200B5DDE52C0679BF442EAA9101);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA242E0EF74FB38B86DC60AEF5C5EF280284E5543);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:35>
+		GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* L_0 = ((GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_StaticFields*)il2cpp_codegen_static_fields_for(GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_0);
+		bool L_1 = L_0->___gameplayStarted;
+		if (L_1)
+		{
+			goto IL_000d;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:37>
+		return;
+	}
+
+IL_000d:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:40>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_2 = __this->___playerController;
+		NullCheck(L_2);
+		float L_3 = L_2->___ForwardSpeed;
+		if ((!(((float)L_3) > ((float)(0.0f)))))
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:42>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_4 = __this->___animator;
+		NullCheck(L_4);
+		Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B(L_4, _stringLiteralA242E0EF74FB38B86DC60AEF5C5EF280284E5543, (bool)1, NULL);
+	}
+
+IL_0030:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:46>
+		PlayerAnimator_JumpAnimation_m37869C8AD60D47B7CCFF7A2967186927897DC0E1(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:47>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_5 = __this->___parkourDectector;
+		NullCheck(L_5);
+		bool L_6;
+		L_6 = ParkourDectector_get_IsGrounded_m92DA0BA618FCF402DABDD6735106262EE62C9C69_inline(L_5, NULL);
+		__this->___wasGrounded = L_6;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:50>
+		PlayerAnimator_VaultAnimation_m1438D56DCEBC4F33580AF53FB26251A8C04A3042(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:51>
+		bool L_7 = __this->___isVaulting;
+		if (!L_7)
+		{
+			goto IL_0068;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:53>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_8 = __this->___animator;
+		NullCheck(L_8);
+		Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B(L_8, _stringLiteral60D04435B29B2200B5DDE52C0679BF442EAA9101, (bool)1, NULL);
+		goto IL_0079;
+	}
+
+IL_0068:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:57>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_9 = __this->___animator;
+		NullCheck(L_9);
+		Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B(L_9, _stringLiteral60D04435B29B2200B5DDE52C0679BF442EAA9101, (bool)0, NULL);
+	}
+
+IL_0079:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:61>
+		PlayerAnimator_WallClimbAnimation_mCC59A8FE43B3743E9E422E6E14560C1FC3B32B8C(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:65>
+		PlayerAnimator_WallRunAnimation_m97FB8EAA80060390E7D2C10F226BBC1EB29BF262(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:68>
+		PlayerAnimator_SlideAnimation_mA60DCB43D4B35C2A6C465357D0F8B73B3CA6B39B(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:70>
+		return;
+	}
+}
+// Method Definition Index: 75176
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_JumpAnimation_m37869C8AD60D47B7CCFF7A2967186927897DC0E1 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral456DF37884C01DE6C53C0C01F6C1BC1E4013A6F2);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDF953B1BAAE56A3E1998B6A1DC98AC472A4DAF75);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:76>
+		bool L_0 = __this->___wasGrounded;
+		if (!L_0)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:78>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_1 = __this->___animator;
+		bool L_2 = __this->___wasGrounded;
+		NullCheck(L_1);
+		Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B(L_1, _stringLiteralDF953B1BAAE56A3E1998B6A1DC98AC472A4DAF75, L_2, NULL);
+	}
+
+IL_001e:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:81>
+		bool L_3 = __this->___wasGrounded;
+		if (L_3)
+		{
+			goto IL_0030;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:82>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral456DF37884C01DE6C53C0C01F6C1BC1E4013A6F2, NULL);
+	}
+
+IL_0030:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:83>
+		return;
+	}
+}
+// Method Definition Index: 75177
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_VaultAnimation_m1438D56DCEBC4F33580AF53FB26251A8C04A3042 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1068E31ADF7AFED56E8FA8563F635165DA14E848);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral29DB20783641E976142B19F0A70514EA5E44AA45);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral3E9BE989EC23055DF8CDD0BC9D9FC51965D2547B);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:89>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_0 = __this->___parkourDectector;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = ParkourDectector_CanVault_mA7F7831E1A950D9D1C642ABCC7EEE917D32EFC8C(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		bool L_2 = __this->___isVaulting;
+		if (L_2)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_3 = __this->___playerController;
+		NullCheck(L_3);
+		bool L_4 = L_3->___isJumping;
+		if (L_4)
+		{
+			goto IL_006f;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:91>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_5 = __this->___playerController;
+		NullCheck(L_5);
+		L_5->___ForwardSpeed = (5.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:92>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral3E9BE989EC23055DF8CDD0BC9D9FC51965D2547B, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:93>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_6 = __this->___animator;
+		NullCheck(L_6);
+		Animator_set_applyRootMotion_mA0953B6AEE43D4AF0837365E7BFF60FCC74B0F98(L_6, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:94>
+		__this->___isVaulting = (bool)1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:96>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_7 = __this->___animator;
+		NullCheck(L_7);
+		Animator_SetTrigger_mC9CD54D627C8843EF6E159E167449D216EF6EB30(L_7, _stringLiteral29DB20783641E976142B19F0A70514EA5E44AA45, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:97>
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral1068E31ADF7AFED56E8FA8563F635165DA14E848, (0.5f), NULL);
+	}
+
+IL_006f:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:101>
+		return;
+	}
+}
+// Method Definition Index: 75178
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_stopRootMotion_m42ECE444791B0374B42BA5675A602331443D40E8 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:107>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_0 = __this->___animator;
+		NullCheck(L_0);
+		Animator_set_applyRootMotion_mA0953B6AEE43D4AF0837365E7BFF60FCC74B0F98(L_0, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:108>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_1 = __this->___playerController;
+		NullCheck(L_1);
+		L_1->___ForwardSpeed = (15.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:109>
+		__this->___isVaulting = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:110>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_2 = __this->___playerController;
+		NullCheck(L_2);
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_3 = L_2->___characterController;
+		NullCheck(L_3);
+		CharacterController_set_height_m7F8FCAFE75439842BAC1FFA1E302EFD812D170FB(L_3, (1.64999998f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:112>
+		return;
+	}
+}
+// Method Definition Index: 75179
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_WallClimbAnimation_mCC59A8FE43B3743E9E422E6E14560C1FC3B32B8C (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1068E31ADF7AFED56E8FA8563F635165DA14E848);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral4FAD70ED3347504D8FC0F3DCB2CC3C657ECF3B7B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral52B810B012F4C40AE9935BD76EB1A37795894D44);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral70BE8061CE5B93A6FA0F846BF9AF61B048073D05);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:128>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_0 = __this->___parkourDectector;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = ParkourDectector_CanClimb_m72D73A4DA10C399E84AE34ED0F64E8576AC13119(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0040;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:130>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_2 = __this->___playerController;
+		NullCheck(L_2);
+		L_2->___verticalVelocity = (2.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:131>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral70BE8061CE5B93A6FA0F846BF9AF61B048073D05, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:132>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_3 = __this->___animator;
+		NullCheck(L_3);
+		Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B(L_3, _stringLiteral52B810B012F4C40AE9935BD76EB1A37795894D44, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:133>
+		__this->___isClimbing = (bool)1;
+		return;
+	}
+
+IL_0040:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:138>
+		bool L_4 = __this->___isClimbing;
+		if (!L_4)
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:140>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral4FAD70ED3347504D8FC0F3DCB2CC3C657ECF3B7B, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:142>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_5 = __this->___animator;
+		NullCheck(L_5);
+		Animator_set_applyRootMotion_mA0953B6AEE43D4AF0837365E7BFF60FCC74B0F98(L_5, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:144>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_6 = __this->___animator;
+		NullCheck(L_6);
+		Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B(L_6, _stringLiteral52B810B012F4C40AE9935BD76EB1A37795894D44, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:145>
+		__this->___isClimbing = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:146>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_7 = __this->___playerController;
+		NullCheck(L_7);
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_8 = L_7->___characterController;
+		NullCheck(L_8);
+		CharacterController_set_height_m7F8FCAFE75439842BAC1FFA1E302EFD812D170FB(L_8, (0.5f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:147>
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteral1068E31ADF7AFED56E8FA8563F635165DA14E848, (0.200000003f), NULL);
+	}
+
+IL_009b:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:154>
+		return;
+	}
+}
+// Method Definition Index: 75180
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_WallRunAnimation_m97FB8EAA80060390E7D2C10F226BBC1EB29BF262 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9C58EF6E08DA417B2FE8C844D197A53D16AE7B42);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralAB9E07EB089F90535EC3920B7B7010A8A7EEA55E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:173>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_0 = __this->___parkourDectector;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = ParkourDectector_CanWallRun_mED6064A1C7C6489FFFE7A714EA51DA60B4AA86E9(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		bool L_2 = __this->___isClimbing;
+		if (L_2)
+		{
+			goto IL_0049;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:175>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralAB9E07EB089F90535EC3920B7B7010A8A7EEA55E, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:176>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_3 = __this->___animator;
+		NullCheck(L_3);
+		Animator_set_applyRootMotion_mA0953B6AEE43D4AF0837365E7BFF60FCC74B0F98(L_3, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:179>
+		__this->___isWallRunning = (bool)1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:180>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_4 = __this->___animator;
+		bool L_5 = __this->___isWallRunning;
+		NullCheck(L_4);
+		Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B(L_4, _stringLiteral9C58EF6E08DA417B2FE8C844D197A53D16AE7B42, L_5, NULL);
+		return;
+	}
+
+IL_0049:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:184>
+		__this->___isWallRunning = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:185>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_6 = __this->___animator;
+		bool L_7 = __this->___isWallRunning;
+		NullCheck(L_6);
+		Animator_SetBool_m6F8D4FAF0770CD4EC1F54406249785DE7391E42B(L_6, _stringLiteral9C58EF6E08DA417B2FE8C844D197A53D16AE7B42, L_7, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:188>
+		return;
+	}
+}
+// Method Definition Index: 75181
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_SlideAnimation_mA60DCB43D4B35C2A6C465357D0F8B73B3CA6B39B (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral77D08AA1BF2E5ACD3A0AD3CF5D9BEE22E035C484);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral9CADF05E1679B3182803A8EDB860A2CC2F7DDF4D);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB1A045E44E1F755C6564D6851F5F54352289542B);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:197>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_0 = __this->___parkourDectector;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = ParkourDectector_CanSlide_mADB8586ECF01422F6019641A065078865799914E(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0089;
+		}
+	}
+	{
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_2 = __this->___playerController;
+		NullCheck(L_2);
+		bool L_3 = L_2->___isSliding;
+		if (L_3)
+		{
+			goto IL_0089;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:199>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteral77D08AA1BF2E5ACD3A0AD3CF5D9BEE22E035C484, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:201>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_4 = __this->___playerController;
+		NullCheck(L_4);
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_5 = L_4->___characterController;
+		NullCheck(L_5);
+		CharacterController_set_height_m7F8FCAFE75439842BAC1FFA1E302EFD812D170FB(L_5, (0.5f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:202>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_6 = __this->___playerController;
+		NullCheck(L_6);
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_7 = L_6->___characterController;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		memset((&L_8), 0, sizeof(L_8));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_8), (0.0f), (0.25f), (0.0f), NULL);
+		NullCheck(L_7);
+		CharacterController_set_center_mF22160684B1FB453417D5457B14FEF437B5646EB(L_7, L_8, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:203>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_9 = __this->___animator;
+		NullCheck(L_9);
+		Animator_SetTrigger_mC9CD54D627C8843EF6E159E167449D216EF6EB30(L_9, _stringLiteral9CADF05E1679B3182803A8EDB860A2CC2F7DDF4D, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:204>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_10 = __this->___playerController;
+		NullCheck(L_10);
+		L_10->___isSliding = (bool)1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:205>
+		MonoBehaviour_Invoke_mF724350C59362B0F1BFE26383209A274A29A63FB(__this, _stringLiteralB1A045E44E1F755C6564D6851F5F54352289542B, (0.300000012f), NULL);
+	}
+
+IL_0089:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:217>
+		return;
+	}
+}
+// Method Definition Index: 75182
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator__ctor_mB5CD8E5F223EF7A698248E1080C77D216963AFE9 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+// Method Definition Index: 75183
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerAnimator_U3CSlideAnimationU3Eg__ResetCharacterHeightU7C16_0_m6A55DF12B222F8497930777F888EF693DD6C65C3 (PlayerAnimator_tDAEDEC75B5180489D781D359765CA4F9DADC7F76* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:211>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_0 = __this->___playerController;
+		NullCheck(L_0);
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_1 = L_0->___characterController;
+		NullCheck(L_1);
+		CharacterController_set_height_m7F8FCAFE75439842BAC1FFA1E302EFD812D170FB(L_1, (1.64999998f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:213>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_2 = __this->___playerController;
+		NullCheck(L_2);
+		L_2->___isSliding = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:214>
+		PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* L_3 = __this->___playerController;
+		NullCheck(L_3);
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_4 = L_3->___characterController;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline((&L_5), (0.0f), (0.819999993f), (0.0f), NULL);
+		NullCheck(L_4);
+		CharacterController_set_center_mF22160684B1FB453417D5457B14FEF437B5646EB(L_4, L_5, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerAnimator.cs:216>
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75184
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_Start_m1D83076E8B136A71051F2F02545EE04947D3A8CF (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231_mBCF7AC50A95F5CABB924CB7A30022AE6CA4F6730_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:32>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_0;
+		L_0 = Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040(__this, Component_GetComponent_TisCharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A_m96B48A644EDC97C5C82F154D1FEA551B2E392040_RuntimeMethod_var);
+		__this->___characterController = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___characterController), (void*)L_0);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:33>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_1;
+		L_1 = Component_GetComponent_TisParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231_mBCF7AC50A95F5CABB924CB7A30022AE6CA4F6730(__this, Component_GetComponent_TisParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231_mBCF7AC50A95F5CABB924CB7A30022AE6CA4F6730_RuntimeMethod_var);
+		__this->___parkourDectector = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___parkourDectector), (void*)L_1);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:34>
+		return;
+	}
+}
+// Method Definition Index: 75185
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_Update_m1F4051EB5BCBCCE5EEE2E3E49B7E278C3B14EC33 (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:40>
+		bool L_0 = __this->___isDead;
+		if (!L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:41>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:45>
+		PlayerController_HandleHorizontalInput_m5EC08D4487AFBE77A676FDE0253BC4360E92C753(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:48>
+		GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* L_1 = ((GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_StaticFields*)il2cpp_codegen_static_fields_for(GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_1);
+		bool L_2 = L_1->___gameplayStarted;
+		if (L_2)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:49>
+		return;
+	}
+
+IL_001c:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:53>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_3;
+		L_3 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_3);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4;
+		L_4 = Transform_get_forward_mFCFACF7165FDAB21E80E384C494DF278386CEE2F(L_3, NULL);
+		float L_5 = __this->___ForwardSpeed;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6;
+		L_6 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_4, L_5, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_7;
+		L_7 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		NullCheck(L_7);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8;
+		L_8 = Transform_get_right_mC6DC057C23313802E2186A9E0DB760D795A758A4(L_7, NULL);
+		float L_9 = __this->___horizontalInput;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_8, L_9, NULL);
+		float L_11 = __this->___ForwardSpeed;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12;
+		L_12 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_10, L_11, NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline(L_6, L_12, NULL);
+		V_0 = L_13;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:57>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_14 = __this->___parkourDectector;
+		NullCheck(L_14);
+		bool L_15;
+		L_15 = ParkourDectector_get_IsGrounded_m92DA0BA618FCF402DABDD6735106262EE62C9C69_inline(L_14, NULL);
+		if (!L_15)
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		float L_16 = __this->___verticalVelocity;
+		if ((!(((float)L_16) < ((float)(0.0f)))))
+		{
+			goto IL_007e;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:59>
+		__this->___verticalVelocity = (0.0f);
+	}
+
+IL_007e:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:62>
+		float L_17 = __this->___verticalVelocity;
+		float L_18 = __this->___gravity;
+		float L_19;
+		L_19 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		__this->___verticalVelocity = ((float)il2cpp_codegen_add(L_17, ((float)il2cpp_codegen_multiply(L_18, L_19))));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:64>
+		float L_20 = __this->___verticalVelocity;
+		(&V_0)->___y = L_20;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:67>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_21 = __this->___characterController;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_22 = V_0;
+		float L_23;
+		L_23 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_24;
+		L_24 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_22, L_23, NULL);
+		NullCheck(L_21);
+		int32_t L_25;
+		L_25 = CharacterController_Move_mE3F7AC1B4A2D6955980811C088B68ED3A31D2DA4(L_21, L_24, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:70>
+		PlayerController_JumpMovement_m6FBCD9A8AFE90159B5DFD93D78D8FFD74B222CE0(__this, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:71>
+		return;
+	}
+}
+// Method Definition Index: 75186
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_HandleHorizontalInput_m5EC08D4487AFBE77A676FDE0253BC4360E92C753 (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	float V_1 = 0.0f;
+	Touch_t03E51455ED508492B3F278903A0114FA0E87B417 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	Touch_t03E51455ED508492B3F278903A0114FA0E87B417 V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	float V_4 = 0.0f;
+	float V_5 = 0.0f;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:80>
+		int32_t L_0;
+		L_0 = Input_get_touchCount_m057388BFC67A0F4CA53764B1022867ED81D01E39(NULL);
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:83>
+		Touch_t03E51455ED508492B3F278903A0114FA0E87B417 L_1;
+		L_1 = Input_GetTouch_m75D99FE801A94279874FA8DC6B6ADAD35F5123B1(0, NULL);
+		V_2 = L_1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:85>
+		int32_t L_2;
+		L_2 = Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline((&V_2), NULL);
+		if (L_2)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:87>
+		GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* L_3 = ((GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_StaticFields*)il2cpp_codegen_static_fields_for(GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_3);
+		GameplayStartUI_StartGameplay_m578F86BA3E2EC23A894F1285E50A6AED568359C0(L_3, NULL);
+	}
+
+IL_0022:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:92>
+		bool L_4;
+		L_4 = Input_GetMouseButtonDown_m8DFC792D15FFF15D311614D5CC6C5D055E5A1DE3(0, NULL);
+		if (!L_4)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:95>
+		GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* L_5 = ((GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_StaticFields*)il2cpp_codegen_static_fields_for(GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var))->___Instance;
+		NullCheck(L_5);
+		GameplayStartUI_StartGameplay_m578F86BA3E2EC23A894F1285E50A6AED568359C0(L_5, NULL);
+	}
+
+IL_0034:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:99>
+		__this->___horizontalInput = (0.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:103>
+		int32_t L_6;
+		L_6 = Input_get_touchCount_m057388BFC67A0F4CA53764B1022867ED81D01E39(NULL);
+		if ((((int32_t)L_6) <= ((int32_t)0)))
+		{
+			goto IL_00a8;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:105>
+		Touch_t03E51455ED508492B3F278903A0114FA0E87B417 L_7;
+		L_7 = Input_GetTouch_m75D99FE801A94279874FA8DC6B6ADAD35F5123B1(0, NULL);
+		V_3 = L_7;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:107>
+		int32_t L_8;
+		L_8 = Screen_get_width_mF608FF3252213E7EFA1F0D2F744C28110E9E5AC9(NULL);
+		V_4 = ((float)(((float)L_8)/(2.0f)));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:110>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_9;
+		L_9 = Touch_get_position_m41B9EB0F3F3E1BE98CEB388253A9E31979CB964A_inline((&V_3), NULL);
+		float L_10 = L_9.___x;
+		float L_11 = V_4;
+		V_5 = ((float)il2cpp_codegen_subtract(L_10, L_11));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:113>
+		float L_12 = V_5;
+		float L_13 = V_4;
+		__this->___horizontalInput = ((float)(L_12/L_13));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:116>
+		float L_14 = __this->___horizontalInput;
+		float L_15 = __this->___horizontalSensitivity;
+		__this->___horizontalInput = ((float)il2cpp_codegen_multiply(L_14, ((-L_15))));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:119>
+		float L_16 = __this->___horizontalInput;
+		float L_17;
+		L_17 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(L_16, (-1.0f), (1.0f), NULL);
+		__this->___horizontalInput = L_17;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:121>
+		return;
+	}
+
+IL_00a8:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:127>
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_18;
+		L_18 = Input_get_mousePosition_mFF21FBD2647DAE2A23BD4C45571CA95D05A0A42C(NULL);
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_19;
+		L_19 = Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline(L_18, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:129>
+		int32_t L_20;
+		L_20 = Screen_get_width_mF608FF3252213E7EFA1F0D2F744C28110E9E5AC9(NULL);
+		V_0 = ((float)(((float)L_20)/(2.0f)));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:132>
+		float L_21 = L_19.___x;
+		float L_22 = V_0;
+		V_1 = ((float)il2cpp_codegen_subtract(L_21, L_22));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:135>
+		float L_23 = V_1;
+		float L_24 = V_0;
+		__this->___horizontalInput = ((float)(L_23/L_24));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:138>
+		float L_25 = __this->___horizontalInput;
+		float L_26 = __this->___horizontalSensitivity;
+		__this->___horizontalInput = ((float)il2cpp_codegen_multiply(L_25, L_26));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:141>
+		float L_27 = __this->___horizontalInput;
+		float L_28;
+		L_28 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((-L_27)), (-1.0f), (1.0f), NULL);
+		__this->___horizontalInput = L_28;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:143>
+		return;
+	}
+}
+// Method Definition Index: 75187
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_JumpMovement_m6FBCD9A8AFE90159B5DFD93D78D8FFD74B222CE0 (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:151>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_0 = __this->___parkourDectector;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = ParkourDectector_get_IsGrounded_m92DA0BA618FCF402DABDD6735106262EE62C9C69_inline(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0021;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:153>
+		__this->___isJumping = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:155>
+		__this->___verticalVelocity = (0.0f);
+		goto IL_007e;
+	}
+
+IL_0021:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:158>
+		ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* L_2 = __this->___parkourDectector;
+		NullCheck(L_2);
+		bool L_3;
+		L_3 = ParkourDectector_get_IsGrounded_m92DA0BA618FCF402DABDD6735106262EE62C9C69_inline(L_2, NULL);
+		if (L_3)
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		bool L_4 = __this->___isJumping;
+		if (L_4)
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		bool L_5 = __this->___isSliding;
+		if (L_5)
+		{
+			goto IL_0065;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:160>
+		float L_6 = __this->___jumpHeight;
+		float L_7 = __this->___gravity;
+		float L_8;
+		L_8 = sqrtf(((float)il2cpp_codegen_multiply(((float)il2cpp_codegen_multiply(L_6, (-2.0f))), L_7)));
+		__this->___verticalVelocity = L_8;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:162>
+		__this->___isJumping = (bool)1;
+		goto IL_007e;
+	}
+
+IL_0065:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:170>
+		float L_9 = __this->___verticalVelocity;
+		float L_10 = __this->___gravity;
+		float L_11;
+		L_11 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		__this->___verticalVelocity = ((float)il2cpp_codegen_add(L_9, ((float)il2cpp_codegen_multiply(L_10, L_11))));
+	}
+
+IL_007e:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:175>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_12 = __this->___characterController;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_13;
+		L_13 = Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline(NULL);
+		float L_14 = __this->___verticalVelocity;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_15;
+		L_15 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_13, L_14, NULL);
+		float L_16;
+		L_16 = Time_get_deltaTime_mC3195000401F0FD167DD2F948FD2BC58330D0865(NULL);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_17;
+		L_17 = Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline(L_15, L_16, NULL);
+		NullCheck(L_12);
+		int32_t L_18;
+		L_18 = CharacterController_Move_mE3F7AC1B4A2D6955980811C088B68ED3A31D2DA4(L_12, L_17, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:177>
+		return;
+	}
+}
+// Method Definition Index: 75188
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_Die_m05D5887BD76E979C3DA3DB2D5E9032D30763BB2D (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralB864B6FA573D97B96F35BAD648095E729E537C87);
+		s_Il2CppMethodInitialized = true;
+	}
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* V_0 = NULL;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:183>
+		bool L_0 = __this->___isDead;
+		if (!L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:184>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:186>
+		__this->___isDead = (bool)1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:189>
+		__this->___verticalVelocity = (0.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:190>
+		__this->___isJumping = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:191>
+		__this->___isSliding = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:194>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_1 = __this->___characterController;
+		NullCheck(L_1);
+		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_1, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:197>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_2;
+		L_2 = Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE(__this, Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		V_0 = L_2;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:199>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_3 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_4;
+		L_4 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_3, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_4)
+		{
+			goto IL_0050;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:201>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_5 = V_0;
+		NullCheck(L_5);
+		Animator_set_speed_m933F4D6770122BC9D8A7FF82DE1CD33D514379FC(L_5, (0.0f), NULL);
+	}
+
+IL_0050:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:204>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralB864B6FA573D97B96F35BAD648095E729E537C87, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:205>
+		return;
+	}
+}
+// Method Definition Index: 75189
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController_RespawnAtCheckpoint_m4D91937A5F0F906E0C2B8129D519DE2F0B78FB7F (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_FindFirstObjectByType_TisCheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA_m107BCFD23EA2A30446887D72289218742F2B5FE5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0CE5C638AF24201A75D60BA1F4197C954A74D068);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralC6297001719C93A8A7D0AA6D11E10A7A5C19CBA8);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF94AA61A44496A172D6895E76B62F1924A968126);
+		s_Il2CppMethodInitialized = true;
+	}
+	CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* V_0 = NULL;
+	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* V_1 = NULL;
+	Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* V_2 = NULL;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:213>
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* L_0;
+		L_0 = Object_FindFirstObjectByType_TisCheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA_m107BCFD23EA2A30446887D72289218742F2B5FE5(Object_FindFirstObjectByType_TisCheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA_m107BCFD23EA2A30446887D72289218742F2B5FE5_RuntimeMethod_var);
+		V_0 = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:215>
+		CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* L_1 = V_0;
+		bool L_2;
+		L_2 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_1, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_2)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:217>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralF94AA61A44496A172D6895E76B62F1924A968126, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:218>
+		return;
+	}
+
+IL_001a:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:221>
+		CheckpointManager_t92D3D5BB309A9351C86118201499FC99380265BA* L_3 = V_0;
+		NullCheck(L_3);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_4;
+		L_4 = CheckpointManager_GetRespawnPoint_m66FD1041078AF4627FFC758D7078CF2EBF1C84DF(L_3, NULL);
+		V_1 = L_4;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:223>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_5 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_6;
+		L_6 = Object_op_Equality_mB6120F782D83091EF56A198FCEBCF066DB4A9605(L_5, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_6)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:225>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteralC6297001719C93A8A7D0AA6D11E10A7A5C19CBA8, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:226>
+		return;
+	}
+
+IL_0035:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:230>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_7 = __this->___characterController;
+		NullCheck(L_7);
+		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_7, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:233>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_8;
+		L_8 = Component_get_transform_m2919A1D81931E6932C7F06D4C2F0AB8DDA9A5371(__this, NULL);
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_9 = V_1;
+		NullCheck(L_9);
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10;
+		L_10 = Transform_get_position_m69CD5FA214FDAE7BB701552943674846C220FDE1(L_9, NULL);
+		NullCheck(L_8);
+		Transform_set_position_mA1A817124BB41B685043DED2A9BA48CDF37C4156(L_8, L_10, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:236>
+		__this->___verticalVelocity = (0.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:239>
+		__this->___isJumping = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:240>
+		__this->___isSliding = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:241>
+		__this->___isDead = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:244>
+		CharacterController_t847C1A2719F60547D7D6077B648D6CE2D1EF3A6A* L_11 = __this->___characterController;
+		NullCheck(L_11);
+		Collider_set_enabled_m8D5C3B5047592D227A52560FC9723D176E209F70(L_11, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:247>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_12;
+		L_12 = Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE(__this, Component_GetComponent_TisAnimator_t8A52E42AE54F76681838FE9E632683EF3952E883_m1C9FCB4BBE56BEC6BDEF6E4BA1E5DFF91614D7CE_RuntimeMethod_var);
+		V_2 = L_12;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:249>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_13 = V_2;
+		il2cpp_codegen_runtime_class_init_inline(Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C_il2cpp_TypeInfo_var);
+		bool L_14;
+		L_14 = Object_op_Inequality_mD0BE578448EAA61948F25C32F8DD55AB1F778602(L_13, (Object_tC12DECB6760A7F2CBF65D9DCF18D044C2D97152C*)NULL, NULL);
+		if (!L_14)
+		{
+			goto IL_0099;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:251>
+		Animator_t8A52E42AE54F76681838FE9E632683EF3952E883* L_15 = V_2;
+		NullCheck(L_15);
+		Animator_set_speed_m933F4D6770122BC9D8A7FF82DE1CD33D514379FC(L_15, (1.0f), NULL);
+	}
+
+IL_0099:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:254>
+		Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* L_16 = V_1;
+		NullCheck(L_16);
+		String_t* L_17;
+		L_17 = Object_get_name_mAC2F6B897CF1303BA4249B4CB55271AFACBB6392(L_16, NULL);
+		String_t* L_18;
+		L_18 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(_stringLiteral0CE5C638AF24201A75D60BA1F4197C954A74D068, L_17, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(L_18, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:255>
+		return;
+	}
+}
+// Method Definition Index: 75190
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PlayerController__ctor_mDDAB7C7D82E1A5B3E6C197B1AB9D653DFE554F33 (PlayerController_t7E8D7042FA2D0DFEC54A1FCDF395161D88DAAE95* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:9>
+		__this->___ForwardSpeed = (5.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:16>
+		__this->___horizontalSensitivity = (-1.0f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:21>
+		__this->___gravity = (-9.81000042f);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/PlayerController.cs:23>
+		__this->___jumpHeight = (1.5f);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75191
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameplayStartUI_Awake_m2A78B5955401BD3A29D984C8D750346A410F0ED4 (GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:14>
+		((GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_StaticFields*)il2cpp_codegen_static_fields_for(GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var))->___Instance = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&((GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_StaticFields*)il2cpp_codegen_static_fields_for(GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6_il2cpp_TypeInfo_var))->___Instance), (void*)__this);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:15>
+		return;
+	}
+}
+// Method Definition Index: 75192
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameplayStartUI_StartGameplay_m578F86BA3E2EC23A894F1285E50A6AED568359C0 (GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA44FC5D70AF550D3061D5449526FDB949B8ED54E);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:18>
+		bool L_0 = __this->___gameplayStarted;
+		if (!L_0)
+		{
+			goto IL_0009;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:19>
+		return;
+	}
+
+IL_0009:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:21>
+		__this->___gameplayStarted = (bool)1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:22>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_Log_m87A9A3C761FF5C43ED8A53B16190A53D08F818BB(_stringLiteralA44FC5D70AF550D3061D5449526FDB949B8ED54E, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:24>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___skinButton;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:25>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___storeButton;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayStartUI.cs:26>
+		return;
+	}
+}
+// Method Definition Index: 75193
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameplayStartUI__ctor_m0832F9EAA08BABDA58A071EF85CDD6845DAD5D07 (GameplayStartUI_t8C0C5873BBE87B5FD55E4F258269696E4FF62AC6* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75194
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameplayUI_OpenSkinScene_m9503DF041111578AF2F4AA79B4AB5B98290ADC22 (GameplayUI_t9366A0B797C977A8B0DBA9FA78DBD17035C5A230* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayUI.cs:13>
+		String_t* L_0 = __this->___skinSceneName;
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayUI.cs:14>
+		return;
+	}
+}
+// Method Definition Index: 75195
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameplayUI_OpenStoreScene_mECACE067B871ECA00493E345743BE733923EE3EF (GameplayUI_t9366A0B797C977A8B0DBA9FA78DBD17035C5A230* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayUI.cs:18>
+		String_t* L_0 = __this->___storeSceneName;
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		SceneManager_LoadScene_mBB3DBC1601A21F8F4E8A5D68FED30EA9412F218E(L_0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayUI.cs:19>
+		return;
+	}
+}
+// Method Definition Index: 75196
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GameplayUI__ctor_m0E9DF281FCC754060949DCC7766F6578F5B30551 (GameplayUI_t9366A0B797C977A8B0DBA9FA78DBD17035C5A230* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6E1CB7C6103F25079BE1A6F61D75875BD47F5068);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE9D8ED9C84425C467F5ECEE0DE067FC9433CFA5D);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayUI.cs:7>
+		__this->___skinSceneName = _stringLiteralE9D8ED9C84425C467F5ECEE0DE067FC9433CFA5D;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___skinSceneName), (void*)_stringLiteralE9D8ED9C84425C467F5ECEE0DE067FC9433CFA5D);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/GameplayUI.cs:8>
+		__this->___storeSceneName = _stringLiteral6E1CB7C6103F25079BE1A6F61D75875BD47F5068;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___storeSceneName), (void*)_stringLiteral6E1CB7C6103F25079BE1A6F61D75875BD47F5068);
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75197
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelManager_LoadCurrentLevel_mBAE38A33DE759C2CE587FA3CF249471A5B4C0482 (LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&LevelManager_OnLevelLoaded_m2C16757B3EFDFFB48C684CB29E55A762660757E1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral35D761F287940522415A48A5917C33A8EFF66750);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCF1CD87FDFAC87AC835B1D3D847F56D3E6E59F66);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:16>
+		int32_t L_0;
+		L_0 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(_stringLiteralCF1CD87FDFAC87AC835B1D3D847F56D3E6E59F66, 1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:19>
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:21>
+		int32_t L_1 = V_0;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		int32_t L_2 = V_0;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = __this->___levelScenes;
+		NullCheck(L_3);
+		if ((((int32_t)L_2) < ((int32_t)((int32_t)(((RuntimeArray*)L_3)->max_length)))))
+		{
+			goto IL_0028;
+		}
+	}
+
+IL_001d:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:23>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral35D761F287940522415A48A5917C33A8EFF66750, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:24>
+		return;
+	}
+
+IL_0028:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:27>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = __this->___levelScenes;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		String_t* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:29>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_8;
+		L_8 = SceneManager_LoadSceneAsync_m29D55D2C6CB7A019B26DA3F44C0881FF6AC491EC(L_7, 1, NULL);
+		Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB* L_9 = (Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB*)il2cpp_codegen_object_new(Action_1_tE8693FF0E67CDBA52BAFB211BFF1844D076ABAFB_il2cpp_TypeInfo_var);
+		Action_1__ctor_m33ABB7530487276910BEFB499A97D33FB2E06D7D(L_9, __this, (intptr_t)((void*)LevelManager_OnLevelLoaded_m2C16757B3EFDFFB48C684CB29E55A762660757E1_RuntimeMethod_var), NULL);
+		NullCheck(L_8);
+		AsyncOperation_add_completed_mD6F21BA8127D6D4B7ABDEFAA995A7A347A20A793(L_8, L_9, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:30>
+		return;
+	}
+}
+// Method Definition Index: 75198
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelManager_UnloadGamePlayScene_m77A70BD5D305D096F93CDA6DF8C5F66E003166D1 (LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral35D761F287940522415A48A5917C33A8EFF66750);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCF1CD87FDFAC87AC835B1D3D847F56D3E6E59F66);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:33>
+		int32_t L_0;
+		L_0 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(_stringLiteralCF1CD87FDFAC87AC835B1D3D847F56D3E6E59F66, 1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:36>
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:38>
+		int32_t L_1 = V_0;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		int32_t L_2 = V_0;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = __this->___levelScenes;
+		NullCheck(L_3);
+		if ((((int32_t)L_2) < ((int32_t)((int32_t)(((RuntimeArray*)L_3)->max_length)))))
+		{
+			goto IL_0028;
+		}
+	}
+
+IL_001d:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:40>
+		il2cpp_codegen_runtime_class_init_inline(Debug_t8394C7EEAECA3689C2C9B9DE9C7166D73596276F_il2cpp_TypeInfo_var);
+		Debug_LogWarning_m33EF1B897E0C7C6FF538989610BFAFFEF4628CA9(_stringLiteral35D761F287940522415A48A5917C33A8EFF66750, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:41>
+		return;
+	}
+
+IL_0028:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:44>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = __this->___levelScenes;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		String_t* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:45>
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* L_8;
+		L_8 = SceneManager_UnloadSceneAsync_mF6F4161EF48C6622AA1B5BC66B4A2CA736C4D2B2(L_7, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:47>
+		return;
+	}
+}
+// Method Definition Index: 75199
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelManager_OnLevelLoaded_m2C16757B3EFDFFB48C684CB29E55A762660757E1 (LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* __this, AsyncOperation_tD2789250E4B098DEDA92B366A577E500A92D2D3C* ___0_operation, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralCF1CD87FDFAC87AC835B1D3D847F56D3E6E59F66);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	Scene_tA1DC762B79745EB5140F054C884855B922318356 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:51>
+		int32_t L_0;
+		L_0 = PlayerPrefs_GetInt_m8AD1FA8BA54CC6CE2B2AEEE36B6D75587BB1692D(_stringLiteralCF1CD87FDFAC87AC835B1D3D847F56D3E6E59F66, 1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:53>
+		V_0 = ((int32_t)il2cpp_codegen_subtract(L_0, 1));
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:55>
+		int32_t L_1 = V_0;
+		if ((((int32_t)L_1) < ((int32_t)0)))
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		int32_t L_2 = V_0;
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_3 = __this->___levelScenes;
+		NullCheck(L_3);
+		if ((((int32_t)L_2) >= ((int32_t)((int32_t)(((RuntimeArray*)L_3)->max_length)))))
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:57>
+		StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_4 = __this->___levelScenes;
+		int32_t L_5 = V_0;
+		NullCheck(L_4);
+		int32_t L_6 = L_5;
+		String_t* L_7 = (L_4)->GetAt(static_cast<il2cpp_array_size_t>(L_6));
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_8;
+		L_8 = SceneManager_GetSceneByName_m2A70CB2D1C586ED6747E82693785CA86F99FA9B9(L_7, NULL);
+		V_1 = L_8;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:59>
+		bool L_9;
+		L_9 = Scene_IsValid_m0D5200731D3E26ECBBB55803F9242965A14A4599((&V_1), NULL);
+		if (!L_9)
+		{
+			goto IL_003b;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:61>
+		Scene_tA1DC762B79745EB5140F054C884855B922318356 L_10 = V_1;
+		il2cpp_codegen_runtime_class_init_inline(SceneManager_tA0EF56A88ACA4A15731AF7FDC10A869FA4C698FA_il2cpp_TypeInfo_var);
+		bool L_11;
+		L_11 = SceneManager_SetActiveScene_mA1DDACFD5A52B38B4B386EB51D467D0BC4E92A30(L_10, NULL);
+	}
+
+IL_003b:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:65>
+		MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* L_12 = __this->___mainMenuUI;
+		NullCheck(L_12);
+		MainMenuUI_ShowGameplay_m814BA2469047EB6C50757CC95E0F03637573FA40(L_12, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/LevelManager.cs:66>
+		return;
+	}
+}
+// Method Definition Index: 75200
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LevelManager__ctor_m97F35AC08C296B73BD7D85FFB593A7BEA61B3F92 (LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75201
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_Start_mF69B90B77602B4C47342AA6965CC200F551E8EE3 (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Component_GetComponent_TisLevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530_m6D21947E18E4598B73B5245273C39BEB9C36E19E_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:21>
+		LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* L_0;
+		L_0 = Component_GetComponent_TisLevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530_m6D21947E18E4598B73B5245273C39BEB9C36E19E(__this, Component_GetComponent_TisLevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530_m6D21947E18E4598B73B5245273C39BEB9C36E19E_RuntimeMethod_var);
+		__this->___levelManager = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___levelManager), (void*)L_0);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:22>
+		return;
+	}
+}
+// Method Definition Index: 75202
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_ShowMainMenu_m00A5B8C1D98E7F8B7381EC075DB502DBEE55353A (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:26>
+		LevelManager_t8405886BBC5A0ACBB1CC210E25D5DA1C72D16530* L_0 = __this->___levelManager;
+		NullCheck(L_0);
+		LevelManager_UnloadGamePlayScene_m77A70BD5D305D096F93CDA6DF8C5F66E003166D1(L_0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:28>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___mainMenuPanel;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:30>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___settingsPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:31>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___gameplayPanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:32>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___pausePanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:33>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_5 = __this->___quitConfirmationPanel;
+		NullCheck(L_5);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_5, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:35>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:36>
+		return;
+	}
+}
+// Method Definition Index: 75203
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_OpenSettings_m7BEE9016097A875C2116AB823D028FD53B49C04B (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:42>
+		__this->___settingsOpenedFromPause = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:44>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___mainMenuPanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:45>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___settingsPanel;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:47>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___gameplayPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:48>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___pausePanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:49>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___quitConfirmationPanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:50>
+		return;
+	}
+}
+// Method Definition Index: 75204
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_OpenSettingsFromPause_m0E1034D80D88C0817A6DBA9B86F8A4311AADCBEE (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:55>
+		__this->___settingsOpenedFromPause = (bool)1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:57>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___mainMenuPanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:58>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___settingsPanel;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:60>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___gameplayPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:61>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___pausePanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:62>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___quitConfirmationPanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:63>
+		return;
+	}
+}
+// Method Definition Index: 75205
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_BackFromSettings_m648D2CA904776EDC1E3FCC232C3E8EAF355901BF (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:69>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___settingsPanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:73>
+		bool L_1 = __this->___settingsOpenedFromPause;
+		if (!L_1)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:75>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___pausePanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:76>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___gameplayPanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:78>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		return;
+	}
+
+IL_0037:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:83>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___mainMenuPanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:85>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:87>
+		return;
+	}
+}
+// Method Definition Index: 75206
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_ShowGameplay_m814BA2469047EB6C50757CC95E0F03637573FA40 (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:93>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___mainMenuPanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:94>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___settingsPanel;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:95>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___gameplayPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:97>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___pausePanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:98>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___quitConfirmationPanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:100>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:101>
+		return;
+	}
+}
+// Method Definition Index: 75207
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_OpenPause_mBD1428AFBC6321F17C968FD810955F2B0994C1B7 (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:107>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___gameplayPanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:108>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___pausePanel;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:110>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___mainMenuPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:111>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___settingsPanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:112>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___quitConfirmationPanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:114>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:115>
+		return;
+	}
+}
+// Method Definition Index: 75208
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_ResumeGame_mA82F14361078B8EC466DD89D9E113ED1C01CF4F1 (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:121>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___pausePanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:122>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___gameplayPanel;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:124>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___mainMenuPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:125>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___settingsPanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:126>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___quitConfirmationPanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:128>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:129>
+		return;
+	}
+}
+// Method Definition Index: 75209
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_OpenQuitConfirmation_mB42C9EBEDD42FBA5D08A5160D26E5D2D828322C7 (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:136>
+		__this->___quitOpenedFromPause = (bool)0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:138>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___quitConfirmationPanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:140>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___mainMenuPanel;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:141>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___settingsPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:142>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___gameplayPanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:143>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___pausePanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:145>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:146>
+		return;
+	}
+}
+// Method Definition Index: 75210
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_OpenQuitConfirmationFromPause_mD70919B7F092129E4F6F3958A29057661C6251EF (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:151>
+		__this->___quitOpenedFromPause = (bool)1;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:153>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___quitConfirmationPanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:155>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_1 = __this->___mainMenuPanel;
+		NullCheck(L_1);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_1, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:156>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___settingsPanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:157>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___gameplayPanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:158>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___pausePanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:160>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:161>
+		return;
+	}
+}
+// Method Definition Index: 75211
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_CancelQuit_mC562129C999933A41E2D9D3E8171FA16FC2D937F (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:167>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_0 = __this->___quitConfirmationPanel;
+		NullCheck(L_0);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_0, (bool)0, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:171>
+		bool L_1 = __this->___quitOpenedFromPause;
+		if (!L_1)
+		{
+			goto IL_0037;
+		}
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:173>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_2 = __this->___pausePanel;
+		NullCheck(L_2);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_2, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:174>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_3 = __this->___gameplayPanel;
+		NullCheck(L_3);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_3, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:176>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((0.0f), NULL);
+		return;
+	}
+
+IL_0037:
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:181>
+		GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* L_4 = __this->___mainMenuPanel;
+		NullCheck(L_4);
+		GameObject_SetActive_m638E92E1E75E519E5B24CF150B08CA8E0CDFAB92(L_4, (bool)1, NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:183>
+		Time_set_timeScale_mEF84EE4B2376A458387648079B426B267862D331((1.0f), NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:185>
+		return;
+	}
+}
+// Method Definition Index: 75212
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI_ConfirmQuit_m7DC0FA7A59CCF78DC261F916A6CF8A9DBF6E675C (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:191>
+		il2cpp_codegen_runtime_class_init_inline(Application_tDB03BE91CDF0ACA614A5E0B67CFB77C44EB19B21_il2cpp_TypeInfo_var);
+		Application_Quit_mE304382DB9A6455C2A474C8F364C7387F37E9281(NULL);
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/UI/MainMenuUI.cs:192>
+		return;
+	}
+}
+// Method Definition Index: 75213
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MainMenuUI__ctor_m0018731E1FAB0E1DB05BF314D05E8BE109A27F72 (MainMenuUI_t4A49BF002B94095D7787E23F50D8A11D9B594279* __this, const RuntimeMethod* method) 
+{
+	{
+		MonoBehaviour__ctor_m592DB0105CA0BC97AA1C5F4AD27B12D68A3B7C1E(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Method Definition Index: 75214
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E UnitySourceGeneratedAssemblyMonoScriptTypes_v1_Get_mBEB95BEB954BB63E9710BBC7AD5E78C4CB0A0033 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AA8FC0F14A0CC2F0BF75EEE4E23EEE6B0C0A0C37100DF55190C1E37A3ED7E07A_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CFF0EF2583659D98D66FBF98B12D757F2C75C72CACF9309439BACD7B577D6C09_FieldInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)938));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = L_0;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_2 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____CFF0EF2583659D98D66FBF98B12D757F2C75C72CACF9309439BACD7B577D6C09_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_1, L_2, NULL);
+		(&V_0)->___FilePathsData = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___FilePathsData), (void*)L_1);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)383));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = L_3;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_5 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_t0F5473E849A5A5185A9F4C5246F0C32816C49FCA____AA8FC0F14A0CC2F0BF75EEE4E23EEE6B0C0A0C37100DF55190C1E37A3ED7E07A_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_4, L_5, NULL);
+		(&V_0)->___TypesData = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&(&V_0)->___TypesData), (void*)L_4);
+		(&V_0)->___TotalFiles = ((int32_t)19);
+		(&V_0)->___TotalTypes = ((int32_t)19);
+		(&V_0)->___IsEditorOnly = (bool)0;
+		MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 75215
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UnitySourceGeneratedAssemblyMonoScriptTypes_v1__ctor_mE70FB23ACC1EA12ABC948AA22C2E78B2D0AA39B1 (UnitySourceGeneratedAssemblyMonoScriptTypes_v1_tC95F24D0C6E6B77389433852BB389F39C692926E* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_pinvoke_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	marshaled.___FilePathsData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___FilePathsData);
+	marshaled.___TypesData = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___TypesData);
+	marshaled.___TotalTypes = unmarshaled.___TotalTypes;
+	marshaled.___TotalFiles = unmarshaled.___TotalFiles;
+	marshaled.___IsEditorOnly = static_cast<int32_t>(unmarshaled.___IsEditorOnly);
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_back(const MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled, MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E& unmarshaled)
+{
+	unmarshaled.___FilePathsData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___FilePathsData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___FilePathsData));
+	unmarshaled.___TypesData = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___TypesData), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, il2cpp_defaults.byte_class, marshaled.___TypesData));
+	int32_t unmarshaledTotalTypes_temp_2 = 0;
+	unmarshaledTotalTypes_temp_2 = marshaled.___TotalTypes;
+	unmarshaled.___TotalTypes = unmarshaledTotalTypes_temp_2;
+	int32_t unmarshaledTotalFiles_temp_3 = 0;
+	unmarshaledTotalFiles_temp_3 = marshaled.___TotalFiles;
+	unmarshaled.___TotalFiles = unmarshaledTotalFiles_temp_3;
+	bool unmarshaledIsEditorOnly_temp_4 = false;
+	unmarshaledIsEditorOnly_temp_4 = static_cast<bool>(marshaled.___IsEditorOnly);
+	unmarshaled.___IsEditorOnly = unmarshaledIsEditorOnly_temp_4;
+}
+IL2CPP_EXTERN_C void MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshal_com_cleanup(MonoScriptData_t8F50E352855B96FFFC1D9CB07EACC90C99D73A3E_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___FilePathsData);
+	marshaled.___FilePathsData = NULL;
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___TypesData);
+	marshaled.___TypesData = NULL;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// Method Definition Index: 35361
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_forward_mAA55A7034304DF8B2152EAD49AE779FC4CA2EB4A_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___forwardVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 35370
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Multiply_m87BA7C578F96C8E49BB07088DAAC4649F83B0353_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___0_a;
+		float L_7 = L_6.___z;
+		float L_8 = ___1_d;
+		(&V_0)->___z = ((float)il2cpp_codegen_multiply(L_7, L_8));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_9 = V_0;
+		return L_9;
+	}
+}
+// Method Definition Index: 35366
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_right_mFF573AFBBB2186E7AFA1BA7CA271A78DF67E4EA0_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___rightVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 35367
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_Addition_m78C0EC70CB66E8DCAC225743D82B268DAEE92067_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_b, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_8 = ___0_a;
+		float L_9 = L_8.___z;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_10 = ___1_b;
+		float L_11 = L_10.___z;
+		(&V_0)->___z = ((float)il2cpp_codegen_add(L_9, L_11));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_12 = V_0;
+		return L_12;
+	}
+}
+// Method Definition Index: 75104
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Joystick_set_AxisOptions_m541692280806ECF76F7C2C710973AF9D8AB334C6_inline (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, int32_t ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:24>
+		int32_t L_0 = ___0_value;
+		__this->___axisOptions = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:24>
+		return;
+	}
+}
+// Method Definition Index: 75106
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Joystick_set_SnapX_mB2090989F6AC933B30823751D74E799FC8D9B87A_inline (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:25>
+		bool L_0 = ___0_value;
+		__this->___snapX = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:25>
+		return;
+	}
+}
+// Method Definition Index: 75108
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Joystick_set_SnapY_m7419D5EB972285A9E5E446CD668BEC266D11CD86_inline (Joystick_tE3193C48A43E3F5577CBD4E9A8204BBFF2FEEB7A* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:26>
+		bool L_0 = ___0_value;
+		__this->___snapY = L_0;
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Joystick Pack/Scripts/Base/Joystick.cs:26>
+		return;
+	}
+}
+// Method Definition Index: 35490
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Vector2_ToString_mB47B29ECB21FA3A4ACEABEFA18077A5A6BBCCB27_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0;
+		L_0 = Vector2_ToString_mC10F098442E56919947154402A77EDE28DC9B7BE_inline(__this, (String_t*)NULL, (RuntimeObject*)NULL, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35483
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector2__ctor_m9525B79969AFFE3254B303A40997A56DEEB6F548_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, float ___0_x, float ___1_y, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		return;
+	}
+}
+// Method Definition Index: 35518
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_zero_m32506C40EC2EE7D5D4410BF40D3EE683A3D5F32C_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___zeroVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 35513
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Division_m57A2DCD71E0CE7420851D705D1951F9238902AAB_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)(L_1/L_2));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)(L_4/L_5));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 64999
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 PointerEventData_get_position_m5BE71C28EB72EFB8435749E4E6E839213AEF458C_inline (PointerEventData_t9670F3C7D823CCB738A1604C72A1EB90292396FB* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:./Library/PackageCache/com.unity.ugui@d8a2716f3013/Runtime/UGUI/EventSystem/EventData/PointerEventData.cs:117>
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___U3CpositionU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 35507
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Subtraction_m44475FCDAD2DA2F98D78A6625EC2DCDFE8803837_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_subtract(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_subtract(L_5, L_7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
+		return L_8;
+	}
+}
+// Method Definition Index: 35511
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m2D984B613020089BF5165BA4CA10988E2DC771FE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, float ___1_d, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		float L_2 = ___1_d;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_2));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_3 = ___0_a;
+		float L_4 = L_3.___y;
+		float L_5 = ___1_d;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_4, L_5));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 35509
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Division_m707994C12D356E65E453CEE8F767E652B60911BF_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)(L_1/L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)(L_5/L_7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
+		return L_8;
+	}
+}
+// Method Definition Index: 35498
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_magnitude_m5C59B4056420AEFDB291AD0914A3F675330A75CE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_4;
+		L_4 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))))));
+		return ((float)L_4);
+	}
+}
+// Method Definition Index: 35489
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_normalized_mF6722883AEFB5027690A778DF8ACC20F0FA65297_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0;
+		L_0 = Vector2_Normalize_m52526AC1D25ED668DF8A5DE540769FA7D5671FC7(__this, NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35508
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Multiply_m6FFFFF6A9E069A4FBCA7E098D88AE39C2B80D442_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_multiply(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_multiply(L_5, L_7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
+		return L_8;
+	}
+}
+// Method Definition Index: 35520
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_get_up_m41067879408BB378593EF7406AF2525F176F0ABF_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ((Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_StaticFields*)il2cpp_codegen_static_fields_for(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_il2cpp_TypeInfo_var))->___upVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 35500
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_Angle_mD94AAEA690169FE5882D60F8489C8BF63300C221_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_from, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_to, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	float V_0 = 0.0f;
+	{
+		float L_0;
+		L_0 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&___0_from), NULL);
+		float L_1;
+		L_1 = Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline((&___1_to), NULL);
+		V_0 = ((float)il2cpp_codegen_multiply(L_0, L_1));
+		float L_2 = V_0;
+		if ((!(((float)L_2) < ((float)(1.0E-30f)))))
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		return (0.0f);
+	}
+
+IL_001e:
+	{
+		float L_3 = V_0;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_4;
+		L_4 = sqrt(((double)L_3));
+		V_0 = ((float)L_4);
+		float L_5;
+		L_5 = Vector2_Dot_mD510FC4765B9CF4F06E6AC6FEC0215F401EFD4FB_inline((&___0_from), (&___1_to), NULL);
+		float L_6 = V_0;
+		float L_7;
+		L_7 = Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline(((float)(L_5/L_6)), (-1.0f), (1.0f), NULL);
+		double L_8;
+		L_8 = acos(((double)L_7));
+		return ((float)il2cpp_codegen_multiply(((float)L_8), (57.2957802f)));
+	}
+}
+// Method Definition Index: 35506
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Addition_m8136742CE6EE33BA4EB81C5F584678455917D2AE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___0_a, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_b, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_2 = ___1_b;
+		float L_3 = L_2.___x;
+		(&V_0)->___x = ((float)il2cpp_codegen_add(L_1, L_3));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = ___0_a;
+		float L_5 = L_4.___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_b;
+		float L_7 = L_6.___y;
+		(&V_0)->___y = ((float)il2cpp_codegen_add(L_5, L_7));
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_8 = V_0;
+		return L_8;
+	}
+}
+// Method Definition Index: 35364
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_down_mF62B2AE7C5AC31EAC9CB62797C7190C90A7A8599_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___downVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 33866
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Ray__ctor_mE298992FD10A3894C38373198385F345C58BD64C_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_origin, Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___1_direction, const RuntimeMethod* method) 
+{
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_origin;
+		__this->___m_Origin = L_0;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_1 = ___1_direction;
+		__this->___m_Direction = L_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* L_2 = (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2*)(&__this->___m_Direction);
+		Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline(L_2, NULL);
+		return;
+	}
+}
+// Method Definition Index: 35988
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t LayerMask_op_Implicit_m7F5A5B9D079281AC445ED39DEE1FCFA9D795810D_inline (LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB ___0_mask, const RuntimeMethod* method) 
+{
+	{
+		LayerMask_t97CB6BDADEDC3D6423C7BCFEA7F86DA2EC6241DB L_0 = ___0_mask;
+		int32_t L_1 = L_0.___m_Mask;
+		return L_1;
+	}
+}
+// Method Definition Index: 33867
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Ray_get_origin_m97604A8F180316A410DCD77B7D74D04522FA1BA6_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Origin;
+		return L_0;
+	}
+}
+// Method Definition Index: 33869
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Ray_get_direction_m21C2D22D3BD4A683BD4DC191AB22DD05F5EC2086_inline (Ray_t2B1742D7958DC05BDC3EFC7461D3593E1430DC00* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = __this->___m_Direction;
+		return L_0;
+	}
+}
+// Method Definition Index: 35209
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_green_mEB001F2CD8C68C6BBAEF9101990B779D3AA2A6EF_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75159
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ParkourDectector_set_IsGrounded_m6309E6EBDAD445282D6C014D4269ECDD70C14E45_inline (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, bool ___0_value, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:28>
+		bool L_0 = ___0_value;
+		__this->___U3CIsGroundedU3Ek__BackingField = L_0;
+		return;
+	}
+}
+// Method Definition Index: 35214
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_red_mA2E53E7173FDC97E68E335049AB0FAAEE43A844D_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (0.0f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35330
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3__ctor_m376936E6B999EF1ECBE57D990A386303E2283DE0_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, float ___0_x, float ___1_y, float ___2_z, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_x;
+		__this->___x = L_0;
+		float L_1 = ___1_y;
+		__this->___y = L_1;
+		float L_2 = ___2_z;
+		__this->___z = L_2;
+		return;
+	}
+}
+// Method Definition Index: 35202
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_blue_mF04A26CE61D6DA3C0D8B1C4720901B1028C7AB87_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (0.0f), (1.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35216
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_yellow_m66637FA14383E8D74F24AE256B577CE1D55D469F_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (0.921568632f), (0.0156862754f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35210
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_magenta_mE31C432891E0B3D23C8FB03CB3A38A60E7F52A9A_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (0.0f), (1.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35205
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_cyan_m182A29E7475C0A98ACC03E1CF5252BAB83F0BA31_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.0f), (1.0f), (1.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35369
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_op_UnaryNegation_m5450829F333BD2A88AF9A592C4EE331661225915_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_a, const RuntimeMethod* method) 
+{
+	Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_a;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = ((-L_1));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_a;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = ((-L_3));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_4 = ___0_a;
+		float L_5 = L_4.___z;
+		(&V_0)->___z = ((-L_5));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_6 = V_0;
+		return L_6;
+	}
+}
+// Method Definition Index: 35213
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_purple_mE935F373F9C23292AA374A314762BC1A60542AD1_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.627451003f), (0.125490203f), (0.941176474f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35212
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_orange_mFD73F2E8D2263B31342BE7C6D6855A2D869CF112_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (1.0f), (0.647058785f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35204
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_crimson_mDB8FC63AFE0542D0CD7C7D752713456A31F6FDF6_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.862745225f), (0.0784313828f), (0.235294104f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 35211
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Color_tD001788D726C3A7F1379BEED0260B9591F440C1F Color_get_olive_m26F32ACB80E404CBC1FC11C430C5A35E8013EE56_inline (const RuntimeMethod* method) 
+{
+	{
+		Color_tD001788D726C3A7F1379BEED0260B9591F440C1F L_0;
+		memset((&L_0), 0, sizeof(L_0));
+		Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline((&L_0), (0.501960814f), (0.501960814f), (0.0f), (1.0f), NULL);
+		return L_0;
+	}
+}
+// Method Definition Index: 75158
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ParkourDectector_get_IsGrounded_m92DA0BA618FCF402DABDD6735106262EE62C9C69_inline (ParkourDectector_t2B5540F60DC9EE04031A69B2EB40DEE6C0273231* __this, const RuntimeMethod* method) 
+{
+	{
+		//<source_info:H:/Unity Projects/Mobile IGDC 2026/3D_Parkour_Evo_Runner/Assets/Scripts/ParkourDetector.cs:27>
+		bool L_0 = __this->___U3CIsGroundedU3Ek__BackingField;
+		return L_0;
+	}
+}
+// Method Definition Index: 75511
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Touch_get_phase_mB82409FB2BE1C32ABDBA6A72E52A099D28AB70B0_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___m_Phase;
+		return L_0;
+	}
+}
+// Method Definition Index: 75503
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Touch_get_position_m41B9EB0F3F3E1BE98CEB388253A9E31979CB964A_inline (Touch_t03E51455ED508492B3F278903A0114FA0E87B417* __this, const RuntimeMethod* method) 
+{
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_0 = __this->___m_Position;
+		return L_0;
+	}
+}
+// Method Definition Index: 35460
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Mathf_Clamp_mEB9AEA827D27D20FCC787F7375156AF46BB12BBF_inline (float ___0_value, float ___1_min, float ___2_max, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_value;
+		float L_1 = ___1_min;
+		if ((((float)L_0) < ((float)L_1)))
+		{
+			goto IL_000c;
+		}
+	}
+	{
+		float L_2 = ___0_value;
+		float L_3 = ___2_max;
+		if ((((float)L_2) > ((float)L_3)))
+		{
+			goto IL_000a;
+		}
+	}
+	{
+		float L_4 = ___0_value;
+		return L_4;
+	}
+
+IL_000a:
+	{
+		float L_5 = ___2_max;
+		return L_5;
+	}
+
+IL_000c:
+	{
+		float L_6 = ___1_min;
+		return L_6;
+	}
+}
+// Method Definition Index: 35516
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 Vector2_op_Implicit_mE8EBEE9291F11BB02F062D6E000F4798968CBD96_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 ___0_v, const RuntimeMethod* method) 
+{
+	Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		il2cpp_codegen_initobj((&V_0), sizeof(Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7));
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ___0_v;
+		float L_1 = L_0.___x;
+		(&V_0)->___x = L_1;
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_2 = ___0_v;
+		float L_3 = L_2.___y;
+		(&V_0)->___y = L_3;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_4 = V_0;
+		return L_4;
+	}
+}
+// Method Definition Index: 35363
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 Vector3_get_up_m128AF3FDC820BF59D5DE86D973E7DE3F20C3AEBA_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2 L_0 = ((Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_StaticFields*)il2cpp_codegen_static_fields_for(Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2_il2cpp_TypeInfo_var))->___upVector;
+		return L_0;
+	}
+}
+// Method Definition Index: 35491
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* Vector2_ToString_mC10F098442E56919947154402A77EDE28DC9B7BE_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, String_t* ___0_format, RuntimeObject* ___1_formatProvider, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral2409165FB90CD4A8B916FCA75790766B82C91748);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDBD8760F0E4E49A1C274D51CE66C3AF4D4F6DD1D);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___0_format;
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_000f;
+		}
+	}
+	{
+		___0_format = _stringLiteral2409165FB90CD4A8B916FCA75790766B82C91748;
+	}
+
+IL_000f:
+	{
+		RuntimeObject* L_2 = ___1_formatProvider;
+		if (L_2)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_3;
+		L_3 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		NullCheck(L_3);
+		NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* L_4;
+		L_4 = VirtualFuncInvoker0< NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* >::Invoke(14, L_3);
+		___1_formatProvider = L_4;
+	}
+
+IL_001e:
+	{
+		float* L_5 = (float*)(&__this->___x);
+		String_t* L_6 = ___0_format;
+		RuntimeObject* L_7 = ___1_formatProvider;
+		String_t* L_8;
+		L_8 = Single_ToString_mF468A56B3A746EFD805E0604EE7A2873DA157ADE(L_5, L_6, L_7, NULL);
+		float* L_9 = (float*)(&__this->___y);
+		String_t* L_10 = ___0_format;
+		RuntimeObject* L_11 = ___1_formatProvider;
+		String_t* L_12;
+		L_12 = Single_ToString_mF468A56B3A746EFD805E0604EE7A2873DA157ADE(L_9, L_10, L_11, NULL);
+		String_t* L_13;
+		L_13 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteralDBD8760F0E4E49A1C274D51CE66C3AF4D4F6DD1D, L_8, L_12, NULL);
+		return L_13;
+	}
+}
+// Method Definition Index: 35499
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_get_sqrMagnitude_mA16336720C14EEF8BA9B55AE33B98C9EE2082BDC_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* __this, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3))));
+	}
+}
+// Method Definition Index: 35497
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector2_Dot_mD510FC4765B9CF4F06E6AC6FEC0215F401EFD4FB_inline (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___0_lhs, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* ___1_rhs, const RuntimeMethod* method) 
+{
+	{
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_0 = ___0_lhs;
+		float L_1 = L_0->___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_2 = ___1_rhs;
+		float L_3 = L_2->___x;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_4 = ___0_lhs;
+		float L_5 = L_4->___y;
+		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7* L_6 = ___1_rhs;
+		float L_7 = L_6->___y;
+		return ((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_1, L_3)), ((float)il2cpp_codegen_multiply(L_5, L_7))));
+	}
+}
+// Method Definition Index: 35341
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Vector3_Normalize_mC749B887A4C74BA0A2E13E6377F17CCAEB0AADA8_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	float V_0 = 0.0f;
+	{
+		float L_0;
+		L_0 = Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline(__this, NULL);
+		V_0 = L_0;
+		float L_1 = V_0;
+		if ((!(((float)L_1) > ((float)(9.99999975E-06f)))))
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		float L_2 = __this->___x;
+		float L_3 = V_0;
+		__this->___x = ((float)(L_2/L_3));
+		float L_4 = __this->___y;
+		float L_5 = V_0;
+		__this->___y = ((float)(L_4/L_5));
+		float L_6 = __this->___z;
+		float L_7 = V_0;
+		__this->___z = ((float)(L_6/L_7));
+		return;
+	}
+
+IL_003a:
+	{
+		__this->___x = (0.0f);
+		__this->___y = (0.0f);
+		__this->___z = (0.0f);
+		return;
+	}
+}
+// Method Definition Index: 35180
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Color__ctor_m3786F0D6E510D9CFA544523A955870BD2A514C8C_inline (Color_tD001788D726C3A7F1379BEED0260B9591F440C1F* __this, float ___0_r, float ___1_g, float ___2_b, float ___3_a, const RuntimeMethod* method) 
+{
+	{
+		float L_0 = ___0_r;
+		__this->___r = L_0;
+		float L_1 = ___1_g;
+		__this->___g = L_1;
+		float L_2 = ___2_b;
+		__this->___b = L_2;
+		float L_3 = ___3_a;
+		__this->___a = L_3;
+		return;
+	}
+}
+// Method Definition Index: 35352
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR float Vector3_get_magnitude_mF0D6017E90B345F1F52D1CC564C640F1A847AF2D_inline (Vector3_t24C512C7B96BBABAD472002D0BA2BDA40A5A80B2* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		float L_0 = __this->___x;
+		float L_1 = __this->___x;
+		float L_2 = __this->___y;
+		float L_3 = __this->___y;
+		float L_4 = __this->___z;
+		float L_5 = __this->___z;
+		il2cpp_codegen_runtime_class_init_inline(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var);
+		double L_6;
+		L_6 = sqrt(((double)((float)il2cpp_codegen_add(((float)il2cpp_codegen_add(((float)il2cpp_codegen_multiply(L_0, L_1)), ((float)il2cpp_codegen_multiply(L_2, L_3)))), ((float)il2cpp_codegen_multiply(L_4, L_5))))));
+		return ((float)L_6);
+	}
+}

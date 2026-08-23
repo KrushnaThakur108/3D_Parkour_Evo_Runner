@@ -20,20 +20,27 @@ public class PlayerController : MonoBehaviour
 
     private float gravity = -9.81f;
     public float verticalVelocity = 0f;
-    private float jumpHeight = 1.5f;
+    private float jumpHeight = 2f;
     public bool isJumping = false;
     public bool isSliding = false;
 
+    public bool isDead = false;
+    private ParkourDectector parkourDectector;
 
     void Start()
     {
         characterController = GetComponent<CharacterController>();
-     
+        parkourDectector = GetComponent<ParkourDectector>();
     }
 
 
     void Update()
     {
+
+        if (isDead) // Nothing  inside player controller will work after death
+            return;
+
+
         // Handle horizontal input for mobile or mouse
         HandleHorizontalInput();
 
@@ -41,11 +48,13 @@ public class PlayerController : MonoBehaviour
         if (!GameplayStartUI.Instance.gameplayStarted)
             return;
 
+
+
         Vector3 move = transform.forward * ForwardSpeed + transform.right * horizontalInput * ForwardSpeed;
 
 
         // For Gravity should apply in our game, we need to apply it to the vertical velocity
-        if (characterController.isGrounded && verticalVelocity < 0)
+        if (parkourDectector.IsGrounded && verticalVelocity < 0)
         {
             verticalVelocity = 0f;
         }
@@ -70,6 +79,7 @@ public class PlayerController : MonoBehaviour
         // Mobile first touch
         if (Input.touchCount > 0)
         {
+            //isStartGame = true;
             Touch touch = Input.GetTouch(0);
 
             if (touch.phase == TouchPhase.Began)
@@ -81,6 +91,7 @@ public class PlayerController : MonoBehaviour
         // Mouse first press
         if (Input.GetMouseButtonDown(0))
         {
+            //isStartGame = true;
             GameplayStartUI.Instance.StartGameplay();
         }
 
@@ -137,16 +148,16 @@ public class PlayerController : MonoBehaviour
     void JumpMovement()
     {
         // it should check for the player is in ground or not if not then apply the force only one time to the player and then it should not apply the force again until the player is grounded again
-        if (characterController.isGrounded)
+        if (parkourDectector.IsGrounded)
         {
             isJumping = false;
 
             verticalVelocity = 0f;
         }
         // If the player is not grounded and is not jumping, we will apply the jump force to the vertical velocity and set isJumping to true
-        else if (characterController.isGrounded == false && !isJumping && !isSliding)
+        else if (parkourDectector.IsGrounded == false && !isJumping && !isSliding)
         {
-            verticalVelocity = Mathf.Sqrt(jumpHeight * -2f * gravity);
+            verticalVelocity = Mathf.Sqrt(jumpHeight * -2.0f * gravity);
 
             isJumping = true;
 
@@ -165,4 +176,83 @@ public class PlayerController : MonoBehaviour
 
     }
 
+
+    // Fuctiuon to tell the dead state of the player
+    public void Die()
+    {
+        if (isDead)
+            return;
+
+        isDead = true;
+
+        // Stops all the movement of player
+        verticalVelocity = 0f;
+        isJumping = false;
+        isSliding = false;
+
+        // Disable CharacterController so the player completely stops
+        characterController.enabled = false;
+
+        // Freeze Animator
+        Animator animator = GetComponent<Animator>();
+
+        if (animator != null)
+        {
+            animator.speed = 0f;
+        }
+
+        Debug.Log("Player death stste activated");
+    }
+
+
+
+
+    // This functionb will help to respawn the player at the latest checkpoint
+    public void RespawnAtCheckpoint()
+    {
+        CheckpointManager checkpointManager = FindFirstObjectByType<CheckpointManager>();
+
+        if (checkpointManager == null)
+        {
+            Debug.LogWarning("CheckpointManager not found!");
+            return;
+        }
+
+        Transform respawnPoint = checkpointManager.GetRespawnPoint();
+
+        if (respawnPoint == null)
+        {
+            Debug.LogWarning("No respawn point available!");
+            return;
+        }
+
+        // Disable CharacterController before teleporting
+        characterController.enabled = false;
+
+        // Move the player to the checkpoint
+        transform.position = respawnPoint.position;
+
+        //Reset Vertical velocity movement
+        verticalVelocity = 0f;
+
+        // Reset player states 
+        isJumping = false;
+        isSliding = false;
+        isDead = false;
+
+        // Enable CharacterController again
+        characterController.enabled = true;
+
+        //Resume Animator
+        Animator animator = GetComponent<Animator>();
+
+        if (animator != null)
+        {
+            animator.speed = 1f;
+        }
+
+        Debug.Log("Player respawned at: " + respawnPoint.name);
+    }
+
 }
+
