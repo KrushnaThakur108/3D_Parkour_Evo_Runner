@@ -209,7 +209,7 @@ public class PlayerController : MonoBehaviour
     // This functionb will help to respawn the player at the latest checkpoint
     public void RespawnAtCheckpoint()
     {
-        CheckpointManager checkpointManager = FindFirstObjectByType<CheckpointManager>();
+        CheckpointManager checkpointManager = FindAnyObjectByType<CheckpointManager>();
 
         if (checkpointManager == null)
         {

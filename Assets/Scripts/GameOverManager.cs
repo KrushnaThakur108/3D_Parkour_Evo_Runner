@@ -37,7 +37,7 @@ public class GameOverManager : MonoBehaviour
     // Temporary revive test
     public void RevivePlayer()
     {
-        PlayerController playerController = FindFirstObjectByType<PlayerController>();
+        PlayerController playerController = FindAnyObjectByType<PlayerController>();
 
         if (playerController == null)
         {

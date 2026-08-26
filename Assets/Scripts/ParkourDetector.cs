@@ -39,7 +39,7 @@ public class ParkourDectector : MonoBehaviour
     {
         DetectGround();
         VaultObstacle();
-        WallClimb();
+        //WallClimb();
         WallRun();
     }
 
@@ -58,13 +58,13 @@ public class ParkourDectector : MonoBehaviour
         if (Physics.Raycast(ray, out RaycastHit hit, groundDistance, groundLayer))
         {
             Debug.DrawRay(ray.origin, ray.direction * groundDistance, Color.green);
-            Debug.Log("Is Grounded");
+            //Debug.Log("Is Grounded");
             IsGrounded = true;
         }
         else
         {
             Debug.DrawRay(ray.origin, ray.direction * groundDistance, Color.red);
-            Debug.Log("Is Grounded false");
+            //Debug.Log("Is Grounded false");
 
             IsGrounded = false;
         }
@@ -141,12 +141,12 @@ public class ParkourDectector : MonoBehaviour
         if (Physics.Raycast(rayForward, out RaycastHit hit, wallClimbDistance, groundLayer))    // insted of giving the another layer for wall clime, we can use climb with the ground
         {
             Debug.Log("Edge Climbing ");
-            Debug.DrawRay(rayForward.origin, rayForward.direction * wallClimbDistance, Color.magenta);
+            Debug.DrawRay(rayForward.origin, rayForward.direction * wallClimbDistance, Color.darkOrange);
             return true;    // Wall climb obstacle detected, return false to trigger wall climb animation
         }
         else
         {
-            Debug.DrawRay(rayForward.origin, rayForward.direction * wallClimbDistance, Color.cyan);
+            Debug.DrawRay(rayForward.origin, rayForward.direction * wallClimbDistance, Color.black);
             return false;    // No wall climb obstacle detected, return true to trigger wall edge climb animation
         }
     }
@@ -160,23 +160,24 @@ public class ParkourDectector : MonoBehaviour
 
     public bool WallRun()
     {
-        // The ray will be cast from the player's position to the right side of the player, and if it hits a wall within a certain distance, it will return true to trigger the wall run animation. If it doesn't hit a wall, it will return false to stop the wall run animation.
-        Ray rayRight = new Ray(transform.position + new Vector3(0, 1.5f, 0), transform.right);
-        Ray rayLeft = new Ray(transform.position + new Vector3(0, 1.5f, 0), -transform.right);
+        //// The ray will be cast from the player's position to the right side of the player, and if it hits a wall within a certain distance, it will return true to trigger the wall run animation. If it doesn't hit a wall, it will return false to stop the wall run animation.
+        //Ray rayRight = new Ray(transform.position + new Vector3(0, 1.5f, 0), transform.right);
+        //Ray rayLeft = new Ray(transform.position + new Vector3(0, 1.5f, 0), -transform.right);
 
-        if (Physics.Raycast(rayRight, out RaycastHit hit, wallRunDistance, groundLayer) || Physics.Raycast(rayLeft, out hit, wallRunDistance, groundLayer))    // insted of giving the another layer for wall clime, we can use climb with the ground
-        {
-           
-            Debug.DrawRay(rayRight.origin, rayRight.direction * wallRunDistance, Color.purple);
-            Debug.DrawRay(rayLeft.origin, rayLeft.direction * wallRunDistance, Color.purple);
-            return true;    // Wall run obstacle detected, return false to trigger wall run animation
-        }
-        else
-        {
-            Debug.DrawRay(rayRight.origin, rayRight.direction * wallRunDistance, Color.orange);
-            Debug.DrawRay(rayLeft.origin, rayLeft.direction * wallRunDistance, Color.orange);
-            return false;    // No wall run obstacle detected, return true to trigger wall run animation
-        }
+        //if (Physics.Raycast(rayRight, out RaycastHit hit, wallRunDistance, groundLayer) || Physics.Raycast(rayLeft, out hit, wallRunDistance, groundLayer))    // insted of giving the another layer for wall clime, we can use climb with the ground
+        //{
+
+        //    Debug.DrawRay(rayRight.origin, rayRight.direction * wallRunDistance, Color.purple);
+        //    Debug.DrawRay(rayLeft.origin, rayLeft.direction * wallRunDistance, Color.purple);
+        //    return true;    // Wall run obstacle detected, return false to trigger wall run animation
+        //}
+        //else
+        //{
+        //    Debug.DrawRay(rayRight.origin, rayRight.direction * wallRunDistance, Color.orange);
+        //    Debug.DrawRay(rayLeft.origin, rayLeft.direction * wallRunDistance, Color.orange);
+        //    return false;    // No wall run obstacle detected, return true to trigger wall run animation
+        //}
+        return false;
     }
 
 
@@ -205,5 +206,10 @@ public class ParkourDectector : MonoBehaviour
 
        
     }
-
+    private void OnDrawGizmos()
+    {
+        Ray rayForward = new Ray(transform.position + new Vector3(0, 1.5f, 0), transform.forward*wallClimbDistance);
+        Gizmos.color = Color.black;
+        Gizmos.DrawRay(rayForward);
+    }
 }

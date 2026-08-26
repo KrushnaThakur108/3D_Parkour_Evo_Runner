@@ -81,8 +81,8 @@ public class PlayerAnimator : MonoBehaviour
             animator.SetBool("isGrounded", wasGrounded);
 
         }
-        if(!wasGrounded)
-            Debug.Log("JumpAnimation called");
+        //if(!wasGrounded)
+        //    Debug.Log("JumpAnimation called");
     }
 
 
@@ -131,24 +131,23 @@ public class PlayerAnimator : MonoBehaviour
         if (parkourDectector.CanClimb())
         {
             playerController.verticalVelocity = 2.0f;
-            Debug.Log("WallClimbAnimation called");
+            //Debug.Log("WallClimbAnimation called");
             animator.SetBool("isClimbing", true);
             isClimbing = true;
         }
         else
         {
-            //playerController.verticalVelocity = 2.0f;
             if (isClimbing)
             {
                 Debug.Log("edgeclimbing called");
+                playerController.verticalVelocity = 5.0f;
 
                 animator.applyRootMotion = true;
 
                 animator.SetBool("isClimbing", false);
                 isClimbing = false;
-                playerController.characterController.height = 0.5f;
-                Invoke("stopRootMotion", 0.3f);
-
+                //playerController.characterController.height = 0.5f;
+                Invoke("stopRootMotion", 1.5f);
             }
 
         }
