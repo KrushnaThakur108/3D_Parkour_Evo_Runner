@@ -42,7 +42,30 @@ public class RewardedAdManager : MonoBehaviour
         }
     }
 
+    public void ShowDoubleRewardAd()
+    {
+        Debug.Log("Showing 2X Rewarded Ad...");
 
+        // TEMPORARY TEST
+        // Simulate a successfully completed rewarded ad.
+        GiveDoubleReward();
+    }
+
+    private void GiveDoubleReward()
+    {
+        Debug.Log("2X Rewarded Ad Completed - Double Reward Granted");
+
+        GameWinManager gameWinManager = FindFirstObjectByType<GameWinManager>();
+
+        if (gameWinManager != null)
+        {
+            gameWinManager.ClaimDoubleReward();
+        }
+        else
+        {
+            Debug.LogWarning("GameWinManager not found!");
+        }
+    }
 
 
 }

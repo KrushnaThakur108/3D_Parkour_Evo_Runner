@@ -88,4 +88,36 @@ public class LevelManager : MonoBehaviour
 
         mainMenuUI.ShowGameplay();
     }
+
+    // To load the next Level
+    public void LoadNextLevel()
+    {
+        int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 1);
+
+        int nextLevel = currentLevel + 1;
+
+        int nextLevelIndex = nextLevel - 1;
+
+        if (nextLevelIndex < 0 || nextLevelIndex >= levelScenes.Length)
+        {
+            Debug.Log("No more Levels Available");
+            return;
+        }
+
+        // Save the new current Level
+        PlayerPrefs.SetInt("CurrentLevel", nextLevel);
+        PlayerPrefs.Save();
+
+        string currentSceneName = levelScenes[currentLevel - 1];
+
+        // Unload the current gameplay scene first
+        SceneManager.UnloadSceneAsync(currentSceneName).completed += (operation) =>
+        {
+            // Load next Level
+            string nextSceneName = levelScenes[nextLevelIndex];
+
+            SceneManager.LoadSceneAsync(nextSceneName, LoadSceneMode.Additive).completed += OnLevelLoaded;
+
+        };
+    }
 }

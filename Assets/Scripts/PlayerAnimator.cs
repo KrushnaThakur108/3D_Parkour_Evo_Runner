@@ -57,6 +57,9 @@ public class PlayerAnimator : MonoBehaviour
             animator.SetBool("isVaulting", false);
         }
 
+        animator.SetBool("isGrounded", wasGrounded);
+
+
         //Climbing the Wall
         WallClimbAnimation();
 
@@ -154,14 +157,14 @@ public class PlayerAnimator : MonoBehaviour
     }
 
 
-    //void EdgeClimbAnimation()   // used for animation climbing the edge of wall at the end of wall climbing. This will be triggered when the player is in front of a wall and the raycast hits the wall climbable layer and the player is at the edge of the wall. We will set a trigger parameter in the animator to play the edge climb animation.
-    //{
-    //    if (parkourDectector.CanEdgeClimb())
-    //    {
-    //        Debug.Log("EdgeClimbAnimation called");
-    //        animator.SetBool("isEdgeClimbing", true);
-    //    }
-    //}
+    void EdgeClimbAnimation()   // used for animation climbing the edge of wall at the end of wall climbing. This will be triggered when the player is in front of a wall and the raycast hits the wall climbable layer and the player is at the edge of the wall. We will set a trigger parameter in the animator to play the edge climb animation.
+    {
+        if (parkourDectector.CanEdgeClimb())
+        {
+            Debug.Log("EdgeClimbAnimation called");
+            animator.SetBool("isEdgeClimbing", true);
+        }
+    }
 
 
 

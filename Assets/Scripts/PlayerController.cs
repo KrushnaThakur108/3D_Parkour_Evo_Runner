@@ -25,6 +25,7 @@ public class PlayerController : MonoBehaviour
     public bool isSliding = false;
 
     public bool isDead = false;
+    public bool isLevelCompleted = false;
     private ParkourDectector parkourDectector;
 
     void Start()
@@ -37,7 +38,7 @@ public class PlayerController : MonoBehaviour
     void Update()
     {
 
-        if (isDead) // Nothing  inside player controller will work after death
+        if (isDead || isLevelCompleted) // Nothing  inside player controller will work after death
             return;
 
 
@@ -79,7 +80,6 @@ public class PlayerController : MonoBehaviour
         // Mobile first touch
         if (Input.touchCount > 0)
         {
-            //isStartGame = true;
             Touch touch = Input.GetTouch(0);
 
             if (touch.phase == TouchPhase.Began)
@@ -91,7 +91,6 @@ public class PlayerController : MonoBehaviour
         // Mouse first press
         if (Input.GetMouseButtonDown(0))
         {
-            //isStartGame = true;
             GameplayStartUI.Instance.StartGameplay();
         }
 
@@ -254,5 +253,31 @@ public class PlayerController : MonoBehaviour
         Debug.Log("Player respawned at: " + respawnPoint.name);
     }
 
+
+
+    public void CompleteLevel()
+    {
+        if (isLevelCompleted)
+            return;
+
+        isLevelCompleted = true;
+
+        verticalVelocity = 0f;
+        isJumping = false;
+        isSliding = false;
+
+        // Disable CharacterController
+        characterController.enabled = false;
+
+        // Freeze Animator
+        Animator animator = GetComponent<Animator>();
+
+        if(animator != null)
+        {
+            animator.speed = 0f;
+        }
+
+        Debug.Log("Player level complete state achived");
+    }
 }
 

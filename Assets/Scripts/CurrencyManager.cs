@@ -4,8 +4,10 @@ public class CurrencyManager : MonoBehaviour
 {
     public static CurrencyManager Instance;
 
+    private const string GemsKey = "PlayerGems";
+
     [Header("Currency")]
-    [SerializeField] private int gems = 50;
+    [SerializeField] private int gems = 0;
 
     public int Gems
     {
@@ -26,6 +28,8 @@ public class CurrencyManager : MonoBehaviour
         Instance = this;
 
         DontDestroyOnLoad(gameObject);
+
+        LoadGems();
     }
 
     public void AddGems(int amount)
@@ -34,6 +38,8 @@ public class CurrencyManager : MonoBehaviour
             return;
 
         gems += amount;
+
+        SaveGems();
 
         Debug.Log("Gems Added: " + amount + " | Total Gems: " + gems);
     }
@@ -52,6 +58,8 @@ public class CurrencyManager : MonoBehaviour
 
         gems -= amount;
 
+        SaveGems();
+
         Debug.Log("Gems Spent: " + amount + " | Remaining Gems " + gems);
 
         return true;
@@ -60,6 +68,21 @@ public class CurrencyManager : MonoBehaviour
     public bool HasEnoughGems(int amount)
     {
         return gems >= amount;
+    }
+
+    private void SaveGems()
+    {
+        PlayerPrefs.SetInt(GemsKey, gems);
+        PlayerPrefs.Save();
+
+        Debug.Log("Gems Saved: " + gems);
+    }
+
+    private void LoadGems()
+    {
+        gems = PlayerPrefs.GetInt(GemsKey, 0);
+
+        Debug.Log("Gems Loaded: " + gems);
     }
 
     private void Update()
