@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class FinishZone : MonoBehaviour
 {
+    [SerializeField] private GameObject confettiFX;
+
     private bool levelFinished = false;
 
     private void OnTriggerEnter(Collider other)
@@ -15,6 +17,18 @@ public class FinishZone : MonoBehaviour
         levelFinished = true;
 
         Debug.Log("Level Finished");
+
+        // Play Confetti FX
+        if (confettiFX != null)
+        {
+            confettiFX.transform.position = transform.position;
+            confettiFX.SetActive(true);
+        }
+        else
+        {
+            Debug.LogWarning("Confetti FX not assigned!");
+        }
+
 
         PlayerController playerController = other.GetComponent<PlayerController>();
 

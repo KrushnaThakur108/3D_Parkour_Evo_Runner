@@ -65,7 +65,7 @@ public class PlayerAnimator : MonoBehaviour
 
 
         // Running over the wall
-        WallRunAnimation(); 
+        //WallRunAnimation(); // We are not having the All Run Animation.
 
         // Sliding
         SlideAnimation();
