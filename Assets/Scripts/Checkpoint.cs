@@ -2,18 +2,16 @@ using UnityEngine;
 
 public class Checkpoint : MonoBehaviour
 {
+    [SerializeField] private Transform respawnPoint;
+
     private void OnTriggerEnter(Collider other)
     {
-        if(!other.CompareTag("Player"))
+        if (!other.CompareTag("Player"))
             return;
 
-        CheckpointManager checkpointManager = FindFirstObjectByType<CheckpointManager>();
+        CheckpointManager.Instance.SetCheckpoint(respawnPoint);
 
-        if(checkpointManager != null )
-        {
-            checkpointManager.SetCheckpoint(transform);
-        }
-
+        Debug.Log("Checkpoint reached: " + gameObject.name);
     }
 
 }

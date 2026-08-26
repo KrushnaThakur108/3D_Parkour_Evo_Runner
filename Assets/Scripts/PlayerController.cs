@@ -225,24 +225,27 @@ public class PlayerController : MonoBehaviour
             return;
         }
 
-        // Disable CharacterController before teleporting
+        // Stop the CharacterController before teleporting
         characterController.enabled = false;
 
-        // Move the player to the checkpoint
-        transform.position = respawnPoint.position;
-
-        //Reset Vertical velocity movement
+        // Reset movement state
         verticalVelocity = 0f;
-
-        // Reset player states 
         isJumping = false;
         isSliding = false;
+
+        // Reset death state
         isDead = false;
+
+        // Teleport
+        transform.position = respawnPoint.position;
+
+        // Make sure physics knows about the new position
+        Physics.SyncTransforms();
 
         // Enable CharacterController again
         characterController.enabled = true;
 
-        //Resume Animator
+        // Resume animator
         Animator animator = GetComponent<Animator>();
 
         if (animator != null)
@@ -251,6 +254,51 @@ public class PlayerController : MonoBehaviour
         }
 
         Debug.Log("Player respawned at: " + respawnPoint.name);
+
+
+        //Old Code
+        //CheckpointManager checkpointManager = FindFirstObjectByType<CheckpointManager>();
+
+        //if (checkpointManager == null)
+        //{
+        //    Debug.LogWarning("CheckpointManager not found!");
+        //    return;
+        //}
+
+        //Transform respawnPoint = checkpointManager.GetRespawnPoint();
+
+        //if (respawnPoint == null)
+        //{
+        //    Debug.LogWarning("No respawn point available!");
+        //    return;
+        //}
+
+        //// Disable CharacterController before teleporting
+        //characterController.enabled = false;
+
+        //// Move the player to the checkpoint
+        //transform.position = respawnPoint.position;
+
+        ////Reset Vertical velocity movement
+        //verticalVelocity = 0f;
+
+        //// Reset player states 
+        //isJumping = false;
+        //isSliding = false;
+        //isDead = false;
+
+        //// Enable CharacterController again
+        //characterController.enabled = true;
+
+        ////Resume Animator
+        //Animator animator = GetComponent<Animator>();
+
+        //if (animator != null)
+        //{
+        //    animator.speed = 1f;
+        //}
+
+        //Debug.Log("Player respawned at: " + respawnPoint.name);
     }
 
 
