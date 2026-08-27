@@ -1515,7 +1515,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5418217842056776316, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
       propertyPath: levelScenes.Array.size
-      value: 1
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5418217842056776316, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
+      propertyPath: 'levelScenes.Array.data[0]'
+      value: Level_01
       objectReference: {fileID: 0}
     - target: {fileID: 5418217842056776316, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
       propertyPath: 'levelScenes.Array.data[1]'

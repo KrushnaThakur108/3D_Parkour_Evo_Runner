@@ -18,6 +18,16 @@ public class FinishZone : MonoBehaviour
 
         Debug.Log("Level Finished");
 
+        //Play winning sound
+        if(AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayWinningSounds();
+        }
+        else
+        {
+            Debug.LogWarning("AudioManager not Found!");
+        }
+
         // Play Confetti FX
         if (confettiFX != null)
         {

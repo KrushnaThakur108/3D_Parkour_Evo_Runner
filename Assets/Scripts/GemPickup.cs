@@ -18,6 +18,17 @@ public class GemPickup : MonoBehaviour
 
         collected = true;
 
+        // play gem collection sound 
+        if (AudioManager.Instance != null)
+        {
+            AudioManager.Instance.PlayGemCollection();
+        }
+        else
+        {
+            Debug.LogWarning("AudioManager not Found!");
+        }
+
+
         // Move FX to the gem's position
         if (collectFX != null)
         {

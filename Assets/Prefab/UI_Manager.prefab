@@ -4035,6 +4035,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelManager
   levelScenes:
   - Level_01
+  - Level_02
   mainMenuUI: {fileID: 1349472446692227102}
 --- !u!114 &6904204611669507823
 MonoBehaviour:

@@ -10,6 +10,11 @@ public class LevelManager : MonoBehaviour
     [Header("UI")]
     [SerializeField] private MainMenuUI mainMenuUI;
 
+    public void Start()
+    {
+        Application.targetFrameRate = 60;
+    }
+
     // Loading the Level , where the player currently is present
     public void LoadCurrentLevel()
     {
