@@ -16,7 +16,7 @@ public class DeathZone : MonoBehaviour
             playerController.Die();
         }
 
-        GameOverManager gameOverManager = FindFirstObjectByType<GameOverManager>();
+        GameOverManager gameOverManager = FindAnyObjectByType<GameOverManager>();
 
         if (gameOverManager != null)
         {

@@ -36,9 +36,9 @@ AudioMixerController:
   m_UpdateMode: 0
   m_ExposedParameters:
   - guid: dc3382c5658c6da47bd9da177731e371
-    name: MyExposedParam
+    name: MusicVolume
   - guid: 33741f0f80d9bf044a82c8f5a3124b02
-    name: MyExposedParam 1
+    name: SFXVolume
   m_AudioMixerGroupViews:
   - guids:
     - 82064002bce2ea14881fb3a5d16bd92f
@@ -127,6 +127,22 @@ AudioMixerGroupController:
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
+--- !u!244 &5407024954232217067
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 8047294f3b798b64694a859d046515a4
+  m_EffectName: Highpass Simple
+  m_MixLevel: 13661eed855214c469b044690015a6b8
+  m_Parameters:
+  - m_ParameterName: Cutoff freq
+    m_GUID: 870fceb2b011da248b5bea7971470cb4
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!244 &6189844161094689178
 AudioMixerEffectController:
   m_ObjectHideFlags: 3

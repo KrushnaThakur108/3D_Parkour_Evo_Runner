@@ -4,6 +4,7 @@ public class MainMenuUI : MonoBehaviour
 {
     [Header("UI Panels")]
     [SerializeField] private GameObject mainMenuPanel;
+    [SerializeField] private GameObject levelPanel; // Level Selection Panel
     [SerializeField] private GameObject settingsPanel;
     [SerializeField] private GameObject gameplayPanel;
     [SerializeField] private GameObject pausePanel;
@@ -15,11 +16,18 @@ public class MainMenuUI : MonoBehaviour
     // Keeping track of where Quit Confirmation was opened from. (From main menu or from the pause panel)
     private bool quitOpenedFromPause = false;
 
+    // Keeping track of where Level Selection was opened from.
+    private bool levelSelectionOpenedFromPause = false;
+
     private LevelManager levelManager;
+
+
     private void Start()
     {
         levelManager = GetComponent<LevelManager>();
     }
+
+
     // Function to show the Main Menu
     public void ShowMainMenu()
     {
@@ -27,6 +35,7 @@ public class MainMenuUI : MonoBehaviour
 
         mainMenuPanel.SetActive(true);
 
+        levelPanel.SetActive(false);
         settingsPanel.SetActive(false);
         gameplayPanel.SetActive(false);
         pausePanel.SetActive(false);
@@ -34,6 +43,61 @@ public class MainMenuUI : MonoBehaviour
 
         Time.timeScale = 1.0f;
     }
+
+
+    //Function to show the level Selection Pannel
+    public void OpenLevelSelection()
+    {
+        levelSelectionOpenedFromPause = false;
+
+        levelPanel.SetActive(true);
+        mainMenuPanel.SetActive(false);
+        settingsPanel.SetActive(false);
+        gameplayPanel.SetActive(false);
+        pausePanel.SetActive(false);
+        quitConfirmationPanel.SetActive(false);
+
+        Time.timeScale = 1f;
+    }
+
+    public void OpenLevelSelectionFromPause()
+    {
+        levelSelectionOpenedFromPause = true;
+
+        levelPanel.SetActive(true);
+
+        mainMenuPanel.SetActive(false);
+        settingsPanel.SetActive(false);
+        gameplayPanel.SetActive(false);
+        pausePanel.SetActive(false);
+        quitConfirmationPanel.SetActive(false);
+
+        Time.timeScale = 0f;
+    }
+
+
+    // Coming back from the level selection panel
+    public void BackFromLevelSelection()
+    {
+        levelPanel.SetActive(false);
+
+        if (levelSelectionOpenedFromPause)
+        {
+            // Return to Pause Menu
+            pausePanel.SetActive(true);
+            gameplayPanel.SetActive(true);
+
+            Time.timeScale = 0f;
+        }
+        else
+        {
+            // Return to Main Menu
+            mainMenuPanel.SetActive(true);
+
+            Time.timeScale = 1f;
+        }
+    }
+
 
 
     // Function to show the Setting panel , opened from the main menu
@@ -91,6 +155,7 @@ public class MainMenuUI : MonoBehaviour
     public void ShowGameplay()
     {
         mainMenuPanel.SetActive(false);
+        levelPanel.SetActive(false);
         settingsPanel.SetActive(false);
         gameplayPanel.SetActive(true);
 

@@ -57,7 +57,7 @@ public class CheckpointManager : MonoBehaviour
         // Temporary test only
         if (Input.GetKeyDown(KeyCode.R))
         {
-            GameOverManager gameOverManager = FindFirstObjectByType<GameOverManager>();
+            GameOverManager gameOverManager = FindAnyObjectByType<GameOverManager>();
 
             if (gameOverManager != null)
             {

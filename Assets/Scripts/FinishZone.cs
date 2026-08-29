@@ -47,7 +47,7 @@ public class FinishZone : MonoBehaviour
             playerController.CompleteLevel();
         }
 
-        GameWinManager gameWinManager = FindFirstObjectByType<GameWinManager>();
+        GameWinManager gameWinManager = FindAnyObjectByType<GameWinManager>();
 
         if (gameWinManager != null )
         {

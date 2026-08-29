@@ -7,6 +7,7 @@ public class LevelManager : MonoBehaviour
     [Header("Level Scenes")]
     [SerializeField] private string[] levelScenes;
 
+
     [Header("UI")]
     [SerializeField] private MainMenuUI mainMenuUI;
 
@@ -16,9 +17,26 @@ public class LevelManager : MonoBehaviour
     }
 
     // Loading the Level , where the player currently is present
-    public void LoadCurrentLevel()
+
+
+    public void  NewLoadCurrentLevel()
     {
         int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 1);
+        int levelIndex = currentLevel - 1;
+
+        Debug.Log("" + levelIndex);
+
+        string sceneName = levelScenes[levelIndex];
+        SceneManager.LoadSceneAsync(sceneName, LoadSceneMode.Additive).completed += OnLevelLoaded;
+    }
+
+    
+    public void LoadCurrentLevel()
+    {
+
+        int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 0);
+        
+        Debug.Log("Current Level: " + currentLevel);
 
         // Convert the level number to the array Index
         int levelIndex = currentLevel - 1;
@@ -33,6 +51,61 @@ public class LevelManager : MonoBehaviour
 
         SceneManager.LoadSceneAsync(sceneName, LoadSceneMode.Additive).completed += OnLevelLoaded;
     }
+
+    // The Level Selection from LevelPanel
+    public void LoadSelectedLevel(int levelNumber)
+    {
+        if (levelNumber < 1 || levelNumber > levelScenes.Length)
+        {
+            Debug.LogWarning("Invalid level number: " + levelNumber);
+            return;
+        }
+
+        int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 1);
+
+        // If selecting the level that is already playing,
+        // simply return to gameplay.
+        if (currentLevel == levelNumber)
+        {
+            mainMenuUI.ShowGameplay();
+            return;
+        }
+
+        // Save the newly selected level.
+        PlayerPrefs.SetInt("CurrentLevel", levelNumber);
+        PlayerPrefs.Save();
+
+        int currentLevelIndex = currentLevel - 1;
+
+        if (currentLevelIndex < 0 || currentLevelIndex >= levelScenes.Length)
+        {
+            Debug.LogWarning("Current level is outside the available level list.");
+            return;
+        }
+
+        string currentSceneName = levelScenes[currentLevelIndex];
+
+        // Unload the current gameplay scene first.
+        SceneManager.UnloadSceneAsync(currentSceneName).completed += (operation) =>
+        {
+            // Load the selected level.
+            LoadCurrentLevel();
+        };
+
+
+        //Old Code
+        //if (levelNumber < 1 || levelNumber > levelScenes.Length)
+        //{
+        //    Debug.LogWarning("Invalid level number: " + levelNumber);
+        //    return;
+        //}
+
+        //PlayerPrefs.SetInt("CurrentLevel", levelNumber);
+        //PlayerPrefs.Save();
+
+        //LoadCurrentLevel();
+    }
+
     public void UnloadGamePlayScene()
     {
         int currentLevel = PlayerPrefs.GetInt("CurrentLevel", 1);
@@ -90,6 +163,9 @@ public class LevelManager : MonoBehaviour
                 SceneManager.SetActiveScene(loadedScene);
             }
         }
+
+        GameplayStartUI.Instance.ResetGameplayStart();
+
 
         mainMenuUI.ShowGameplay();
     }

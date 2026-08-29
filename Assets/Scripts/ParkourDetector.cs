@@ -5,7 +5,7 @@ public class ParkourDectector : MonoBehaviour
     [Header("Ground & Wall Detection ")]
     [SerializeField] private float groundDistance = 1.2f;
     [SerializeField] private LayerMask groundLayer;
-    [SerializeField] private float wallRunDistance = 1.2f;
+    //[SerializeField] private float wallRunDistance = 1.2f;
 
     [Header("Vault Detection")]
     [SerializeField] private float vaultDistance = 1.5f;

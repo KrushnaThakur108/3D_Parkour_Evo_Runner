@@ -30,7 +30,7 @@ public class RewardedAdManager : MonoBehaviour
     {
         Debug.Log("Rewarded Ad Completed - Revive Reward Granted");
 
-        GameOverManager gameOverManager = FindFirstObjectByType<GameOverManager>();
+        GameOverManager gameOverManager = FindAnyObjectByType<GameOverManager>();
 
         if (gameOverManager != null)
         {
@@ -55,7 +55,7 @@ public class RewardedAdManager : MonoBehaviour
     {
         Debug.Log("2X Rewarded Ad Completed - Double Reward Granted");
 
-        GameWinManager gameWinManager = FindFirstObjectByType<GameWinManager>();
+        GameWinManager gameWinManager = FindAnyObjectByType<GameWinManager>();
 
         if (gameWinManager != null)
         {

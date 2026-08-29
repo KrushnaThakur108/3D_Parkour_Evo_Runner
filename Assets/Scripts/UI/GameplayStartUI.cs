@@ -6,7 +6,9 @@ public class GameplayStartUI : MonoBehaviour
     [Header("Gameplay UI")]
     [SerializeField] private GameObject skinButton;
     [SerializeField] private GameObject storeButton;
+
     public static GameplayStartUI Instance;
+
     public bool gameplayStarted = false;
 
     private void Awake()
@@ -24,6 +26,18 @@ public class GameplayStartUI : MonoBehaviour
         skinButton.SetActive(false);
         storeButton.SetActive(false);
     }
+
+    public void ResetGameplayStart()
+    {
+        gameplayStarted = false;
+
+        // Show these buttons again before the player starts
+        skinButton.SetActive(true);
+        storeButton.SetActive(true);
+
+        Debug.Log("Gameplay start reset.");
+    }
+
 
 
     //private void Update()
