@@ -3,14 +3,17 @@ using UnityEngine.SceneManagement;
 
 public class LevelManager : MonoBehaviour
 {
-
+    public static LevelManager Instance { get; private set; }
     [Header("Level Scenes")]
     [SerializeField] private string[] levelScenes;
 
 
     [Header("UI")]
     [SerializeField] private MainMenuUI mainMenuUI;
-
+    private void Awake()
+    {
+        Instance = this;
+    }
     public void Start()
     {
         Application.targetFrameRate = 60;

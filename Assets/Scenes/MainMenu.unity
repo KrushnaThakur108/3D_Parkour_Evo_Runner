@@ -3749,7 +3749,7 @@ PrefabInstance:
       objectReference: {fileID: -1137154045, guid: 42f1f0485f853c046802bdc6319fe60f, type: 3}
     - target: {fileID: 3567048261773747634, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
       propertyPath: m_text
-      value: version. 0.1.2
+      value: version. 0.1.3
       objectReference: {fileID: 0}
     - target: {fileID: 3567048261773747634, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
       propertyPath: m_fontSize
@@ -3886,22 +3886,6 @@ PrefabInstance:
     - target: {fileID: 5023051593759914837, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
       propertyPath: m_Color.r
       value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5418217842056776316, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
-      propertyPath: levelScenes.Array.size
-      value: 3
-      objectReference: {fileID: 0}
-    - target: {fileID: 5418217842056776316, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
-      propertyPath: 'levelScenes.Array.data[0]'
-      value: Level_01
-      objectReference: {fileID: 0}
-    - target: {fileID: 5418217842056776316, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
-      propertyPath: 'levelScenes.Array.data[1]'
-      value: Level_02
-      objectReference: {fileID: 0}
-    - target: {fileID: 5418217842056776316, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
-      propertyPath: 'levelScenes.Array.data[2]'
-      value: Level_03
       objectReference: {fileID: 0}
     - target: {fileID: 5593888406100862341, guid: f3555a6219cb0444fa5e82e838fb6e75, type: 3}
       propertyPath: m_Type

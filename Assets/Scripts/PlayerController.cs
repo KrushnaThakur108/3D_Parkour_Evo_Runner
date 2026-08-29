@@ -27,11 +27,19 @@ public class PlayerController : MonoBehaviour
     public bool isDead = false;
     public bool isLevelCompleted = false;
     private ParkourDectector parkourDectector;
+    public GameObject TutorialUI;
 
+    private bool isTutorial;
     void Start()
     {
         characterController = GetComponent<CharacterController>();
         parkourDectector = GetComponent<ParkourDectector>();
+
+        if(PlayerPrefs.GetInt("CurrentLevel", 0)==0)
+        {
+            Debug.LogError("" + PlayerPrefs.GetInt("CurrentLevel",0));
+            isTutorial = true;
+        }    
     }
 
 
@@ -76,6 +84,8 @@ public class PlayerController : MonoBehaviour
     // Handle horizontal input for mobile or mouse
     void HandleHorizontalInput()
     {
+
+       
         // Check for the first gameplay input
         // Mobile first touch
         if (Input.touchCount > 0)
@@ -84,14 +94,27 @@ public class PlayerController : MonoBehaviour
 
             if (touch.phase == TouchPhase.Began)
             {
+                if (isTutorial)
+                {
+                    if (TutorialUI != null)
+                    {
+                        TutorialUI.SetActive(false);
+                        isTutorial = false;
+                    }
+
+                }
                 GameplayStartUI.Instance.StartGameplay();
+                
             }
         }
 
         // Mouse first press
         if (Input.GetMouseButtonDown(0))
         {
+           
             GameplayStartUI.Instance.StartGameplay();
+
+
         }
 
 
@@ -101,6 +124,10 @@ public class PlayerController : MonoBehaviour
 
         if(Input.touchCount > 0)
         {
+
+            
+            
+
             Touch touch = Input.GetTouch(0);
 
             float screenCentre = Screen.width / 2f;
@@ -120,7 +147,7 @@ public class PlayerController : MonoBehaviour
             return;
 
         }
-
+       
         // Mouse input
 
         Vector2 mousePosition = Input.mousePosition;

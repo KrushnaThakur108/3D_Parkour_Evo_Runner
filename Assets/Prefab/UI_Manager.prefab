@@ -4017,6 +4017,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenuUI
   mainMenuPanel: {fileID: 8141389996828722215}
+  levelPanel: {fileID: 0}
   settingsPanel: {fileID: 5643064061894157894}
   gameplayPanel: {fileID: 534367693378241996}
   pausePanel: {fileID: 1856661164247438704}
@@ -4036,6 +4037,13 @@ MonoBehaviour:
   levelScenes:
   - Level_01
   - Level_02
+  - Level_03
+  - Level_04
+  - Level_05
+  - Level_06
+  - Level_07
+  - Level_08
+  - Level_09
   mainMenuUI: {fileID: 1349472446692227102}
 --- !u!114 &6904204611669507823
 MonoBehaviour:

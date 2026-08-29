@@ -30,7 +30,10 @@ public class GameWinManager : MonoBehaviour
     {
         return levelComplated;
     }
-
+    public void LoadNextLevelViaLevelManager()
+    {
+        LevelManager.Instance.LoadNextLevel();
+    }
     public void ClaimReward()
     {
         Debug.Log("ClaimReward called on GameWinManager: " + gameObject.name);

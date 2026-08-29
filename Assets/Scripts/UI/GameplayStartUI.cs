@@ -11,6 +11,7 @@ public class GameplayStartUI : MonoBehaviour
 
     public bool gameplayStarted = false;
 
+
     private void Awake()
     {
         Instance = this;
@@ -22,9 +23,13 @@ public class GameplayStartUI : MonoBehaviour
 
         gameplayStarted = true;
         Debug.Log("game start ui");
+
+
         // Hiding the Skin Button and Store Button
         skinButton.SetActive(false);
         storeButton.SetActive(false);
+
+ 
     }
 
     public void ResetGameplayStart()
